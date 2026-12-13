@@ -500,6 +500,26 @@ a.hb-card:hover{border-color:#CBD5E1;box-shadow:0 10px 22px rgba(31,41,55,.08)}
 @media(max-width:640px){#mv-back-home{width:56px;height:40px;right:14px;bottom:70px}#mv-back-top{right:14px;bottom:16px}}
 @media(prefers-reduced-motion:reduce){#mv-back-top{transition:none}}
 </style>
+<style id="mv-display-uniform-2026-12-13">
+/* Uniform display slots: product always fully visible, never cropped/stretched. */
+.hero.lh-hero{height:clamp(400px,52vh,560px)}
+.lh-slide{background:#111827}
+.lh-slide img{object-fit:contain;object-position:center;z-index:1}
+.lh-slide img.lh-bg,.hero-slide img.lh-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(28px) brightness(.62);transform:scale(1.12);z-index:0}
+.lh-slide .lh-shade{z-index:1}
+.lh-slide .lh-ov{z-index:2}
+.hero-slide{background:#111827}
+.hero-slide .hero-bg-img{object-fit:contain;object-position:center;z-index:1}
+.prod-img-box img,.p-photo-box img{object-fit:contain!important;background:#FFFFFF}
+.fc-img{aspect-ratio:1/1;min-height:0!important}
+.svc-aud-media{aspect-ratio:4/3;min-height:0!important}
+.svc-aud-media img{object-fit:contain;background:#111827}
+.svc-af-media{aspect-ratio:5/3;height:auto!important}
+.svc-af-media img{object-fit:contain;background:#FFFFFF}
+.sr-media img{object-fit:contain!important;background:#FFFFFF}
+.vid-media video{object-fit:contain!important;background:#111827}
+@media(max-width:768px){.hero.lh-hero{height:clamp(380px,58vh,480px)}}
+</style>
 </head>
 <body id="top">
 <noscript><div style="padding:16px;background:#FFFFFF;color:#1F2937;text-align:center;font-size:14px"><strong>Global Modular Homes, Prefab Villas & Outdoor Solutions | ModuVilla</strong><br>Contact: dasleben@moduvilla.com | +86 185 6179 0765. <a href="https://moduvilla.com/?lang=en">English</a></div></noscript>
@@ -554,7 +574,7 @@ a.hb-card:hover{border-color:#CBD5E1;box-shadow:0 10px 22px rgba(31,41,55,.08)}
   <section class="hero" aria-label="Brand Featured Carousel">
     <div class="hero-slider" id="heroSlider">
       <div class="hero-slide active">
-        <img class="hero-bg-img" src="./hero-slider-moduvilla-factory-overview.webp" alt="ModuVilla Factory Overview" fetchpriority="high" decoding="async" width="980" height="459">
+        <img class="lh-bg" src="./hero-slider-moduvilla-factory-overview.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"><img class="hero-bg-img" src="./hero-slider-moduvilla-factory-overview.webp" alt="ModuVilla Factory Overview" fetchpriority="high" decoding="async" width="980" height="459">
         <div class="hero-ov">
           <div class="hero-brand" data-i="slide1_brand">ModuVilla · AluVilla · CoveCore</div>
           <h2 data-i="slide1_title">Global Modular Homes, Prefab Villas &amp; Outdoor Solutions</h2>
@@ -566,7 +586,7 @@ a.hb-card:hover{border-color:#CBD5E1;box-shadow:0 10px 22px rgba(31,41,55,.08)}
         </div>
       </div>
       <div class="hero-slide">
-        <img class="hero-bg-img" src="./hero-slider-modular-prefab-house-manufacture.webp" alt="Modular Prefab House Manufacture" decoding="async" width="980" height="459">
+        <img class="lh-bg" src="./hero-slider-modular-prefab-house-manufacture.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"><img class="hero-bg-img" src="./hero-slider-modular-prefab-house-manufacture.webp" alt="Modular Prefab House Manufacture" decoding="async" width="980" height="459">
         <div class="hero-ov">
           <div class="hero-brand" data-i="slide2_brand">ModuVilla</div>
           <h2 data-i="slide2_title">Global Modular Homes &amp; Prefabricated Villa Manufacturer</h2>
@@ -578,7 +598,7 @@ a.hb-card:hover{border-color:#CBD5E1;box-shadow:0 10px 22px rgba(31,41,55,.08)}
         </div>
       </div>
       <div class="hero-slide">
-        <img class="hero-bg-img" src="./hero-slider-aluvilla-smart-louvered-pergola.webp" alt="AluVilla Smart Louvered Pergola" decoding="async" width="980" height="459">
+        <img class="lh-bg" src="./hero-slider-aluvilla-smart-louvered-pergola.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"><img class="hero-bg-img" src="./hero-slider-aluvilla-smart-louvered-pergola.webp" alt="AluVilla Smart Louvered Pergola" decoding="async" width="980" height="459">
         <div class="hero-ov">
           <div class="hero-brand" data-i="slide3_brand">AluVilla</div>
           <h2 data-i="slide3_title">Premium Outdoor Living &amp; Smart Pergola Systems</h2>
@@ -590,7 +610,7 @@ a.hb-card:hover{border-color:#CBD5E1;box-shadow:0 10px 22px rgba(31,41,55,.08)}
         </div>
       </div>
       <div class="hero-slide">
-        <img class="hero-bg-img" src="./hero-slider-covecore-container-pool.webp" alt="CoveCore Container Swimming Pool" decoding="async" width="980" height="459">
+        <img class="lh-bg" src="./hero-slider-covecore-container-pool.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"><img class="hero-bg-img" src="./hero-slider-covecore-container-pool.webp" alt="CoveCore Container Swimming Pool" decoding="async" width="980" height="459">
         <div class="hero-ov">
           <div class="hero-brand" data-i="slide4_brand">CoveCore</div>
           <h2 data-i="slide4_title">Container Swimming Pools — 20FT &amp; 40FT Steel Pools</h2>
@@ -602,7 +622,7 @@ a.hb-card:hover{border-color:#CBD5E1;box-shadow:0 10px 22px rgba(31,41,55,.08)}
         </div>
       </div>
       <div class="hero-slide">
-        <img class="hero-bg-img" src="./hero-slider-covecore-outdoor-kitchen.webp" alt="CoveCore Stainless Steel Outdoor Kitchen" decoding="async" width="980" height="459">
+        <img class="lh-bg" src="./hero-slider-covecore-outdoor-kitchen.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"><img class="hero-bg-img" src="./hero-slider-covecore-outdoor-kitchen.webp" alt="CoveCore Stainless Steel Outdoor Kitchen" decoding="async" width="980" height="459">
         <div class="hero-ov">
           <div class="hero-brand" data-i="slide5_brand">CoveCore</div>
           <h2 data-i="slide5_title">Stainless Steel Outdoor Kitchens — Mini to Flagship</h2>
@@ -614,7 +634,7 @@ a.hb-card:hover{border-color:#CBD5E1;box-shadow:0 10px 22px rgba(31,41,55,.08)}
         </div>
       </div>
       <div class="hero-slide">
-        <img class="hero-bg-img" src="./hero-slider-drilling-rig.webp" alt="ModuVilla Crawler Drilling Rig" decoding="async" width="980" height="459">
+        <img class="lh-bg" src="./hero-slider-drilling-rig.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"><img class="hero-bg-img" src="./hero-slider-drilling-rig.webp" alt="ModuVilla Crawler Drilling Rig" decoding="async" width="980" height="459">
         <div class="hero-ov">
           <div class="hero-brand" data-i="slide6_brand">ModuVilla</div>
           <h2 data-i="slide6_title">Crawler Drilling Rigs — 6 Models for Every Site</h2>
@@ -626,7 +646,7 @@ a.hb-card:hover{border-color:#CBD5E1;box-shadow:0 10px 22px rgba(31,41,55,.08)}
         </div>
       </div>
       <div class="hero-slide">
-        <img class="hero-bg-img" src="./hero-slider-industrial-tent.webp" alt="ModuVilla Industrial Warehouse Tent" decoding="async" width="980" height="459">
+        <img class="lh-bg" src="./hero-slider-industrial-tent.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"><img class="hero-bg-img" src="./hero-slider-industrial-tent.webp" alt="ModuVilla Industrial Warehouse Tent" decoding="async" width="980" height="459">
         <div class="hero-ov">
           <div class="hero-brand" data-i="slide7_brand">ModuVilla</div>
           <h2 data-i="slide7_title">Industrial Warehouse Tents — Container Shelters &amp; Arch Canopies</h2>
