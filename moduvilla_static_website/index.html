@@ -481,6 +481,9 @@ a.hb-card:hover{border-color:#CBD5E1;box-shadow:0 10px 22px rgba(31,41,55,.08)}
 .hb-doc-btn{display:inline-block;align-self:flex-start;background:#FFFFFF;border:1px solid #1F2937;color:#1F2937;padding:9px 18px;border-radius:999px;font-size:13px;font-weight:700;text-decoration:none}
 .hb-doc-btn:hover{background:#1F2937;color:#FFFFFF}
 .hb-vid-media{height:150px;background:#E5E7EB;color:#6B7280;display:grid;place-items:center;font-size:34px;border-radius:12px;margin-bottom:16px}
+.hb-doc-media{height:150px;background:#F3F4F6;border-radius:12px;margin-bottom:16px;overflow:hidden;display:grid;place-items:center}
+.hb-doc-media img{width:100%;height:100%;object-fit:contain;display:block}
+.hb-tech-track .hb-doc-btn{margin-top:auto}
 .hb-svc-num{font-size:13px;font-weight:800;letter-spacing:.08em;color:#ea580c;margin-bottom:8px}
 .hb-cta{text-align:center;max-width:760px;margin:0 auto}
 .hb-cta-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
@@ -504,12 +507,12 @@ a.hb-card:hover{border-color:#CBD5E1;box-shadow:0 10px 22px rgba(31,41,55,.08)}
 /* Uniform display slots: product always fully visible, never cropped/stretched. */
 .hero.lh-hero{height:clamp(400px,52vh,560px)}
 .lh-slide{background:#111827}
-.lh-slide img{object-fit:contain;object-position:center;z-index:1}
-.lh-slide img.lh-bg,.hero-slide img.lh-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(28px) brightness(.62);transform:scale(1.12);z-index:0}
+.lh-slide img{object-fit:cover;object-position:center;z-index:1;width:100%;height:100%}
+.lh-slide img.lh-bg,.hero-slide img.lh-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
 .lh-slide .lh-shade{z-index:1}
 .lh-slide .lh-ov{z-index:2}
 .hero-slide{background:#111827}
-.hero-slide .hero-bg-img{object-fit:contain;object-position:center;z-index:1}
+.hero-slide .hero-bg-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0}
 .prod-img-box img,.p-photo-box img{object-fit:contain!important;background:#FFFFFF}
 .fc-img{aspect-ratio:1/1;min-height:0!important}
 .svc-aud-media{aspect-ratio:4/3;min-height:0!important}
@@ -740,21 +743,21 @@ a.hb-card:hover{border-color:#CBD5E1;box-shadow:0 10px 22px rgba(31,41,55,.08)}
       <p data-i="hb_tech_sub">Everything you need to plan, install and maintain your products — manuals, specifications, drawings and installation videos.</p>
     </div>
     <div class="hb-marquee"><div class="hb-track hb-tech-track"><div class="hb-copy">
-      <div class="hb-doc-card"><h3 data-i="hb_tech_d1_t">Installation Manual</h3><p data-i="hb_tech_d1_p">Step-by-step installation guide for every product line.</p><a class="hb-doc-btn" href="#factory" data-i="hb_tech_req_doc">Request Documents</a></div>
-      <div class="hb-doc-card"><h3 data-i="hb_tech_d2_t">Technical Specifications</h3><p data-i="hb_tech_d2_p">Detailed dimensions, materials and load ratings.</p><a class="hb-doc-btn" href="#factory" data-i="hb_tech_req_doc">Request Documents</a></div>
-      <div class="hb-doc-card"><h3 data-i="hb_tech_d3_t">Maintenance Guide</h3><p data-i="hb_tech_d3_p">Care, cleaning and long-term maintenance advice.</p><a class="hb-doc-btn" href="#factory" data-i="hb_tech_req_doc">Request Documents</a></div>
-      <div class="hb-doc-card"><h3 data-i="hb_tech_d4_t">Drawings &amp; Dimensions</h3><p data-i="hb_tech_d4_p">Floor plans, CAD drawings and size charts on request.</p><a class="hb-doc-btn" href="#factory" data-i="hb_tech_req_doc">Request Documents</a></div>
-      <div class="hb-doc-card"><div class="hb-vid-media" aria-hidden="true">&#9654;</div><h3 data-i="hb_tech_v1_t">Pergola Installation</h3><p data-i="hb_tech_v1_p">Watch how our aluminum pergola is assembled on site.</p><a class="hb-doc-btn" href="#factory" data-i="hb_tech_req_vid">Request Video</a></div>
-      <div class="hb-doc-card"><div class="hb-vid-media" aria-hidden="true">&#9654;</div><h3 data-i="hb_tech_v2_t">Modular House Assembly</h3><p data-i="hb_tech_v2_p">From delivery to move-in — the full assembly process.</p><a class="hb-doc-btn" href="#factory" data-i="hb_tech_req_vid">Request Video</a></div>
-      <div class="hb-doc-card"><div class="hb-vid-media" aria-hidden="true">&#9654;</div><h3 data-i="hb_tech_v3_t">Outdoor Kitchen Setup</h3><p data-i="hb_tech_v3_p">Installing and connecting your outdoor kitchen module.</p><a class="hb-doc-btn" href="#factory" data-i="hb_tech_req_vid">Request Video</a></div>
+      <div class="hb-doc-card"><div class="hb-doc-media"><img src="./docs/thumbs/sunshade-louver-pergola-installation-instructions.jpg" alt="Sunshade Louver Pergola Installation Instructions" loading="lazy" decoding="async" width="600" height="338"></div><h3 data-i="hb_tech_d1_t">Installation Manual</h3><p data-i="hb_tech_d1_p">Step-by-step installation guide for every product line.</p><a class="hb-doc-btn" href="./docs/sunshade-louver-pergola-installation-instructions.pdf" download data-i="hb_tech_dl_doc">Download PDF</a></div>
+      <div class="hb-doc-card"><div class="hb-doc-media"><img src="./docs/thumbs/aluvilla-pergola-brochure.jpg" alt="AluVilla Pergola Brochure with Technical Specifications" loading="lazy" decoding="async" width="600" height="338"></div><h3 data-i="hb_tech_d2_t">Technical Specifications</h3><p data-i="hb_tech_d2_p">Detailed dimensions, materials and load ratings.</p><a class="hb-doc-btn" href="./docs/aluvilla-pergola-brochure.pdf" download data-i="hb_tech_dl_doc">Download PDF</a></div>
+      <div class="hb-doc-card"><div class="hb-doc-media"><img src="./docs/thumbs/180-series-electric-gazebo-installation-user-manual.jpg" alt="180 Series Electric Gazebo Installation and User Manual" loading="lazy" decoding="async" width="600" height="338"></div><h3 data-i="hb_tech_d3_t">Maintenance Guide</h3><p data-i="hb_tech_d3_p">Care, cleaning and long-term maintenance advice.</p><a class="hb-doc-btn" href="./docs/180-series-electric-gazebo-installation-user-manual.pdf" download data-i="hb_tech_dl_doc">Download PDF</a></div>
+      <div class="hb-doc-card"><div class="hb-doc-media" aria-hidden="true"><svg viewBox="0 0 24 24" width="64" height="64" fill="none" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg></div><h3 data-i="hb_tech_d4_t">Drawings &amp; Dimensions</h3><p data-i="hb_tech_d4_p">Floor plans, CAD drawings and size charts on request.</p><a class="hb-doc-btn" href="#factory" data-i="hb_tech_req_doc">Request Documents</a></div>
+      <div class="hb-doc-card"><div class="hb-vid-media" aria-hidden="true">&#9654;</div><h3 data-i="hb_tech_v1_t">Pergola Installation</h3><p data-i="hb_tech_v1_p">Watch how our aluminum pergola is assembled on site.</p><a class="hb-doc-btn" href="./technology-center#tc-install" data-i="hb_tech_watch_vid">Watch Video</a></div>
+      <div class="hb-doc-card"><div class="hb-vid-media" aria-hidden="true">&#9654;</div><h3 data-i="hb_tech_v2_t">Modular House Assembly</h3><p data-i="hb_tech_v2_p">From delivery to move-in — the full assembly process.</p><a class="hb-doc-btn" href="./technology-center#tc-install" data-i="hb_tech_watch_vid">Watch Video</a></div>
+      <div class="hb-doc-card"><div class="hb-vid-media" aria-hidden="true">&#9654;</div><h3 data-i="hb_tech_v3_t">Outdoor Kitchen Setup</h3><p data-i="hb_tech_v3_p">Installing and connecting your outdoor kitchen module.</p><a class="hb-doc-btn" href="./technology-center#tc-install" data-i="hb_tech_watch_vid">Watch Video</a></div>
     </div><div class="hb-copy" aria-hidden="true">
-      <div class="hb-doc-card"><h3 data-i="hb_tech_d1_t">Installation Manual</h3><p data-i="hb_tech_d1_p">Step-by-step installation guide for every product line.</p><a class="hb-doc-btn" tabindex="-1" href="#factory" data-i="hb_tech_req_doc">Request Documents</a></div>
-      <div class="hb-doc-card"><h3 data-i="hb_tech_d2_t">Technical Specifications</h3><p data-i="hb_tech_d2_p">Detailed dimensions, materials and load ratings.</p><a class="hb-doc-btn" tabindex="-1" href="#factory" data-i="hb_tech_req_doc">Request Documents</a></div>
-      <div class="hb-doc-card"><h3 data-i="hb_tech_d3_t">Maintenance Guide</h3><p data-i="hb_tech_d3_p">Care, cleaning and long-term maintenance advice.</p><a class="hb-doc-btn" tabindex="-1" href="#factory" data-i="hb_tech_req_doc">Request Documents</a></div>
-      <div class="hb-doc-card"><h3 data-i="hb_tech_d4_t">Drawings &amp; Dimensions</h3><p data-i="hb_tech_d4_p">Floor plans, CAD drawings and size charts on request.</p><a class="hb-doc-btn" tabindex="-1" href="#factory" data-i="hb_tech_req_doc">Request Documents</a></div>
-      <div class="hb-doc-card"><div class="hb-vid-media" aria-hidden="true">&#9654;</div><h3 data-i="hb_tech_v1_t">Pergola Installation</h3><p data-i="hb_tech_v1_p">Watch how our aluminum pergola is assembled on site.</p><a class="hb-doc-btn" tabindex="-1" href="#factory" data-i="hb_tech_req_vid">Request Video</a></div>
-      <div class="hb-doc-card"><div class="hb-vid-media" aria-hidden="true">&#9654;</div><h3 data-i="hb_tech_v2_t">Modular House Assembly</h3><p data-i="hb_tech_v2_p">From delivery to move-in — the full assembly process.</p><a class="hb-doc-btn" tabindex="-1" href="#factory" data-i="hb_tech_req_vid">Request Video</a></div>
-      <div class="hb-doc-card"><div class="hb-vid-media" aria-hidden="true">&#9654;</div><h3 data-i="hb_tech_v3_t">Outdoor Kitchen Setup</h3><p data-i="hb_tech_v3_p">Installing and connecting your outdoor kitchen module.</p><a class="hb-doc-btn" tabindex="-1" href="#factory" data-i="hb_tech_req_vid">Request Video</a></div>
+      <div class="hb-doc-card"><div class="hb-doc-media"><img src="./docs/thumbs/sunshade-louver-pergola-installation-instructions.jpg" alt="Sunshade Louver Pergola Installation Instructions" loading="lazy" decoding="async" width="600" height="338"></div><h3 data-i="hb_tech_d1_t">Installation Manual</h3><p data-i="hb_tech_d1_p">Step-by-step installation guide for every product line.</p><a class="hb-doc-btn" tabindex="-1" href="./docs/sunshade-louver-pergola-installation-instructions.pdf" download data-i="hb_tech_dl_doc">Download PDF</a></div>
+      <div class="hb-doc-card"><div class="hb-doc-media"><img src="./docs/thumbs/aluvilla-pergola-brochure.jpg" alt="AluVilla Pergola Brochure with Technical Specifications" loading="lazy" decoding="async" width="600" height="338"></div><h3 data-i="hb_tech_d2_t">Technical Specifications</h3><p data-i="hb_tech_d2_p">Detailed dimensions, materials and load ratings.</p><a class="hb-doc-btn" tabindex="-1" href="./docs/aluvilla-pergola-brochure.pdf" download data-i="hb_tech_dl_doc">Download PDF</a></div>
+      <div class="hb-doc-card"><div class="hb-doc-media"><img src="./docs/thumbs/180-series-electric-gazebo-installation-user-manual.jpg" alt="180 Series Electric Gazebo Installation and User Manual" loading="lazy" decoding="async" width="600" height="338"></div><h3 data-i="hb_tech_d3_t">Maintenance Guide</h3><p data-i="hb_tech_d3_p">Care, cleaning and long-term maintenance advice.</p><a class="hb-doc-btn" tabindex="-1" href="./docs/180-series-electric-gazebo-installation-user-manual.pdf" download data-i="hb_tech_dl_doc">Download PDF</a></div>
+      <div class="hb-doc-card"><div class="hb-doc-media" aria-hidden="true"><svg viewBox="0 0 24 24" width="64" height="64" fill="none" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg></div><h3 data-i="hb_tech_d4_t">Drawings &amp; Dimensions</h3><p data-i="hb_tech_d4_p">Floor plans, CAD drawings and size charts on request.</p><a class="hb-doc-btn" tabindex="-1" href="#factory" data-i="hb_tech_req_doc">Request Documents</a></div>
+      <div class="hb-doc-card"><div class="hb-vid-media" aria-hidden="true">&#9654;</div><h3 data-i="hb_tech_v1_t">Pergola Installation</h3><p data-i="hb_tech_v1_p">Watch how our aluminum pergola is assembled on site.</p><a class="hb-doc-btn" tabindex="-1" href="./technology-center#tc-install" data-i="hb_tech_watch_vid">Watch Video</a></div>
+      <div class="hb-doc-card"><div class="hb-vid-media" aria-hidden="true">&#9654;</div><h3 data-i="hb_tech_v2_t">Modular House Assembly</h3><p data-i="hb_tech_v2_p">From delivery to move-in — the full assembly process.</p><a class="hb-doc-btn" tabindex="-1" href="./technology-center#tc-install" data-i="hb_tech_watch_vid">Watch Video</a></div>
+      <div class="hb-doc-card"><div class="hb-vid-media" aria-hidden="true">&#9654;</div><h3 data-i="hb_tech_v3_t">Outdoor Kitchen Setup</h3><p data-i="hb_tech_v3_p">Installing and connecting your outdoor kitchen module.</p><a class="hb-doc-btn" tabindex="-1" href="./technology-center#tc-install" data-i="hb_tech_watch_vid">Watch Video</a></div>
     </div></div></div></div>
   <div class="hb-more-wrap"><a class="hb-cta-more" href="./technology-center" data-factory-link="tech" data-i="hb_view_more">View More →</a></div></section>
 
@@ -1178,7 +1181,7 @@ var UI={
     hb_tech_v3_t:"Outdoor Kitchen Setup",
     hb_tech_v3_p:"Installing and connecting your outdoor kitchen module.",
     hb_tech_req_doc:"Request Documents",
-    hb_tech_req_vid:"Request Video",
+    hb_tech_req_vid:"Request Video", hb_tech_dl_doc:"Download PDF", hb_tech_watch_vid:"Watch Video",
     hb_svc_t:"Our Service Philosophy",
     hb_svc_sub:"We do not just ship products — we stay with you from the first question to long after delivery.",
     hb_svc_i1_t:"Pre-Sales Consultation",
@@ -1297,7 +1300,7 @@ var UI={
     hb_tech_v3_t:"تجهيز المطبخ الخارجي",
     hb_tech_v3_p:"تركيب وتوصيل وحدة المطبخ الخارجي.",
     hb_tech_req_doc:"طلب المستندات",
-    hb_tech_req_vid:"طلب الفيديو",
+    hb_tech_req_vid:"طلب الفيديو", hb_tech_dl_doc:"تنزيل PDF", hb_tech_watch_vid:"مشاهدة الفيديو",
     hb_svc_t:"فلسفة خدمتنا",
     hb_svc_sub:"نحن لا نشحن المنتجات فقط — نبقى معك من أول سؤال حتى ما بعد التسليم بوقت طويل.",
     hb_svc_i1_t:"استشارة ما قبل البيع",
@@ -1416,7 +1419,7 @@ var UI={
     hb_tech_v3_t:"Instalación de Cocina Exterior",
     hb_tech_v3_p:"Instalación y conexión de su módulo de cocina exterior.",
     hb_tech_req_doc:"Solicitar Documentos",
-    hb_tech_req_vid:"Solicitar Video",
+    hb_tech_req_vid:"Solicitar Video", hb_tech_dl_doc:"Descargar PDF", hb_tech_watch_vid:"Ver Video",
     hb_svc_t:"Nuestra Filosofía de Servicio",
     hb_svc_sub:"No solo enviamos productos: lo acompañamos desde la primera pregunta hasta mucho después de la entrega.",
     hb_svc_i1_t:"Consulta Preventa",
@@ -1535,7 +1538,7 @@ var UI={
     hb_tech_v3_t:"Aufbau der Außenküche",
     hb_tech_v3_p:"Installation und Anschluss Ihres Außenküchenmoduls.",
     hb_tech_req_doc:"Dokumente Anfragen",
-    hb_tech_req_vid:"Video Anfragen",
+    hb_tech_req_vid:"Video Anfragen", hb_tech_dl_doc:"PDF Herunterladen", hb_tech_watch_vid:"Video Ansehen",
     hb_svc_t:"Unsere Servicephilosophie",
     hb_svc_sub:"Wir versenden nicht nur Produkte — wir begleiten Sie von der ersten Frage bis lange nach der Lieferung.",
     hb_svc_i1_t:"Beratung vor dem Kauf",
@@ -1654,7 +1657,7 @@ var UI={
     hb_tech_v3_t:"Installation de la Cuisine Extérieure",
     hb_tech_v3_p:"Installation et raccordement de votre module de cuisine extérieure.",
     hb_tech_req_doc:"Demander les Documents",
-    hb_tech_req_vid:"Demander la Vidéo",
+    hb_tech_req_vid:"Demander la Vidéo", hb_tech_dl_doc:"Télécharger le PDF", hb_tech_watch_vid:"Regarder la Vidéo",
     hb_svc_t:"Notre Philosophie de Service",
     hb_svc_sub:"Nous ne nous contentons pas d’expédier des produits — nous restons à vos côtés de la première question jusqu’à longtemps après la livraison.",
     hb_svc_i1_t:"Conseil Avant-Vente",
@@ -1773,7 +1776,7 @@ var UI={
     hb_tech_v3_t:"Установка Уличной Кухни",
     hb_tech_v3_p:"Установка и подключение модуля уличной кухни.",
     hb_tech_req_doc:"Запросить Документы",
-    hb_tech_req_vid:"Запросить Видео",
+    hb_tech_req_vid:"Запросить Видео", hb_tech_dl_doc:"Скачать PDF", hb_tech_watch_vid:"Смотреть Видео",
     hb_svc_t:"Наша Философия Обслуживания",
     hb_svc_sub:"Мы не просто отправляем продукцию — мы остаёмся с вами от первого вопроса и ещё долго после доставки.",
     hb_svc_i1_t:"Консультация Перед Покупкой",
