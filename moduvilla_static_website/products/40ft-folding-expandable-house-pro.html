@@ -392,7 +392,10 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
         <div class="fc-ph" hidden><span data-gal-label="gal_img_5">Image 5</span></div>
       </div>
       <div class="fc-slide" data-kind="video">
-        <div class="fc-ph"><span data-gal-label="gal_video">Video</span><span class="fc-ph-hint" data-gal-label="gal_video_hint">Video coming soon</span></div>
+        <video controls preload="metadata" playsinline aria-label="40FT Folding Expandable House Pro — Video">
+          <source src="../40ft-folding-expandable-house-pro-video.mp4" type="video/mp4" onerror="fcVideoError(this)">
+        </video>
+        <div class="fc-ph" hidden><span data-gal-label="gal_video">Video</span><span class="fc-ph-hint" data-gal-label="gal_video_hint">Video coming soon</span></div>
       </div>
         <button type="button" class="fc-arrow fc-prev" onclick="fcGo(-1)" aria-label="Previous">‹</button>
         <button type="button" class="fc-arrow fc-next" onclick="fcGo(1)" aria-label="Next">›</button>
