@@ -113,13 +113,14 @@
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  
     <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/hot-air-balloons"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/hot-air-balloons?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/hot-air-balloons?lang=ar"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/hot-air-balloons?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/hot-air-balloons?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/hot-air-balloons?lang=fr"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/hot-air-balloons?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/hot-air-balloons"/>
   </url>
 
   <!-- 8. 户外凉棚系列页 (outdoor-pergolas) -->
@@ -2600,13 +2601,14 @@
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  
     <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/tethered-passenger-hot-air-balloon"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/tethered-passenger-hot-air-balloon?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/tethered-passenger-hot-air-balloon?lang=ar"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/tethered-passenger-hot-air-balloon?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/tethered-passenger-hot-air-balloon?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/tethered-passenger-hot-air-balloon?lang=fr"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/tethered-passenger-hot-air-balloon?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/tethered-passenger-hot-air-balloon"/>
   </url>
   <!-- 39. 热气球产品页：Free-Flight Passenger Sightseeing Hot Air Balloon (AX-7 Orange Classic) -->
   <url>
@@ -2614,13 +2616,14 @@
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  
     <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon?lang=ar"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon?lang=fr"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/free-flight-passenger-hot-air-balloon"/>
   </url>
   <!-- 40. 热气球产品页：Rainbow Stripe Tethered Passenger Hot Air Balloon (AX-7T Scenic) -->
   <url>
@@ -2628,13 +2631,14 @@
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  
     <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon?lang=ar"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon?lang=fr"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/rainbow-stripe-tethered-hot-air-balloon"/>
   </url>
   <!-- 41. 热气球产品页：Custom Themed Tethered Hot Air Balloon (AX-7T Hug U / Event & Brand) -->
   <url>
@@ -2642,13 +2646,14 @@
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  
     <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon?lang=ar"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon?lang=fr"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/custom-themed-tethered-hot-air-balloon"/>
   </url>
   <!-- 42. 热气球产品页：Rainbow Diamond Passenger Sightseeing Hot Air Balloon (AX-7 Scenic) -->
   <url>
@@ -2656,13 +2661,14 @@
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  
     <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon?lang=ar"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon?lang=fr"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/rainbow-diamond-passenger-hot-air-balloon"/>
   </url>
   <!-- 43. 热气球产品页：High-Capacity Free-Flight Passenger Hot Air Balloon (AX-9 / 12–16 Pax) -->
   <url>
@@ -2670,13 +2676,14 @@
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  
     <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon?lang=ar"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon?lang=fr"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/high-capacity-passenger-hot-air-balloon"/>
   </url>
 
 
@@ -24658,5 +24665,460 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/machinery/transporter-chassis"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/machinery/transporter-chassis"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/machinery/transporter-chassis"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ar/hot-air-balloons</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/hot-air-balloons"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/es/hot-air-balloons</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/hot-air-balloons"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/de/hot-air-balloons</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/hot-air-balloons"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/fr/hot-air-balloons</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/hot-air-balloons"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ru/hot-air-balloons</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/hot-air-balloons"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/hot-air-balloons"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ar/custom-themed-tethered-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/custom-themed-tethered-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/es/custom-themed-tethered-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/custom-themed-tethered-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/de/custom-themed-tethered-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/custom-themed-tethered-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/fr/custom-themed-tethered-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/custom-themed-tethered-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ru/custom-themed-tethered-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/custom-themed-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/custom-themed-tethered-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ar/free-flight-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/free-flight-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/es/free-flight-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/free-flight-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/de/free-flight-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/free-flight-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/fr/free-flight-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/free-flight-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ru/free-flight-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/free-flight-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/free-flight-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ar/high-capacity-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/high-capacity-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/es/high-capacity-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/high-capacity-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/de/high-capacity-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/high-capacity-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/fr/high-capacity-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/high-capacity-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ru/high-capacity-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/high-capacity-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/high-capacity-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ar/rainbow-diamond-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/rainbow-diamond-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/es/rainbow-diamond-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/rainbow-diamond-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/de/rainbow-diamond-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/rainbow-diamond-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/fr/rainbow-diamond-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/rainbow-diamond-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ru/rainbow-diamond-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/rainbow-diamond-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/rainbow-diamond-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ar/rainbow-stripe-tethered-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/rainbow-stripe-tethered-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/es/rainbow-stripe-tethered-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/rainbow-stripe-tethered-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/de/rainbow-stripe-tethered-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/rainbow-stripe-tethered-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/fr/rainbow-stripe-tethered-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/rainbow-stripe-tethered-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ru/rainbow-stripe-tethered-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/rainbow-stripe-tethered-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/rainbow-stripe-tethered-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ar/tethered-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/tethered-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/es/tethered-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/tethered-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/de/tethered-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/tethered-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/fr/tethered-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/tethered-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ru/tethered-passenger-hot-air-balloon</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/tethered-passenger-hot-air-balloon"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/tethered-passenger-hot-air-balloon"/>
   </url>
 </urlset>
