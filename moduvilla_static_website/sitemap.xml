@@ -5,16 +5,16 @@
   <!-- 1. 首页 (moduvilla.com) -->
   <url>
     <loc>https://moduvilla.com/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/?lang=ar"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/?lang=fr"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/"/>
   </url>
 
   <!-- 2. 博客中心 (blog-articles) -->
@@ -4740,15 +4740,15 @@
   <!-- FACTORY pages: Company Profile / Workshops / Online Showroom / Technology Center (new, 2026-11-30) -->
   <url>
     <loc>https://moduvilla.com/company-profile</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/company-profile"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/company-profile?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/company-profile?lang=ar"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/company-profile?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/company-profile?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/company-profile?lang=fr"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/company-profile?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/company-profile"/>
   </url>
 
   <url>
@@ -25120,5 +25120,135 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/tethered-passenger-hot-air-balloon"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/tethered-passenger-hot-air-balloon"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/tethered-passenger-hot-air-balloon"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ar/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/es/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/de/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/fr/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ru/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ar/company-profile</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/company-profile"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/es/company-profile</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/company-profile"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/de/company-profile</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/company-profile"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/fr/company-profile</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/company-profile"/>
+  </url>
+  <url>
+    <loc>https://moduvilla.com/ru/company-profile</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/es/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/de/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/company-profile"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/company-profile"/>
   </url>
 </urlset>
