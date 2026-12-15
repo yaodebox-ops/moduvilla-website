@@ -825,9 +825,61 @@ mask-image:linear-gradient(to right,transparent 0,#000 40px,#000 calc(100% - 40p
 .other-grid>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}
 }
 </style>
+<style id="mv-layout-fix4-2026-12-15">
+/* ===== 1. CoveCore hero card: new full-frame image locked to its ratio,
+   scoped by filename so other brand hero-media cards are untouched. ===== */
+.hero-media img[src*="covecore-outdoor-hero-card"]{width:100%;height:auto;aspect-ratio:32/15;object-fit:cover;display:block}
+/* ===== 2a. CTA contrast. WhatsApp phone button was white on #25D366
+   (1.98:1); dark green keeps the WhatsApp identity, white text now 6.6:1.
+   Gold buttons (#C19A5B) had white text at 2.61:1; navy text on the same
+   gold is 5.85:1. Brand colours themselves are unchanged. ===== */
+.hb-cta-wa{background:#0B6B3A!important;color:#FFFFFF!important}
+.hb-cta-quote{background:#C19A5B!important;color:#12263F!important}
+.btn-primary,.btn-orange,.btn-quote,.quote-btn,.nav-cta,.hero-cta a.d,.mm-cta{color:#12263F!important}
+/* ===== 2b. Explore More pills: equal width already on desktop, but long
+   names wrapped to 2 lines and stretched their row. Reserve the 2-line
+   height everywhere so all pills in a row match; mobile gets equal
+   2-column pills instead of ragged widths. No text is truncated. ===== */
+.mv-explore .mv-explore-pills{align-items:stretch}
+.mv-explore .cat-btn{min-height:54px;box-sizing:border-box;justify-content:center;text-align:center;line-height:1.25;overflow-wrap:break-word;hyphens:auto}
+@media(max-width:1000px){.mv-explore .cat-btn{min-height:48px}}
+@media(max-width:640px){.mv-explore .cat-btn{flex:1 1 calc(50% - 5px);max-width:calc(50% - 5px);padding:8px 10px}}
+/* ===== 2c. Landing product cards: rows differed by 20-38px because title
+   (1 vs 2 lines) and meta (1 vs 2 lines) heights varied. Reserve 2 lines
+   for both on tablet/desktop; longer titles still grow (nothing is cut
+   off). Mobile 2-column cards are left alone. ===== */
+@media(min-width:641px){
+#productGrid .card-body h3{min-height:2.8em}
+#productGrid .card-body .meta{min-height:2.6em}
+}
+/* ===== 2d. Detail pages: Highlights cards were stretched to the tallest
+   card with the lower half empty; let each card hug its content and trim
+   padding. Spec double tables: stretch both to the same bottom edge
+   (rows absorb the difference, text stays top-aligned). ===== */
+#tHighlights{align-items:start!important}
+#tHighlights .feat-card{height:auto!important;padding:18px 20px}
+@media(min-width:961px){
+.spec-cols{align-items:stretch!important}
+.spec-cols>.spec-table{height:100%}
+.spec-cols>.spec-table td{vertical-align:top}
+}
+/* ===== 2e. Mobile header: topbar (contact lines + address) plus nav took
+   ~180px. Compact the topbar to one line (email + phone; address line and
+   brand/labels hidden on small screens only - still in footer/float),
+   tighten nav padding. Quote / language / menu entries stay visible. ===== */
+@media(max-width:820px){
+.topbar{justify-content:center;text-align:center;padding:6px 10px!important;font-size:11px;gap:2px 6px;line-height:1.35}
+.topbar>div:last-child{display:none}
+.topbar b,.topbar [data-i="topbar_email_label"],.topbar [data-i="topbar_tel_label"]{display:none}
+.nav{padding:10px 14px!important;row-gap:8px}
+.nav-right{gap:10px!important}
+.nav-cta{padding:8px 12px!important;font-size:12px!important}
+.lang-btn{padding:6px 9px!important}
+}
+</style>
 </head>
 <body id="top">
-<noscript><div style="padding:16px;background:#FFFFFF;color:#1F2937;text-align:center;font-size:14px"><strong>Global Modular Homes, Prefab Villas & Outdoor Solutions | ModuVilla</strong><br>Contact: dasleben@moduvilla.com | +86 185 6179 0765. <a href="https://moduvilla.com/?lang=en">English</a></div></noscript>
+<noscript><div style="padding:16px;background:#FFFFFF;color:#1F2937;text-align:center;font-size:14px"><strong>Global Modular Homes, Prefab Villas & Outdoor Solutions | ModuVilla</strong><br>Contact: dasleben@moduvilla.com | +86 185 6179 0765. <a href="https://moduvilla.com/" hreflang="en" onclick="try{localStorage.setItem('moduvilla_lang','en')}catch(e){}">English</a></div></noscript>
 
 <!-- 顶部通栏 -->
 <div class="topbar">
@@ -851,12 +903,12 @@ mask-image:linear-gradient(to right,transparent 0,#000 40px,#000 calc(100% - 40p
       <div class="lang" id="langDrop">
         <button class="lang-btn" type="button" onclick="event.stopPropagation();document.getElementById('langDrop').classList.toggle('open')">🌐 <span id="curLang">EN</span> ▾</button>
         <div class="lang-menu">
-          <a href="?lang=en" onclick="event.preventDefault();setLang('en')">English</a>
-          <a href="?lang=ar" onclick="event.preventDefault();setLang('ar')">العربية</a>
-          <a href="?lang=es" onclick="event.preventDefault();setLang('es')">Español</a>
-          <a href="?lang=de" onclick="event.preventDefault();setLang('de')">Deutsch</a>
-          <a href="?lang=fr" onclick="event.preventDefault();setLang('fr')">Français</a>
-          <a href="?lang=ru" onclick="event.preventDefault();setLang('ru')">Русский</a>
+          <a href="https://moduvilla.com/" onclick="try{localStorage.setItem('moduvilla_lang','en')}catch(e){}" hreflang="en">English</a>
+          <a href="https://moduvilla.com/ar/" onclick="try{localStorage.setItem('moduvilla_lang','ar')}catch(e){}" hreflang="ar">العربية</a>
+          <a href="https://moduvilla.com/es/" onclick="try{localStorage.setItem('moduvilla_lang','es')}catch(e){}" hreflang="es">Español</a>
+          <a href="https://moduvilla.com/de/" onclick="try{localStorage.setItem('moduvilla_lang','de')}catch(e){}" hreflang="de">Deutsch</a>
+          <a href="https://moduvilla.com/fr/" onclick="try{localStorage.setItem('moduvilla_lang','fr')}catch(e){}" hreflang="fr">Français</a>
+          <a href="https://moduvilla.com/ru/" onclick="try{localStorage.setItem('moduvilla_lang','ru')}catch(e){}" hreflang="ru">Русский</a>
         </div>
       </div>
       <button class="ham" type="button" aria-label="Open navigation menu" aria-controls="mobileMenu" aria-expanded="false" onclick="toggleMobileMenu()">☰</button>
@@ -1013,7 +1065,10 @@ mask-image:linear-gradient(to right,transparent 0,#000 40px,#000 calc(100% - 40p
     <div class="grid" id="productGrid"></div>
   </section>
 
-<script>/* hb-blocks 2026-11-30: grey-placeholder fallback, same as outdoor-pergolas showcase (modelImgError): hide the failed img, show the sibling .model-ph span. Defined here, before the new sections that use it in onerror. */function modelImgError(img){img.style.display="none";var ph=img.parentElement?img.parentElement.querySelector(".model-ph"):null;if(ph)ph.hidden=false;}</script>
+<script>
+var MV_DELETED={"/blog-flatbed-car-hauler-buying-guide":1,"/car-hauler-trailers":1,"/fence-utility-trailers":1,"/flatbed-trailers":1,"/moduvilla-trailers":1,"/products/20ft-flatbed-trailer":1,"/products/30ft-flatbed-trailer":1,"/products/car-hauler-trailer":1,"/products/fence-dual-purpose-trailer":1,"/products/fence-utility-trailer":1,"/products/fenced-flatbed-trailer":1,"/products/flatbed-trailer":1,"/products/flatbed-trailer-4pro":1,"/products/flatbed-trailer-4pro-plus":1,"/products/flatbed-trailer-basic":1,"/products/professional-race-car-trailer":1,"/products/race-car-trailer-2pro":1,"/products/race-car-trailer-das":1,"/products/race-car-trailer-moduvilla":1,"/products/retractable-flatbed-trailer":1,"/products/trailer-mounted-mobile-toilet":1};
+function mvLangUrl(u,l){/*mv-lang-v2*/try{if(!u||u.charAt(0)==="#")return u;var x=new URL(u,location.href);if(x.hostname!=="moduvilla.com")return u;var p=x.pathname;if(/\.(jpg|jpeg|png|webp|gif|svg|ico|mp4|webm|pdf|zip|css|js|txt|xml|json|mp3|wav|avif)$/i.test(p))return x.href;p=p.replace(/^\/(ar|es|de|fr|ru)(?=\/|$)/,"");if(p===""||p==="/index.html"||p==="/index")p="/";else p=p.replace(/\.html$/,"").replace(/\/index$/,"/");if(typeof MV_DELETED!=="undefined"&&MV_DELETED[p])p="/";x.searchParams.delete("lang");var q=x.searchParams.toString();if(l&&l!=="en")p="/"+l+(p==="/"?"/":p);return "https://moduvilla.com"+p+(q?"?"+q:"")+x.hash}catch(e){return u}}
+/* hb-blocks 2026-11-30: grey-placeholder fallback, same as outdoor-pergolas showcase (modelImgError): hide the failed img, show the sibling .model-ph span. Defined here, before the new sections that use it in onerror. */function modelImgError(img){img.style.display="none";var ph=img.parentElement?img.parentElement.querySelector(".model-ph"):null;if(ph)ph.hidden=false;}</script>
 
   <section id="hb-factory" class="sec">
     <div class="head">
@@ -2501,19 +2556,7 @@ function G(id){return document.getElementById(id)}
 function prodTitle(p){var t=TYPE[curLang][p.id]||TYPE.en[p.id];return p.brand?p.brand+"-"+t:t}
 function pairText(pair){var L=AL[curLang]||AL.en,V=AV[curLang]||AV.en;return (L[pair[0]]||pair[0])+": "+(V[pair[1]]||pair[1])}
 
-function syncPageLinks(lang){
-  var pages=["./outdoor-pergolas","./large-tents","./building-materials","./construction-machinery","./hot-air-balloons","./blog-articles","./faq","./products/modular-house","./products/triangle-a-frame-house","./products/folding-expandable-house","./products/container-house","./products/mobile-toilet","./products/wooden-cabin","./pergola-4-series","./pergola-4pro-series","./products/pergola-smart","./products/outdoor-kitchen","./products/container-pool","./modular-prefab-homes","./folding-expandable-homes","./shipping-container-homes","./a-frame-triangle-homes","./wooden-prefab-cabins","./portable-mobile-toilets","./products/outdoor-kitchen","./container-swimming-pools","./privacy-notice"];
-  var suffix=lang&&lang!=="en"?"?lang="+encodeURIComponent(lang):"";
-  document.querySelectorAll("a[href]").forEach(function(a){
-    var raw=a.getAttribute("href")||"";
-    var hashIdx=raw.indexOf("#");
-    var hash=hashIdx!==-1?raw.slice(hashIdx):"";
-    var base=(hashIdx!==-1?raw.slice(0,hashIdx):raw).split("?")[0].replace(/\.html$/i,"");
-    if(pages.indexOf(base)!==-1){
-      a.setAttribute("href",base+suffix+hash);
-    }
-  });
-}
+function syncPageLinks(lang){document.querySelectorAll("a[href]").forEach(function(a){if(a.hasAttribute("hreflang"))return;var raw=a.getAttribute("href")||"";if(!raw||raw.charAt(0)==="#"||/^(mailto:|tel:|javascript:)/i.test(raw))return;try{var x=new URL(raw,location.href);if(x.hostname!=="moduvilla.com")return;var m=x.pathname.match(/^\/(ar|es|de|fr|ru)(?=\/|$)/);if(m&&m[1]!==lang)return;}catch(e){return;}var next=mvLangUrl(raw,lang);if(next!==raw)a.setAttribute("href",next);})}
 
 function filterProducts(cat, btn){
   curCategory = cat || "all";
@@ -2531,7 +2574,7 @@ function renderProducts(){
     var d=document.createElement("a");
     d.className="card";
     var targetUrl=(p.url||("./products/"+p.id)).replace(/\.html$/i,"");
-    d.href=(curLang&&curLang!=="en")?(targetUrl+"?lang="+encodeURIComponent(curLang)):targetUrl;
+    d.href=(curLang&&curLang!=="en")?(mvLangUrl(targetUrl,curLang)):targetUrl;
     d.setAttribute("aria-label",prodTitle(p)+" — view details");
     var meta=p.meta.map(pairText).join(" | ");
     var img=document.createElement("img");
@@ -2578,7 +2621,7 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 function setLang(l,opts){
   opts=opts||{};if(!UI[l])l="en";var y=window.scrollY;curLang=l;var c=G("curLang");if(c)c.textContent=l.toUpperCase();var rtl=l==="ar";document.documentElement.lang=l;document.documentElement.dir=rtl?"rtl":"ltr";document.body.dir=rtl?"rtl":"ltr";var s=SEO[l]||SEO.en;document.title=s.t;var d=G("seo-desc");if(d)d.setAttribute("content",s.d);
   
-  var canonicalUrl = l === "en" ? "https://moduvilla.com/" : "https://moduvilla.com/?lang=" + l;
+  var canonicalUrl = l === "en" ? "https://moduvilla.com/" : mvLangUrl("https://moduvilla.com/",l);
   var cu = G("seo-canonical"); if(cu) cu.href = canonicalUrl;
   var ou = G("seo-og-url"); if(ou) ou.setAttribute("content", canonicalUrl);
 
@@ -2604,7 +2647,7 @@ function setLang(l,opts){
     openBlogReader(window.currentActiveBlogKey);
   }
 
-  var m=G("modal");if(m&&m.classList.contains("open")&&m.dataset.currentId)updateModalContent(m.dataset.currentId);var ld=G("langDrop");if(ld)ld.classList.remove("open");try{localStorage.setItem("moduvilla_lang",l)}catch(e){}try{var u=new URL(location.href);if(l==="en"){u.searchParams.delete("lang")}else{u.searchParams.set("lang",l)}history.replaceState(null,"",u.pathname+u.search+u.hash)}catch(e){}if(!opts.skip) requestAnimationFrame(function(){window.scrollTo(0,y)})
+  var m=G("modal");if(m&&m.classList.contains("open")&&m.dataset.currentId)updateModalContent(m.dataset.currentId);var ld=G("langDrop");if(ld)ld.classList.remove("open");try{localStorage.setItem("moduvilla_lang",l)}catch(e){}try{var u=new URL(location.href);if(l==="en"){u.searchParams.delete("lang")}else{u.searchParams.delete("lang")}history.replaceState(null,"",u.pathname+u.search+u.hash)}catch(e){}if(!opts.skip) requestAnimationFrame(function(){window.scrollTo(0,y)})
  /* wa-synclang 2026-11-26: hero height changed with the language; recompute the WA-button threshold now, no scroll needed */ if(window.syncWa)window.syncWa();}
 
 function updateModalContent(id){var p=PRODUCTS.find(function(x){return x.id===id});if(!p)return;var t=G("mTitle");if(t)t.textContent=prodTitle(p);var img=G("mImg");if(img){img.style.display="block";img.onerror=function(){this.onerror=null;this.style.display="none";this.setAttribute("aria-hidden","true")};img.src=p.img;img.alt=prodTitle(p)}renderSpecs(id);var msg="Hello YAODENIGUAN Team,\n\nI am interested in:\n\nProduct: "+prodTitle(p)+"\n\nPlease send me: 1. Specifications 2. Sizes 3. Photos/Videos 4. FOB/CIF quotation 5. Shipping info\n\nSent from YAODENIGUAN website.";var wa=G("modalWhatsApp");if(wa)wa.href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);var em=G("modalEmail");if(em)em.href="mailto:"+EMAIL+"?subject="+encodeURIComponent("Product Inquiry: "+prodTitle(p))+"&body="+encodeURIComponent(msg)}

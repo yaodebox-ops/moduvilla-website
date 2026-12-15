@@ -11,7 +11,7 @@
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 
-<link rel="preload" as="image" href="https://moduvilla.com/hero-slider-covecore-outdoor-kitchen-system.webp" fetchpriority="high">
+<link rel="preload" as="image" href="https://moduvilla.com/covecore-outdoor-hero-card.jpg" fetchpriority="high">
 
 
 
@@ -870,11 +870,66 @@ mask-image:linear-gradient(to right,transparent 0,#000 40px,#000 calc(100% - 40p
 .other-grid>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}
 }
 </style>
+<style id="mv-layout-fix4-2026-12-15">
+/* ===== 1. CoveCore hero card: new full-frame image locked to its ratio,
+   scoped by filename so other brand hero-media cards are untouched. ===== */
+.hero-media img[src*="covecore-outdoor-hero-card"]{width:100%;height:auto;aspect-ratio:32/15;object-fit:cover;display:block}
+/* ===== 2a. CTA contrast. WhatsApp phone button was white on #25D366
+   (1.98:1); dark green keeps the WhatsApp identity, white text now 6.6:1.
+   Gold buttons (#C19A5B) had white text at 2.61:1; navy text on the same
+   gold is 5.85:1. Brand colours themselves are unchanged. ===== */
+.hb-cta-wa{background:#0B6B3A!important;color:#FFFFFF!important}
+.hb-cta-quote{background:#C19A5B!important;color:#12263F!important}
+.btn-primary,.btn-orange,.btn-quote,.quote-btn,.nav-cta,.hero-cta a.d,.mm-cta{color:#12263F!important}
+/* ===== 2b. Explore More pills: equal width already on desktop, but long
+   names wrapped to 2 lines and stretched their row. Reserve the 2-line
+   height everywhere so all pills in a row match; mobile gets equal
+   2-column pills instead of ragged widths. No text is truncated. ===== */
+.mv-explore .mv-explore-pills{align-items:stretch}
+.mv-explore .cat-btn{min-height:54px;box-sizing:border-box;justify-content:center;text-align:center;line-height:1.25;overflow-wrap:break-word;hyphens:auto}
+@media(max-width:1000px){.mv-explore .cat-btn{min-height:48px}}
+@media(max-width:640px){.mv-explore .cat-btn{flex:1 1 calc(50% - 5px);max-width:calc(50% - 5px);padding:8px 10px}}
+/* ===== 2c. Landing product cards: rows differed by 20-38px because title
+   (1 vs 2 lines) and meta (1 vs 2 lines) heights varied. Reserve 2 lines
+   for both on tablet/desktop; longer titles still grow (nothing is cut
+   off). Mobile 2-column cards are left alone. ===== */
+@media(min-width:641px){
+#productGrid .card-body h3{min-height:2.8em}
+#productGrid .card-body .meta{min-height:2.6em}
+}
+/* ===== 2d. Detail pages: Highlights cards were stretched to the tallest
+   card with the lower half empty; let each card hug its content and trim
+   padding. Spec double tables: stretch both to the same bottom edge
+   (rows absorb the difference, text stays top-aligned). ===== */
+#tHighlights{align-items:start!important}
+#tHighlights .feat-card{height:auto!important;padding:18px 20px}
+@media(min-width:961px){
+.spec-cols{align-items:stretch!important}
+.spec-cols>.spec-table{height:100%}
+.spec-cols>.spec-table td{vertical-align:top}
+}
+/* ===== 2e. Mobile header: topbar (contact lines + address) plus nav took
+   ~180px. Compact the topbar to one line (email + phone; address line and
+   brand/labels hidden on small screens only - still in footer/float),
+   tighten nav padding. Quote / language / menu entries stay visible. ===== */
+@media(max-width:820px){
+.topbar{justify-content:center;text-align:center;padding:6px 10px!important;font-size:11px;gap:2px 6px;line-height:1.35}
+.topbar>div:last-child{display:none}
+.topbar b,.topbar [data-i="topbar_email_label"],.topbar [data-i="topbar_tel_label"]{display:none}
+.nav{padding:10px 14px!important;row-gap:8px}
+.nav-right{gap:10px!important}
+.nav-cta{padding:8px 12px!important;font-size:12px!important}
+.lang-btn{padding:6px 9px!important}
+}
+</style>
 </head>
 <body id="top">
 <!-- CoveCore splash 2026-12-01: desktop-only brand intro (логотип + slogan + tagline), dismiss 1s after the entrance animation ends (5s safety cap), click to skip. -->
 <div class="cc-splash" id="ccSplash" role="presentation"><img src="https://moduvilla.com/logo-covecore.png" alt="CoveCore"><p>Где архитектура встречается с природой</p><p class="sub">Поставщик решений для уличного барбекю для семейных встреч</p></div>
 <script id="cc-splash-js">
+var MV_DELETED={"/blog-flatbed-car-hauler-buying-guide":1,"/car-hauler-trailers":1,"/fence-utility-trailers":1,"/flatbed-trailers":1,"/moduvilla-trailers":1,"/products/20ft-flatbed-trailer":1,"/products/30ft-flatbed-trailer":1,"/products/car-hauler-trailer":1,"/products/fence-dual-purpose-trailer":1,"/products/fence-utility-trailer":1,"/products/fenced-flatbed-trailer":1,"/products/flatbed-trailer":1,"/products/flatbed-trailer-4pro":1,"/products/flatbed-trailer-4pro-plus":1,"/products/flatbed-trailer-basic":1,"/products/professional-race-car-trailer":1,"/products/race-car-trailer-2pro":1,"/products/race-car-trailer-das":1,"/products/race-car-trailer-moduvilla":1,"/products/retractable-flatbed-trailer":1,"/products/trailer-mounted-mobile-toilet":1};
+function mvLangUrl(u,l){/*mv-lang-v2*/try{if(!u||u.charAt(0)==="#")return u;var x=new URL(u,location.href);if(x.hostname!=="moduvilla.com")return u;var p=x.pathname;if(/\.(jpg|jpeg|png|webp|gif|svg|ico|mp4|webm|pdf|zip|css|js|txt|xml|json|mp3|wav|avif)$/i.test(p))return x.href;p=p.replace(/^\/(ar|es|de|fr|ru)(?=\/|$)/,"");if(p===""||p==="/index.html"||p==="/index")p="/";else p=p.replace(/\.html$/,"").replace(/\/index$/,"/");if(typeof MV_DELETED!=="undefined"&&MV_DELETED[p])p="/";x.searchParams.delete("lang");var q=x.searchParams.toString();if(l&&l!=="en")p="/"+l+(p==="/"?"/":p);return "https://moduvilla.com"+p+(q?"?"+q:"")+x.hash}catch(e){return u}}
+
 (function(){var sp=document.getElementById('ccSplash');if(!sp)return;
 var desktop=window.matchMedia?window.matchMedia('(min-width:768px)').matches:window.innerWidth>=768;
 var reduce=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)').matches:false;
@@ -886,7 +941,7 @@ if(p&&p.addEventListener){p.addEventListener('animationend',arm,{once:true});}
 setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
 </script>
 <noscript><style>.cc-splash{display:none!important}</style></noscript>
-<noscript><div style="padding:16px;background:#FFFFFF;color:#1F2937;text-align:center;font-size:14px"><strong>CoveCore Уличная кухняs &amp; Контейнерный бассейнs | ModuVilla</strong><br>Контакт: dasleben@moduvilla.com | +86 185 6179 0765. <a href="https://moduvilla.com/ru/covecore-outdoor">English</a></div></noscript>
+<noscript><div style="padding:16px;background:#FFFFFF;color:#1F2937;text-align:center;font-size:14px"><strong>CoveCore Уличная кухняs &amp; Контейнерный бассейнs | ModuVilla</strong><br>Контакт: dasleben@moduvilla.com | +86 185 6179 0765. <a href="https://moduvilla.com/covecore-outdoor" hreflang="en" onclick="try{localStorage.setItem('moduvilla_lang','en')}catch(e){}">English</a></div></noscript>
 
 <!-- Top Bar -->
 <div class="topbar">
@@ -910,12 +965,12 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
       <div class="lang" id="langDrop">
         <button class="lang-btn" type="button" aria-label="Выбрать язык" onclick="event.stopPropagation();document.getElementById('langDrop').classList.toggle('open')">🌐 <span id="curLang">RU</span> ▾</button>
         <div class="lang-menu">
-          <a href="?lang=en" onclick="event.preventDefault();setLang('en')">English</a>
-          <a href="?lang=ar" onclick="event.preventDefault();setLang('ar')">العربية</a>
-          <a href="?lang=es" onclick="event.preventDefault();setLang('es')">Español</a>
-          <a href="?lang=de" onclick="event.preventDefault();setLang('de')">Deutsch</a>
-          <a href="?lang=fr" onclick="event.preventDefault();setLang('fr')">Français</a>
-          <a href="?lang=ru" onclick="event.preventDefault();setLang('ru')">Русский</a>
+          <a href="https://moduvilla.com/covecore-outdoor" onclick="try{localStorage.setItem('moduvilla_lang','en')}catch(e){}" hreflang="en">English</a>
+          <a href="https://moduvilla.com/ar/covecore-outdoor" onclick="try{localStorage.setItem('moduvilla_lang','ar')}catch(e){}" hreflang="ar">العربية</a>
+          <a href="https://moduvilla.com/es/covecore-outdoor" onclick="try{localStorage.setItem('moduvilla_lang','es')}catch(e){}" hreflang="es">Español</a>
+          <a href="https://moduvilla.com/de/covecore-outdoor" onclick="try{localStorage.setItem('moduvilla_lang','de')}catch(e){}" hreflang="de">Deutsch</a>
+          <a href="https://moduvilla.com/fr/covecore-outdoor" onclick="try{localStorage.setItem('moduvilla_lang','fr')}catch(e){}" hreflang="fr">Français</a>
+          <a href="https://moduvilla.com/ru/covecore-outdoor" onclick="try{localStorage.setItem('moduvilla_lang','ru')}catch(e){}" hreflang="ru">Русский</a>
         </div>
       </div>
       <button class="ham" type="button" aria-label="Меню" aria-controls="mobileMenu" aria-expanded="false" onclick="toggleMobile()">☰</button>
@@ -966,7 +1021,7 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
         </div>
       </div>
       <div class="hero-media">
-        <img id="img-hero" src="https://moduvilla.com/hero-slider-covecore-outdoor-kitchen-system.webp" alt="Система уличной кухни CoveCore — кухонный модуль из нержавеющей стали" fetchpriority="high" decoding="async" width="800" height="540">
+        <img id="img-hero" src="https://moduvilla.com/covecore-outdoor-hero-card.jpg" alt="Система уличной кухни CoveCore — кухонный модуль из нержавеющей стали" fetchpriority="high" decoding="async" width="1600" height="750">
         <div class="hero-media-cap">
           <span><b style="color:#111827">CoveCore</b> · <span data-i="cap_l">Уличные кухни из нержавеющей стали 304 и контейнерные бассейны</span></span>
           <span style="color:#1D4ED8;font-weight:600" data-i="cap_r">OEM / ODM · Срок 20–35 дней</span>
@@ -1003,10 +1058,10 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
         <button type="button" class="scroll-arrow scroll-prev" id="modelsPrev" aria-label="Показать предыдущие модели"><span aria-hidden="true">‹</span></button>
         <div class="models-scroll" id="modelsScroll" tabindex="0" role="region" aria-label="Коллекция CoveCore для улицы">
         <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/ru/outdoor-kitchen-4" onclick="return goPage(event,'https://moduvilla.com/outdoor-kitchen-4')" aria-label="Уличная кухня 4 Mini от CoveCore"><img src="https://moduvilla.com/outdoor-kitchen-4-series.jpg" alt="Уличная кухня 4 Mini от CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
+          <a class="model-media" href="https://moduvilla.com/ru/outdoor-kitchen-4" aria-label="Уличная кухня 4 Mini от CoveCore"><img src="https://moduvilla.com/outdoor-kitchen-4-series.jpg" alt="Уличная кухня 4 Mini от CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_kitchen">Уличная кухня</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/ru/outdoor-kitchen-4" onclick="return goPage(event,'https://moduvilla.com/outdoor-kitchen-4')" data-i="c1_name">Уличная кухня 4 Mini</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/ru/outdoor-kitchen-4" data-i="c1_name">Уличная кухня 4 Mini</a></h3>
             <ul class="model-feats">
               <li data-i="c1_f1">2200 × 930 × 2350 mm</li>
               <li data-i="c1_f2">Атмосферостойкий каркас шкафов и столешница</li>
@@ -1017,15 +1072,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c1_desc">Уличная кухня 4 Mini от CoveCore — компактная и практичная; экономит место; базовые функции приготовления; идеально подходит для небольших патио, балконов и террас. Размер 2200 × 930 × 2350 мм. MOQ 1 комплект.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/ru/outdoor-kitchen-4" onclick="return goPage(event,'https://moduvilla.com/outdoor-kitchen-4')" data-i="btn_detail_page">Страница товара →</a>
+              <a class="btn-detail" href="https://moduvilla.com/ru/outdoor-kitchen-4" data-i="btn_detail_page">Страница товара →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/ru/outdoor-kitchen-4pro" onclick="return goPage(event,'https://moduvilla.com/outdoor-kitchen-4pro')" aria-label="Уличная кухня 4Pro Deluxe от CoveCore"><img src="https://moduvilla.com/outdoor-kitchen-4pro-series.jpg" alt="Уличная кухня 4Pro Deluxe от CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
+          <a class="model-media" href="https://moduvilla.com/ru/outdoor-kitchen-4pro" aria-label="Уличная кухня 4Pro Deluxe от CoveCore"><img src="https://moduvilla.com/outdoor-kitchen-4pro-series.jpg" alt="Уличная кухня 4Pro Deluxe от CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_kitchen">Уличная кухня</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/ru/outdoor-kitchen-4pro" onclick="return goPage(event,'https://moduvilla.com/outdoor-kitchen-4pro')" data-i="c2_name">Уличная кухня 4Pro Deluxe</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/ru/outdoor-kitchen-4pro" data-i="c2_name">Уличная кухня 4Pro Deluxe</a></h3>
             <ul class="model-feats">
               <li data-i="c2_f1">3500 × 910 × 2350 mm</li>
               <li data-i="c2_f2">Индивидуальные размеры</li>
@@ -1036,15 +1091,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c2_desc">Уличная кухня 4Pro Deluxe от CoveCore — премиальный внешний вид; качественные материалы и отделка; LED-подсветка; улучшенный опыт приготовления. Размер 3500 × 910 × 2350 мм. MOQ 1 комплект.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/ru/outdoor-kitchen-4pro" onclick="return goPage(event,'https://moduvilla.com/outdoor-kitchen-4pro')" data-i="btn_detail_page">Страница товара →</a>
+              <a class="btn-detail" href="https://moduvilla.com/ru/outdoor-kitchen-4pro" data-i="btn_detail_page">Страница товара →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/ru/outdoor-kitchen-4s" onclick="return goPage(event,'https://moduvilla.com/outdoor-kitchen-4s')" aria-label="Уличная кухня 4S Standard от CoveCore"><img src="https://moduvilla.com/outdoor-kitchen-4s-series.jpg" alt="Уличная кухня 4S Standard от CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
+          <a class="model-media" href="https://moduvilla.com/ru/outdoor-kitchen-4s" aria-label="Уличная кухня 4S Standard от CoveCore"><img src="https://moduvilla.com/outdoor-kitchen-4s-series.jpg" alt="Уличная кухня 4S Standard от CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_kitchen">Уличная кухня</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/ru/outdoor-kitchen-4s" onclick="return goPage(event,'https://moduvilla.com/outdoor-kitchen-4s')" data-i="c4_name">Уличная кухня 4S Standard</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/ru/outdoor-kitchen-4s" data-i="c4_name">Уличная кухня 4S Standard</a></h3>
             <ul class="model-feats">
               <li data-i="c4_f1">2800 × 930 × 2350 mm</li>
               <li data-i="c4_f2">Индивидуальные размеры</li>
@@ -1055,15 +1110,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c4_desc">Уличная кухня 4S Standard от CoveCore — сбалансированная и многофункциональная; просторная зона приготовления; полная комплектация техники; идеально для семейных встреч. Размер 2800 × 930 × 2350 мм. MOQ 1 комплект.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/ru/outdoor-kitchen-4s" onclick="return goPage(event,'https://moduvilla.com/outdoor-kitchen-4s')" data-i="btn_detail_page">Страница товара →</a>
+              <a class="btn-detail" href="https://moduvilla.com/ru/outdoor-kitchen-4s" data-i="btn_detail_page">Страница товара →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/ru/outdoor-kitchen-4promax" onclick="return goPage(event,'https://moduvilla.com/outdoor-kitchen-4promax')" aria-label="Уличная кухня 4ProMax Flagship от CoveCore"><img src="https://moduvilla.com/outdoor-kitchen-4promax-series.jpg" alt="Уличная кухня 4ProMax Flagship от CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
+          <a class="model-media" href="https://moduvilla.com/ru/outdoor-kitchen-4promax" aria-label="Уличная кухня 4ProMax Flagship от CoveCore"><img src="https://moduvilla.com/outdoor-kitchen-4promax-series.jpg" alt="Уличная кухня 4ProMax Flagship от CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_kitchen">Уличная кухня</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/ru/outdoor-kitchen-4promax" onclick="return goPage(event,'https://moduvilla.com/outdoor-kitchen-4promax')" data-i="c3_name">Уличная кухня 4ProMax Flagship</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/ru/outdoor-kitchen-4promax" data-i="c3_name">Уличная кухня 4ProMax Flagship</a></h3>
             <ul class="model-feats">
               <li data-i="c3_f1">4080 × 950 × 2350 mm</li>
               <li data-i="c3_f2">Индивидуальные размеры</li>
@@ -1074,15 +1129,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c3_desc">Уличная кухня 4ProMax Flagship от CoveCore — полностью укомплектованный флагман; полная конфигурация кухни; премиальная техника и аксессуары; непревзойдённый опыт жизни на открытом воздухе. Размер 4080 × 950 × 2350 мм. MOQ 1 комплект.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/ru/outdoor-kitchen-4promax" onclick="return goPage(event,'https://moduvilla.com/outdoor-kitchen-4promax')" data-i="btn_detail_page">Страница товара →</a>
+              <a class="btn-detail" href="https://moduvilla.com/ru/outdoor-kitchen-4promax" data-i="btn_detail_page">Страница товара →</a>
             </div>
           </div>
         </article>
 <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/ru/products/outdoor-kitchen-premium-custom" onclick="return goPage(event,'https://moduvilla.com/products/outdoor-kitchen-premium-custom.html')" aria-label="Премиум на заказ Уличная кухня от CoveCore"><img src="https://moduvilla.com/outdoor-kitchen-premium-custom-1.jpg" alt="Премиум на заказ Уличная кухня от CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
+          <a class="model-media" href="https://moduvilla.com/ru/products/outdoor-kitchen-premium-custom" aria-label="Премиум на заказ Уличная кухня от CoveCore"><img src="https://moduvilla.com/outdoor-kitchen-premium-custom-1.jpg" alt="Премиум на заказ Уличная кухня от CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_kitchen">Уличная кухня</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/ru/products/outdoor-kitchen-premium-custom" onclick="return goPage(event,'https://moduvilla.com/products/outdoor-kitchen-premium-custom.html')">Премиум на заказ Уличная кухня</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/ru/products/outdoor-kitchen-premium-custom">Премиум на заказ Уличная кухня</a></h3>
             <ul class="model-feats">
               <li>Изготавливается на заказ под ваше пространство</li>
               <li>Индивидуальный размер</li>
@@ -1093,15 +1148,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro">Изготовление под ваше пространство · Индивидуальный размер · MOQ 1 комплект</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/ru/products/outdoor-kitchen-premium-custom" onclick="return goPage(event,'https://moduvilla.com/products/outdoor-kitchen-premium-custom.html')" data-i="btn_detail_page">Страница товара →</a>
+              <a class="btn-detail" href="https://moduvilla.com/ru/products/outdoor-kitchen-premium-custom" data-i="btn_detail_page">Страница товара →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/ru/container-swimming-pools" onclick="return goPage(event,'https://moduvilla.com/container-swimming-pools')" aria-label="Контейнерный бассейн 1"><img src="https://moduvilla.com/product-covecore-modular-container-pool-leisure.jpg" alt="Контейнерный бассейн 1 от CoveCore" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
+          <a class="model-media" href="https://moduvilla.com/ru/container-swimming-pools" aria-label="Контейнерный бассейн 1"><img src="https://moduvilla.com/product-covecore-modular-container-pool-leisure.jpg" alt="Контейнерный бассейн 1 от CoveCore" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_pool">Контейнерный бассейн</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/ru/container-swimming-pools" onclick="return goPage(event,'https://moduvilla.com/container-swimming-pools')" data-i="c5_name">Контейнерный бассейн 1</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/ru/container-swimming-pools" data-i="c5_name">Контейнерный бассейн 1</a></h3>
             <ul class="model-feats">
               <li data-i="c5_f1">20FT / 40FT / под заказ</li>
               <li data-i="c5_f2">Стальной контейнер + водонепроницаемая обшивка</li>
@@ -1112,15 +1167,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c5_desc">Сборный контейнерный бассейн 20FT, 40FT или под заказ — стальной контейнер с водонепроницаемой обшивкой и дополнительным оборудованием.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/ru/container-swimming-pools" onclick="return goPage(event,'https://moduvilla.com/container-swimming-pools')" data-i="btn_detail_page">Страница товара →</a>
+              <a class="btn-detail" href="https://moduvilla.com/ru/container-swimming-pools" data-i="btn_detail_page">Страница товара →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/ru/container-pool-1pro" onclick="return goPage(event,'https://moduvilla.com/container-pool-1pro')" aria-label="Контейнерный бассейн 1Pro"><img src="https://moduvilla.com/product-covecore-container-pool-1pro.jpg" alt="Контейнерный бассейн 1Pro от CoveCore" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
+          <a class="model-media" href="https://moduvilla.com/ru/container-pool-1pro" aria-label="Контейнерный бассейн 1Pro"><img src="https://moduvilla.com/product-covecore-container-pool-1pro.jpg" alt="Контейнерный бассейн 1Pro от CoveCore" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_pool">Контейнерный бассейн</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/ru/container-pool-1pro" onclick="return goPage(event,'https://moduvilla.com/container-pool-1pro')" data-i="c6_name">Контейнерный бассейн 1Pro</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/ru/container-pool-1pro" data-i="c6_name">Контейнерный бассейн 1Pro</a></h3>
             <ul class="model-feats">
               <li data-i="c6_f1">6 размеров</li>
               <li data-i="c6_f2">20FT / 40FT / под заказ / с подогревом / со стеклянной стеной</li>
@@ -1131,15 +1186,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c6_desc">Контейнерный бассейн 1Pro от CoveCore — Pro-версия бассейнов-контейнеров в шести размерах: 20FT, 40FT, под заказ, с подогревом, со стеклянной стеной, с лестницей и фильтрацией. Стальной контейнер с гидроизоляцией, мин. заказ: 1 компл.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/ru/container-pool-1pro" onclick="return goPage(event,'https://moduvilla.com/container-pool-1pro')" data-i="btn_detail_page">Страница товара →</a>
+              <a class="btn-detail" href="https://moduvilla.com/ru/container-pool-1pro" data-i="btn_detail_page">Страница товара →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/ru/container-pool-1pro-max" onclick="return goPage(event,'https://moduvilla.com/container-pool-1pro-max')" aria-label="Контейнерный бассейн 1Pro Max"><img src="https://moduvilla.com/product-covecore-container-pool-1pro-max.jpg" alt="Контейнерный бассейн 1Pro Max от CoveCore" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
+          <a class="model-media" href="https://moduvilla.com/ru/container-pool-1pro-max" aria-label="Контейнерный бассейн 1Pro Max"><img src="https://moduvilla.com/product-covecore-container-pool-1pro-max.jpg" alt="Контейнерный бассейн 1Pro Max от CoveCore" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_pool">Контейнерный бассейн</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/ru/container-pool-1pro-max" onclick="return goPage(event,'https://moduvilla.com/container-pool-1pro-max')" data-i="c7_name">Контейнерный бассейн 1Pro Max</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/ru/container-pool-1pro-max" data-i="c7_name">Контейнерный бассейн 1Pro Max</a></h3>
             <ul class="model-feats">
               <li data-i="c7_f1">6 размеров</li>
               <li data-i="c7_f2">20FT / 40FT / под заказ / с подогревом / со стеклянной стеной</li>
@@ -1150,15 +1205,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c7_desc">Контейнерный бассейн 1Pro Max от CoveCore — Pro Max-версия бассейнов-контейнеров в шести размерах: 20FT, 40FT, под заказ, с подогревом, со стеклянной стеной, с лестницей и фильтрацией. Стальной контейнер с гидроизоляцией, мин. заказ: 1 компл.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/ru/container-pool-1pro-max" onclick="return goPage(event,'https://moduvilla.com/container-pool-1pro-max')" data-i="btn_detail_page">Страница товара →</a>
+              <a class="btn-detail" href="https://moduvilla.com/ru/container-pool-1pro-max" data-i="btn_detail_page">Страница товара →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/ru/container-pool-1pro-s" onclick="return goPage(event,'https://moduvilla.com/container-pool-1pro-s')" aria-label="Контейнерный бассейн 1Pro S"><img src="https://moduvilla.com/product-covecore-container-pool-1pro-s.jpg" alt="Контейнерный бассейн 1Pro S от CoveCore" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
+          <a class="model-media" href="https://moduvilla.com/ru/container-pool-1pro-s" aria-label="Контейнерный бассейн 1Pro S"><img src="https://moduvilla.com/product-covecore-container-pool-1pro-s.jpg" alt="Контейнерный бассейн 1Pro S от CoveCore" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Фото скоро появится</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_pool">Контейнерный бассейн</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/ru/container-pool-1pro-s" onclick="return goPage(event,'https://moduvilla.com/container-pool-1pro-s')" data-i="c8_name">Контейнерный бассейн 1Pro S</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/ru/container-pool-1pro-s" data-i="c8_name">Контейнерный бассейн 1Pro S</a></h3>
             <ul class="model-feats">
               <li data-i="c8_f1">6 размеров</li>
               <li data-i="c8_f2">20FT / 40FT / под заказ / с подогревом / со стеклянной стеной</li>
@@ -1169,7 +1224,7 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c8_desc">Контейнерный бассейн 1Pro S от CoveCore — Pro S-версия бассейнов-контейнеров в шести размерах: 20FT, 40FT, под заказ, с подогревом, со стеклянной стеной, с лестницей и фильтрацией. Стальной контейнер с гидроизоляцией, мин. заказ: 1 компл.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/ru/container-pool-1pro-s" onclick="return goPage(event,'https://moduvilla.com/container-pool-1pro-s')" data-i="btn_detail_page">Страница товара →</a>
+              <a class="btn-detail" href="https://moduvilla.com/ru/container-pool-1pro-s" data-i="btn_detail_page">Страница товара →</a>
             </div>
           </div>
         </article>
@@ -3622,19 +3677,7 @@ function G(id){return document.getElementById(id)}
 function setAddrRow(el,v){el.replaceChildren();v.split("<br>").forEach(function(part,i){if(i>0){var s=document.createElement("span");s.className="mv-addr-sep";s.textContent="\u00b7";el.appendChild(s);}var sp=document.createElement("span");sp.className="mv-addr-item";sp.textContent=part;el.appendChild(sp);});}
 function setBr(el,v){el.replaceChildren();v.split("<br>").forEach(function(part,i){if(i>0)el.appendChild(document.createElement("br"));el.appendChild(document.createTextNode(part))})}
 
-function syncPageLinks(lang){if(lang==="ru")return;
-  var pages=["https://moduvilla.com/", "https://moduvilla.com/outdoor-pergolas", "https://moduvilla.com/large-tents", "https://moduvilla.com/building-materials", "https://moduvilla.com/construction-machinery", "https://moduvilla.com/hot-air-balloons", "https://moduvilla.com/blog-articles", "https://moduvilla.com/faq", "https://moduvilla.com/modular-prefab-homes", "https://moduvilla.com/folding-expandable-homes", "https://moduvilla.com/shipping-container-homes", "https://moduvilla.com/a-frame-triangle-homes", "https://moduvilla.com/wooden-prefab-cabins", "https://moduvilla.com/portable-mobile-toilets", "https://moduvilla.com/products/outdoor-kitchen", "https://moduvilla.com/container-swimming-pools", "https://moduvilla.com/privacy-notice", "https://moduvilla.com/pergola-4-series", "https://moduvilla.com/pergola-4pro-series", "https://moduvilla.com/products/pergola-smart", "https://moduvilla.com/pergola-4pro-max-series", "https://moduvilla.com/pergola-4pro-max-plus-series", "https://moduvilla.com/pergola-4s-series", "https://moduvilla.com/pergola-4s-pro-series", "https://moduvilla.com/sunshade-canopy-4-manual", "https://moduvilla.com/sunshade-canopy-4pro-electric", "https://moduvilla.com/sunshade-canopy-4pro-max-voice", "https://moduvilla.com/roller-blind-4-manual", "https://moduvilla.com/roller-blind-4pro-electric", "https://moduvilla.com/roller-blind-4pro-max-electric", "https://moduvilla.com/moduvilla-houses", "https://moduvilla.com/covecore-outdoor", "https://moduvilla.com/z-folding-houses", "https://moduvilla.com/mobile-office-cabins", "https://moduvilla.com/flat-pack-houses", "https://moduvilla.com/garden-storage-houses", "https://moduvilla.com/products/outdoor-kitchen", "https://moduvilla.com/outdoor-kitchen-4", "https://moduvilla.com/outdoor-kitchen-4pro", "https://moduvilla.com/outdoor-kitchen-4s", "https://moduvilla.com/products/container-pool", "https://moduvilla.com/container-pool-1pro", "https://moduvilla.com/container-pool-1pro-max", "https://moduvilla.com/container-pool-1pro-s"];
-  var suffix=lang&&lang!=="en"?"?lang="+encodeURIComponent(lang):"";
-  document.querySelectorAll("a[href]").forEach(function(a){
-    var raw=a.getAttribute("href")||"";
-    var hashIdx=raw.indexOf("#");
-    var hash=hashIdx!==-1?raw.slice(hashIdx):"";
-    var base=(hashIdx!==-1?raw.slice(0,hashIdx):raw).split("?")[0].replace(/\.html$/i,"");
-    if(pages.indexOf(base)!==-1){
-      a.setAttribute("href",base+suffix+hash);
-    }
-  });
-}
+function syncPageLinks(lang){document.querySelectorAll("a[href]").forEach(function(a){if(a.hasAttribute("hreflang"))return;var raw=a.getAttribute("href")||"";if(!raw||raw.charAt(0)==="#"||/^(mailto:|tel:|javascript:)/i.test(raw))return;try{var x=new URL(raw,location.href);if(x.hostname!=="moduvilla.com")return;var m=x.pathname.match(/^\/(ar|es|de|fr|ru)(?=\/|$)/);if(m&&m[1]!==lang)return;}catch(e){return;}var next=mvLangUrl(raw,lang);if(next!==raw)a.setAttribute("href",next);})}
 
 function getModelLabel(code,lang){
   var map=MODEL_NAMES[code]||MODEL_NAMES["kitchen3"];
@@ -3655,7 +3698,7 @@ function setLang(l){if(l!=="ru"){location.href=(l==="en"?"https://moduvilla.com/
   var s=SEO[l]||SEO.en;
   document.title=s.t;
   var d=G("seo-desc");if(d)d.setAttribute("content",s.d);
-  var canonicalUrl=l==="en"?"https://moduvilla.com/covecore-outdoor":((["ar","es","de","fr","ru"].indexOf(l)>=0)?"https://moduvilla.com/"+l+"/covecore-outdoor":"https://moduvilla.com/covecore-outdoor?lang="+l);
+  var canonicalUrl=l==="en"?"https://moduvilla.com/covecore-outdoor":((["ar","es","de","fr","ru"].indexOf(l)>=0)?"https://moduvilla.com/"+l+"/covecore-outdoor":mvLangUrl("https://moduvilla.com/covecore-outdoor",l));
   var cu=G("seo-canonical");if(cu)cu.href=canonicalUrl;
   var ou=G("seo-og-url");if(ou)ou.setAttribute("content",canonicalUrl);
   var ogt=G("seo-og-title");if(ogt)ogt.setAttribute("content",s.t);
@@ -3735,13 +3778,7 @@ function toggleProdDrop(){
   if(btn)btn.setAttribute("aria-expanded",next?"true":"false");
 }
 
-function goPage(e,url){
-  if(e)e.preventDefault();
-  try{localStorage.setItem("moduvilla_lang",curLang)}catch(err){}
-  var cleanUrl=(url||"https://moduvilla.com/").split("?")[0];
-  location.href=cleanUrl+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"");
-  return false;
-}
+function goPage(e,url){if(e)e.preventDefault();try{localStorage.setItem("moduvilla_lang",curLang)}catch(err){}location.href=mvLangUrl((url||"./").split("?")[0],curLang);return false;}
 
 function modelImgError(img){
   img.style.display="none";

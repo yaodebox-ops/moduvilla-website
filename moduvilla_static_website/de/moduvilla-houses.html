@@ -884,10 +884,65 @@ mask-image:linear-gradient(to right,transparent 0,#000 40px,#000 calc(100% - 40p
 .other-grid>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}
 }
 </style>
-<style id="mv-modular-hero-fix">.hero-media img{width:100%;height:auto;aspect-ratio:32/15;object-fit:cover}.zig-list .zig-row:first-child .zig-media img{width:100%;height:auto;aspect-ratio:32/15;object-fit:cover;background:#F6F4EF}@media(max-width:1000px){.zig-list .zig-row:first-child .zig-media img{aspect-ratio:32/15}}</style></head>
+<style id="mv-modular-hero-fix">.hero-media img{width:100%;height:auto;aspect-ratio:32/15;object-fit:cover}.zig-list .zig-row:first-child .zig-media img{width:100%;height:auto;aspect-ratio:32/15;object-fit:cover;background:#F6F4EF}@media(max-width:1000px){.zig-list .zig-row:first-child .zig-media img{aspect-ratio:32/15}}</style><style id="mv-layout-fix4-2026-12-15">
+/* ===== 1. CoveCore hero card: new full-frame image locked to its ratio,
+   scoped by filename so other brand hero-media cards are untouched. ===== */
+.hero-media img[src*="covecore-outdoor-hero-card"]{width:100%;height:auto;aspect-ratio:32/15;object-fit:cover;display:block}
+/* ===== 2a. CTA contrast. WhatsApp phone button was white on #25D366
+   (1.98:1); dark green keeps the WhatsApp identity, white text now 6.6:1.
+   Gold buttons (#C19A5B) had white text at 2.61:1; navy text on the same
+   gold is 5.85:1. Brand colours themselves are unchanged. ===== */
+.hb-cta-wa{background:#0B6B3A!important;color:#FFFFFF!important}
+.hb-cta-quote{background:#C19A5B!important;color:#12263F!important}
+.btn-primary,.btn-orange,.btn-quote,.quote-btn,.nav-cta,.hero-cta a.d,.mm-cta{color:#12263F!important}
+/* ===== 2b. Explore More pills: equal width already on desktop, but long
+   names wrapped to 2 lines and stretched their row. Reserve the 2-line
+   height everywhere so all pills in a row match; mobile gets equal
+   2-column pills instead of ragged widths. No text is truncated. ===== */
+.mv-explore .mv-explore-pills{align-items:stretch}
+.mv-explore .cat-btn{min-height:54px;box-sizing:border-box;justify-content:center;text-align:center;line-height:1.25;overflow-wrap:break-word;hyphens:auto}
+@media(max-width:1000px){.mv-explore .cat-btn{min-height:48px}}
+@media(max-width:640px){.mv-explore .cat-btn{flex:1 1 calc(50% - 5px);max-width:calc(50% - 5px);padding:8px 10px}}
+/* ===== 2c. Landing product cards: rows differed by 20-38px because title
+   (1 vs 2 lines) and meta (1 vs 2 lines) heights varied. Reserve 2 lines
+   for both on tablet/desktop; longer titles still grow (nothing is cut
+   off). Mobile 2-column cards are left alone. ===== */
+@media(min-width:641px){
+#productGrid .card-body h3{min-height:2.8em}
+#productGrid .card-body .meta{min-height:2.6em}
+}
+/* ===== 2d. Detail pages: Highlights cards were stretched to the tallest
+   card with the lower half empty; let each card hug its content and trim
+   padding. Spec double tables: stretch both to the same bottom edge
+   (rows absorb the difference, text stays top-aligned). ===== */
+#tHighlights{align-items:start!important}
+#tHighlights .feat-card{height:auto!important;padding:18px 20px}
+@media(min-width:961px){
+.spec-cols{align-items:stretch!important}
+.spec-cols>.spec-table{height:100%}
+.spec-cols>.spec-table td{vertical-align:top}
+}
+/* ===== 2e. Mobile header: topbar (contact lines + address) plus nav took
+   ~180px. Compact the topbar to one line (email + phone; address line and
+   brand/labels hidden on small screens only - still in footer/float),
+   tighten nav padding. Quote / language / menu entries stay visible. ===== */
+@media(max-width:820px){
+.topbar{justify-content:center;text-align:center;padding:6px 10px!important;font-size:11px;gap:2px 6px;line-height:1.35}
+.topbar>div:last-child{display:none}
+.topbar b,.topbar [data-i="topbar_email_label"],.topbar [data-i="topbar_tel_label"]{display:none}
+.nav{padding:10px 14px!important;row-gap:8px}
+.nav-right{gap:10px!important}
+.nav-cta{padding:8px 12px!important;font-size:12px!important}
+.lang-btn{padding:6px 9px!important}
+}
+</style>
+</head>
 <body id="top">
 <div class="mv-splash" id="mvSplash" role="presentation"><img src="https://moduvilla.com/logo-moduvilla.png" alt="ModuVilla"><p>Wo Architektur auf Natur trifft</p><p class="sub">Global Modular Starts, Prefab Villas &amp; Outdoor Solutions</p></div>
 <script id="mv-splash-js">
+var MV_DELETED={"/blog-flatbed-car-hauler-buying-guide":1,"/car-hauler-trailers":1,"/fence-utility-trailers":1,"/flatbed-trailers":1,"/moduvilla-trailers":1,"/products/20ft-flatbed-trailer":1,"/products/30ft-flatbed-trailer":1,"/products/car-hauler-trailer":1,"/products/fence-dual-purpose-trailer":1,"/products/fence-utility-trailer":1,"/products/fenced-flatbed-trailer":1,"/products/flatbed-trailer":1,"/products/flatbed-trailer-4pro":1,"/products/flatbed-trailer-4pro-plus":1,"/products/flatbed-trailer-basic":1,"/products/professional-race-car-trailer":1,"/products/race-car-trailer-2pro":1,"/products/race-car-trailer-das":1,"/products/race-car-trailer-moduvilla":1,"/products/retractable-flatbed-trailer":1,"/products/trailer-mounted-mobile-toilet":1};
+function mvLangUrl(u,l){/*mv-lang-v2*/try{if(!u||u.charAt(0)==="#")return u;var x=new URL(u,location.href);if(x.hostname!=="moduvilla.com")return u;var p=x.pathname;if(/\.(jpg|jpeg|png|webp|gif|svg|ico|mp4|webm|pdf|zip|css|js|txt|xml|json|mp3|wav|avif)$/i.test(p))return x.href;p=p.replace(/^\/(ar|es|de|fr|ru)(?=\/|$)/,"");if(p===""||p==="/index.html"||p==="/index")p="/";else p=p.replace(/\.html$/,"").replace(/\/index$/,"/");if(typeof MV_DELETED!=="undefined"&&MV_DELETED[p])p="/";x.searchParams.delete("lang");var q=x.searchParams.toString();if(l&&l!=="en")p="/"+l+(p==="/"?"/":p);return "https://moduvilla.com"+p+(q?"?"+q:"")+x.hash}catch(e){return u}}
+
 (function(){var sp=document.getElementById('mvSplash');if(!sp)return;
 var desktop=window.matchMedia?window.matchMedia('(min-width:768px)').matches:window.innerWidth>=768;
 var reduce=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)').matches:false;
@@ -899,7 +954,7 @@ if(p&&p.addEventListener){p.addEventListener('animationend',arm,{once:true});}
 setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
 </script>
 <noscript><style>.mv-splash{display:none!important}</style></noscript>
-<noscript><div style="padding:16px;background:#FFFFFF;color:#1F2937;text-align:center;font-size:14px"><strong>ModuVilla Häuser | ModuVilla</strong><br>Kontakt: dasleben@moduvilla.com | +86 185 6179 0765. <a href="https://moduvilla.com/de/moduvilla-houses">English</a></div></noscript>
+<noscript><div style="padding:16px;background:#FFFFFF;color:#1F2937;text-align:center;font-size:14px"><strong>ModuVilla Häuser | ModuVilla</strong><br>Kontakt: dasleben@moduvilla.com | +86 185 6179 0765. <a href="https://moduvilla.com/moduvilla-houses" hreflang="en" onclick="try{localStorage.setItem('moduvilla_lang','en')}catch(e){}">English</a></div></noscript>
 
 <!-- Top Bar -->
 <div class="topbar">
@@ -923,12 +978,12 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
       <div class="lang" id="langDrop">
         <button class="lang-btn" type="button" aria-label="Sprache auswählen" onclick="event.stopPropagation();document.getElementById('langDrop').classList.toggle('open')">🌐 <span id="curLang">DE</span> ▾</button>
         <div class="lang-menu">
-          <a href="?lang=en" onclick="event.preventDefault();setLang('en')">English</a>
-          <a href="?lang=ar" onclick="event.preventDefault();setLang('ar')">العربية</a>
-          <a href="?lang=es" onclick="event.preventDefault();setLang('es')">Español</a>
-          <a href="?lang=de" onclick="event.preventDefault();setLang('de')">Deutsch</a>
-          <a href="?lang=fr" onclick="event.preventDefault();setLang('fr')">Français</a>
-          <a href="?lang=ru" onclick="event.preventDefault();setLang('ru')">Русский</a>
+          <a href="https://moduvilla.com/moduvilla-houses" onclick="try{localStorage.setItem('moduvilla_lang','en')}catch(e){}" hreflang="en">English</a>
+          <a href="https://moduvilla.com/ar/moduvilla-houses" onclick="try{localStorage.setItem('moduvilla_lang','ar')}catch(e){}" hreflang="ar">العربية</a>
+          <a href="https://moduvilla.com/es/moduvilla-houses" onclick="try{localStorage.setItem('moduvilla_lang','es')}catch(e){}" hreflang="es">Español</a>
+          <a href="https://moduvilla.com/de/moduvilla-houses" onclick="try{localStorage.setItem('moduvilla_lang','de')}catch(e){}" hreflang="de">Deutsch</a>
+          <a href="https://moduvilla.com/fr/moduvilla-houses" onclick="try{localStorage.setItem('moduvilla_lang','fr')}catch(e){}" hreflang="fr">Français</a>
+          <a href="https://moduvilla.com/ru/moduvilla-houses" onclick="try{localStorage.setItem('moduvilla_lang','ru')}catch(e){}" hreflang="ru">Русский</a>
         </div>
       </div>
       <button class="ham" type="button" aria-label="Menü" aria-controls="mobileMenu" aria-expanded="false" onclick="toggleMobile()">☰</button>
@@ -1016,10 +1071,10 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
         <button type="button" class="scroll-arrow scroll-prev" id="modelsPrev" aria-label="Vorherige Modelle anzeigen"><span aria-hidden="true">‹</span></button>
         <div class="models-scroll" id="modelsScroll" tabindex="0" role="region" aria-label="ModuVilla Häuser — 10 Wohnlösungen">
         <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/de/modular-prefab-homes" onclick="return goPage(event,'https://moduvilla.com/modular-prefab-homes')" aria-label="Modulares Haus"><img id="img-c1" src="https://moduvilla.com/product-modular-house-prefabricated-villa-moduvilla.jpg" alt="Modulares Haus von ModuVilla" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
+          <a class="model-media" href="https://moduvilla.com/de/modular-prefab-homes" aria-label="Modulares Haus"><img id="img-c1" src="https://moduvilla.com/product-modular-house-prefabricated-villa-moduvilla.jpg" alt="Modulares Haus von ModuVilla" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_house">ModuVilla Haus</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/de/modular-prefab-homes" onclick="return goPage(event,'https://moduvilla.com/modular-prefab-homes')" data-i="c1_name">Modulares Haus</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/de/modular-prefab-homes" data-i="c1_name">Modulares Haus</a></h3>
             <ul class="model-feats">
               <li data-i="c1_f1">Im Werk gefertigte Stahlkonstruktion</li>
               <li data-i="c1_f2">Individuelle Grundrisse und Ausstattung</li>
@@ -1027,15 +1082,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c1_desc">Vorgefertigte modulare Villen für Wohnen, Resorts und Projekte — wettergeschützt gebaut, schnell vor Ort montiert.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/de/modular-prefab-homes" onclick="return goPage(event,'https://moduvilla.com/modular-prefab-homes')" data-i="c1_btn">Modulares Haus ansehen →</a>
+              <a class="btn-detail" href="https://moduvilla.com/de/modular-prefab-homes" data-i="c1_btn">Modulares Haus ansehen →</a>
             </div>
           </div>
         </article>
 <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/de/folding-expandable-homes" onclick="return goPage(event,'https://moduvilla.com/folding-expandable-homes')" aria-label="Faltbares erweiterbares Haus"><img id="img-c2" src="https://moduvilla.com/product-folding-expandable-container-house-prefab.jpg" alt="Faltbares erweiterbares Haus von ModuVilla" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
+          <a class="model-media" href="https://moduvilla.com/de/folding-expandable-homes" aria-label="Faltbares erweiterbares Haus"><img id="img-c2" src="https://moduvilla.com/product-folding-expandable-container-house-prefab.jpg" alt="Faltbares erweiterbares Haus von ModuVilla" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_house">ModuVilla Haus</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/de/folding-expandable-homes" onclick="return goPage(event,'https://moduvilla.com/folding-expandable-homes')" data-i="c2_name">Faltbares erweiterbares Haus</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/de/folding-expandable-homes" data-i="c2_name">Faltbares erweiterbares Haus</a></h3>
             <ul class="model-feats">
               <li data-i="c2_f1">Zum Transport gefaltet, vor Ort entfaltet</li>
               <li data-i="c2_f2">Erweiterbarer Wohnraum</li>
@@ -1043,15 +1098,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c2_desc">Erweiterbare Containerhäuser, die gefaltet versendet und zu vollem Wohnraum geöffnet werden — ideal für schnelles Wohnen und Baulager.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/de/folding-expandable-homes" onclick="return goPage(event,'https://moduvilla.com/folding-expandable-homes')" data-i="c2_btn">Faltbares erweiterbares Haus ansehen →</a>
+              <a class="btn-detail" href="https://moduvilla.com/de/folding-expandable-homes" data-i="c2_btn">Faltbares erweiterbares Haus ansehen →</a>
             </div>
           </div>
         </article>
 <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/de/shipping-container-homes" onclick="return goPage(event,'https://moduvilla.com/shipping-container-homes')" aria-label="Shipping-Container-Haus"><img id="img-c3" src="https://moduvilla.com/product-standard-shipping-container-house-living.jpg" alt="Shipping-Container-Haus von ModuVilla" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
+          <a class="model-media" href="https://moduvilla.com/de/shipping-container-homes" aria-label="Shipping-Container-Haus"><img id="img-c3" src="https://moduvilla.com/product-standard-shipping-container-house-living.jpg" alt="Shipping-Container-Haus von ModuVilla" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_house">ModuVilla Haus</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/de/shipping-container-homes" onclick="return goPage(event,'https://moduvilla.com/shipping-container-homes')" data-i="c3_name">Shipping-Container-Haus</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/de/shipping-container-homes" data-i="c3_name">Shipping-Container-Haus</a></h3>
             <ul class="model-feats">
               <li data-i="c3_f1">Standard-Containermaße</li>
               <li data-i="c3_f2">Stapelbar und versetzbar</li>
@@ -1059,15 +1114,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c3_desc">Robuste Containerwohneinheiten für Arbeiterunterkünfte, Baubüros und kompakte Häuser — weltweit versandbereit.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/de/shipping-container-homes" onclick="return goPage(event,'https://moduvilla.com/shipping-container-homes')" data-i="c3_btn">Shipping-Container-Haus ansehen →</a>
+              <a class="btn-detail" href="https://moduvilla.com/de/shipping-container-homes" data-i="c3_btn">Shipping-Container-Haus ansehen →</a>
             </div>
           </div>
         </article>
 <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/de/portable-mobile-toilets" onclick="return goPage(event,'https://moduvilla.com/portable-mobile-toilets')" aria-label="Mobile Toilette"><img id="img-c4" src="https://moduvilla.com/product-mobile-portable-sanitary-toilet-unit.jpg" alt="Mobile Toilette von ModuVilla" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
+          <a class="model-media" href="https://moduvilla.com/de/portable-mobile-toilets" aria-label="Mobile Toilette"><img id="img-c4" src="https://moduvilla.com/product-mobile-portable-sanitary-toilet-unit.jpg" alt="Mobile Toilette von ModuVilla" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_house">ModuVilla Haus</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/de/portable-mobile-toilets" onclick="return goPage(event,'https://moduvilla.com/portable-mobile-toilets')" data-i="c4_name">Mobile Toilette</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/de/portable-mobile-toilets" data-i="c4_name">Mobile Toilette</a></h3>
             <ul class="model-feats">
               <li data-i="c4_f1">Eigenständige Sanitäreinheit</li>
               <li data-i="c4_f2">Leicht zu transportieren und aufzustellen</li>
@@ -1075,15 +1130,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c4_desc">Mobile Toiletten für Baustellen, Veranstaltungen, Parks und öffentliche Projekte — einsatzbereit geliefert.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/de/portable-mobile-toilets" onclick="return goPage(event,'https://moduvilla.com/portable-mobile-toilets')" data-i="c4_btn">Mobile Toilette ansehen →</a>
+              <a class="btn-detail" href="https://moduvilla.com/de/portable-mobile-toilets" data-i="c4_btn">Mobile Toilette ansehen →</a>
             </div>
           </div>
         </article>
 <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/de/wooden-prefab-cabins" onclick="return goPage(event,'https://moduvilla.com/wooden-prefab-cabins')" aria-label="Holz-Fertigteilhütte"><img id="img-c5" src="https://moduvilla.com/product-wooden-prefab-cabin-eco-resort-house.jpg" alt="Holz-Fertigteilhütte von ModuVilla" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
+          <a class="model-media" href="https://moduvilla.com/de/wooden-prefab-cabins" aria-label="Holz-Fertigteilhütte"><img id="img-c5" src="https://moduvilla.com/product-wooden-prefab-cabin-eco-resort-house.jpg" alt="Holz-Fertigteilhütte von ModuVilla" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_house">ModuVilla Haus</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/de/wooden-prefab-cabins" onclick="return goPage(event,'https://moduvilla.com/wooden-prefab-cabins')" data-i="c5_name">Fertigholzhütte</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/de/wooden-prefab-cabins" data-i="c5_name">Fertigholzhütte</a></h3>
             <ul class="model-feats">
               <li data-i="c5_f1">Natürliche Holzoptik und -haptik</li>
               <li data-i="c5_f2">Umweltfreundlicher Resort-Stil</li>
@@ -1091,15 +1146,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c5_desc">Vorgefertigte Holzhütten für Eco-Resorts, Glamping und Gartenrefugien — warm, natürlich und schnell gebaut.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/de/wooden-prefab-cabins" onclick="return goPage(event,'https://moduvilla.com/wooden-prefab-cabins')" data-i="c5_btn">Holz-Fertigteilhütte ansehen →</a>
+              <a class="btn-detail" href="https://moduvilla.com/de/wooden-prefab-cabins" data-i="c5_btn">Holz-Fertigteilhütte ansehen →</a>
             </div>
           </div>
         </article>
 <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/de/a-frame-triangle-homes" onclick="return goPage(event,'https://moduvilla.com/a-frame-triangle-homes')" aria-label="A-Frame Dreieckshaus"><img id="img-c6" src="https://moduvilla.com/product-triangle-a-frame-prefab-cabin-house.jpg" alt="A-Frame Dreieckshaus von ModuVilla" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
+          <a class="model-media" href="https://moduvilla.com/de/a-frame-triangle-homes" aria-label="A-Frame Dreieckshaus"><img id="img-c6" src="https://moduvilla.com/product-triangle-a-frame-prefab-cabin-house.jpg" alt="A-Frame Dreieckshaus von ModuVilla" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_house">ModuVilla Haus</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/de/a-frame-triangle-homes" onclick="return goPage(event,'https://moduvilla.com/a-frame-triangle-homes')" data-i="c6_name">A-Frame Dreieckshaus</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/de/a-frame-triangle-homes" data-i="c6_name">A-Frame Dreieckshaus</a></h3>
             <ul class="model-feats">
               <li data-i="c6_f1">Markante Dreiecksform</li>
               <li data-i="c6_f2">Hohe Decken und Galerie</li>
@@ -1107,15 +1162,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c6_desc">A-Frame-Dreieckshäuser mit markanter Dachlinie und hellem Innenraum — eine Landmark-Hütte für jedes Resort.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/de/a-frame-triangle-homes" onclick="return goPage(event,'https://moduvilla.com/a-frame-triangle-homes')" data-i="c6_btn">A-Frame Dreieckshaus ansehen →</a>
+              <a class="btn-detail" href="https://moduvilla.com/de/a-frame-triangle-homes" data-i="c6_btn">A-Frame Dreieckshaus ansehen →</a>
             </div>
           </div>
         </article>
 <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/de/flat-pack-houses" onclick="return goPage(event,'https://moduvilla.com/flat-pack-houses')" aria-label="Flat-Pack-Haus"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
+          <a class="model-media" href="https://moduvilla.com/de/flat-pack-houses" aria-label="Flat-Pack-Haus"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_house">ModuVilla Haus</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/de/flat-pack-houses" onclick="return goPage(event,'https://moduvilla.com/flat-pack-houses')" data-i="c7_name">Flat-Pack-Haus</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/de/flat-pack-houses" data-i="c7_name">Flat-Pack-Haus</a></h3>
             <ul class="model-feats">
               <li data-i="c7_f1">Flach verpackt für günstigen Versand</li>
               <li data-i="c7_f2">Einfache Schraubmontage</li>
@@ -1123,15 +1178,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c7_desc">Flat-Pack-Häuser, flach versendet und schnell montiert — eine wirtschaftliche Wahl für Großprojekte.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/de/flat-pack-houses" onclick="return goPage(event,'https://moduvilla.com/flat-pack-houses')" data-i="c7_btn">Flat-Pack-Haus ansehen →</a>
+              <a class="btn-detail" href="https://moduvilla.com/de/flat-pack-houses" data-i="c7_btn">Flat-Pack-Haus ansehen →</a>
             </div>
           </div>
         </article>
 <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/de/mobile-office-cabins" onclick="return goPage(event,'https://moduvilla.com/mobile-office-cabins')" aria-label="Mobile Bürokabine"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
+          <a class="model-media" href="https://moduvilla.com/de/mobile-office-cabins" aria-label="Mobile Bürokabine"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_house">ModuVilla Haus</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/de/mobile-office-cabins" onclick="return goPage(event,'https://moduvilla.com/mobile-office-cabins')" data-i="c8_name">Mobile Bürokabine</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/de/mobile-office-cabins" data-i="c8_name">Mobile Bürokabine</a></h3>
             <ul class="model-feats">
               <li data-i="c8_f1">Bezugsfertiger Büroraum</li>
               <li data-i="c8_f2">Leicht zwischen Standorten zu versetzen</li>
@@ -1139,15 +1194,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c8_desc">Mobile Bürokabinen für Baustellen, Vertriebsbüros und temporäre Arbeitsplätze — anschließen und loslegen.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/de/mobile-office-cabins" onclick="return goPage(event,'https://moduvilla.com/mobile-office-cabins')" data-i="c8_btn">Mobile Bürokabine ansehen →</a>
+              <a class="btn-detail" href="https://moduvilla.com/de/mobile-office-cabins" data-i="c8_btn">Mobile Bürokabine ansehen →</a>
             </div>
           </div>
         </article>
 <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/de/garden-storage-houses" onclick="return goPage(event,'https://moduvilla.com/garden-storage-houses')" aria-label="Gartenlagerhaus"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
+          <a class="model-media" href="https://moduvilla.com/de/garden-storage-houses" aria-label="Gartenlagerhaus"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_house">ModuVilla Haus</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/de/garden-storage-houses" onclick="return goPage(event,'https://moduvilla.com/garden-storage-houses')" data-i="c9_name">Gartenhaus</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/de/garden-storage-houses" data-i="c9_name">Gartenhaus</a></h3>
             <ul class="model-feats">
               <li data-i="c9_f1">Kompakter Außenstauraum</li>
               <li data-i="c9_f2">Wetterfeste Bauweise</li>
@@ -1155,15 +1210,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c9_desc">Gartenlagerhäuser für Werkzeuge, Geräte und Outdoor-Ausrüstung — kompakt, langlebig und leicht aufzustellen.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/de/garden-storage-houses" onclick="return goPage(event,'https://moduvilla.com/garden-storage-houses')" data-i="c9_btn">Gartenlagerhaus ansehen →</a>
+              <a class="btn-detail" href="https://moduvilla.com/de/garden-storage-houses" data-i="c9_btn">Gartenlagerhaus ansehen →</a>
             </div>
           </div>
         </article>
 <article class="model-card">
-          <a class="model-media" href="https://moduvilla.com/de/z-folding-houses" onclick="return goPage(event,'https://moduvilla.com/z-folding-houses')" aria-label="Z-Fold Falthaus"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
+          <a class="model-media" href="https://moduvilla.com/de/z-folding-houses" aria-label="Z-Fold Falthaus"><span class="model-ph" data-i="ph_soon" hidden>Foto folgt in Kürze</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_house">ModuVilla Haus</div>
-            <h3><a class="model-title-link" href="https://moduvilla.com/de/z-folding-houses" onclick="return goPage(event,'https://moduvilla.com/z-folding-houses')" data-i="c10_name">Z-Fold Falthaus</a></h3>
+            <h3><a class="model-title-link" href="https://moduvilla.com/de/z-folding-houses" data-i="c10_name">Z-Fold Falthaus</a></h3>
             <ul class="model-feats">
               <li data-i="c10_f1">Z-Faltkonstruktion für kompakten Transport</li>
               <li data-i="c10_f2">Schnelles Entfalten vor Ort</li>
@@ -1171,7 +1226,7 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c10_desc">Z-Fold-Falthäuser werden kompakt versendet und zu kompletten Wohneinheiten entfaltet — platzsparend für Großprojekte.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="https://moduvilla.com/de/z-folding-houses" onclick="return goPage(event,'https://moduvilla.com/z-folding-houses')" data-i="c10_btn">Z-Fold Falthaus ansehen →</a>
+              <a class="btn-detail" href="https://moduvilla.com/de/z-folding-houses" data-i="c10_btn">Z-Fold Falthaus ansehen →</a>
             </div>
           </div>
         </article>
@@ -3670,19 +3725,7 @@ function G(id){return document.getElementById(id)}
 function setAddrRow(el,v){el.replaceChildren();v.split("<br>").forEach(function(part,i){if(i>0){var s=document.createElement("span");s.className="mv-addr-sep";s.textContent="\u00b7";el.appendChild(s);}var sp=document.createElement("span");sp.className="mv-addr-item";sp.textContent=part;el.appendChild(sp);});}
 function setBr(el,v){el.replaceChildren();v.split("<br>").forEach(function(part,i){if(i>0)el.appendChild(document.createElement("br"));el.appendChild(document.createTextNode(part))})}
 
-function syncPageLinks(lang){if(lang==="de")return;
-  var pages=["https://moduvilla.com/","https://moduvilla.com/outdoor-pergolas","https://moduvilla.com/large-tents","https://moduvilla.com/building-materials","https://moduvilla.com/construction-machinery","https://moduvilla.com/hot-air-balloons","https://moduvilla.com/blog-articles","https://moduvilla.com/faq","https://moduvilla.com/modular-prefab-homes","https://moduvilla.com/folding-expandable-homes","https://moduvilla.com/shipping-container-homes","https://moduvilla.com/a-frame-triangle-homes","https://moduvilla.com/wooden-prefab-cabins","https://moduvilla.com/portable-mobile-toilets","https://moduvilla.com/products/outdoor-kitchen","https://moduvilla.com/container-swimming-pools","https://moduvilla.com/privacy-notice","https://moduvilla.com/pergola-4-series","https://moduvilla.com/pergola-4pro-series","https://moduvilla.com/products/pergola-smart","https://moduvilla.com/pergola-4pro-max-series","https://moduvilla.com/pergola-4pro-max-plus-series","https://moduvilla.com/pergola-4s-series","https://moduvilla.com/pergola-4s-pro-series","https://moduvilla.com/sunshade-canopy-4-manual","https://moduvilla.com/sunshade-canopy-4pro-electric","https://moduvilla.com/sunshade-canopy-4pro-max-voice","https://moduvilla.com/roller-blind-4-manual","https://moduvilla.com/roller-blind-4pro-electric","https://moduvilla.com/roller-blind-4pro-max-electric"];
-  var suffix=lang&&lang!=="en"?"?lang="+encodeURIComponent(lang):"";
-  document.querySelectorAll("a[href]").forEach(function(a){
-    var raw=a.getAttribute("href")||"";
-    var hashIdx=raw.indexOf("#");
-    var hash=hashIdx!==-1?raw.slice(hashIdx):"";
-    var base=(hashIdx!==-1?raw.slice(0,hashIdx):raw).split("?")[0].replace(/\.html$/i,"");
-    if(pages.indexOf(base)!==-1){
-      a.setAttribute("href",base+suffix+hash);
-    }
-  });
-}
+function syncPageLinks(lang){document.querySelectorAll("a[href]").forEach(function(a){if(a.hasAttribute("hreflang"))return;var raw=a.getAttribute("href")||"";if(!raw||raw.charAt(0)==="#"||/^(mailto:|tel:|javascript:)/i.test(raw))return;try{var x=new URL(raw,location.href);if(x.hostname!=="moduvilla.com")return;var m=x.pathname.match(/^\/(ar|es|de|fr|ru)(?=\/|$)/);if(m&&m[1]!==lang)return;}catch(e){return;}var next=mvLangUrl(raw,lang);if(next!==raw)a.setAttribute("href",next);})}
 
 function getModelLabel(code,lang){
   var map=MODEL_NAMES[code]||MODEL_NAMES["modular"];
@@ -3703,7 +3746,7 @@ function setLang(l){if(l!=="de"){location.href=(l==="en"?"https://moduvilla.com/
   var s=SEO[l]||SEO.en;
   document.title=s.t;
   var d=G("seo-desc");if(d)d.setAttribute("content",s.d);
-  var canonicalUrl=l==="en"?"https://moduvilla.com/moduvilla-houses":((["ar","es","de","fr","ru"].indexOf(l)>=0)?"https://moduvilla.com/"+l+"/moduvilla-houses":"https://moduvilla.com/moduvilla-houses?lang="+l);
+  var canonicalUrl=l==="en"?"https://moduvilla.com/moduvilla-houses":((["ar","es","de","fr","ru"].indexOf(l)>=0)?"https://moduvilla.com/"+l+"/moduvilla-houses":mvLangUrl("https://moduvilla.com/moduvilla-houses",l));
   var cu=G("seo-canonical");if(cu)cu.href=canonicalUrl;
   var ou=G("seo-og-url");if(ou)ou.setAttribute("content",canonicalUrl);
   var ogt=G("seo-og-title");if(ogt)ogt.setAttribute("content",s.t);
@@ -3783,13 +3826,7 @@ function toggleProdDrop(){
   if(btn)btn.setAttribute("aria-expanded",next?"true":"false");
 }
 
-function goPage(e,url){
-  if(e)e.preventDefault();
-  try{localStorage.setItem("moduvilla_lang",curLang)}catch(err){}
-  var cleanUrl=(url||"https://moduvilla.com/").split("?")[0];
-  location.href=cleanUrl+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"");
-  return false;
-}
+function goPage(e,url){if(e)e.preventDefault();try{localStorage.setItem("moduvilla_lang",curLang)}catch(err){}location.href=mvLangUrl((url||"./").split("?")[0],curLang);return false;}
 
 function modelImgError(img){
   img.style.display="none";

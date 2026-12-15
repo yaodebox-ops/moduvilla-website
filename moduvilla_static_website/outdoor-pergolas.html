@@ -14,12 +14,6 @@
 
 
 <link id="seo-canonical" rel="canonical" href="https://moduvilla.com/outdoor-pergolas">
-<link id="hreflang-en" rel="alternate" hreflang="en" href="https://moduvilla.com/outdoor-pergolas?lang=en">
-<link id="hreflang-ar" rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/outdoor-pergolas">
-<link id="hreflang-es" rel="alternate" hreflang="es" href="https://moduvilla.com/es/outdoor-pergolas">
-<link id="hreflang-de" rel="alternate" hreflang="de" href="https://moduvilla.com/outdoor-pergolas?lang=de">
-<link id="hreflang-fr" rel="alternate" hreflang="fr" href="https://moduvilla.com/outdoor-pergolas?lang=fr">
-<link id="hreflang-ru" rel="alternate" hreflang="ru" href="https://moduvilla.com/outdoor-pergolas?lang=ru">
 <link rel="alternate" hreflang="en" href="https://moduvilla.com/outdoor-pergolas">
 <link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/outdoor-pergolas">
 <link rel="alternate" hreflang="es" href="https://moduvilla.com/es/outdoor-pergolas">
@@ -874,11 +868,66 @@ mask-image:linear-gradient(to right,transparent 0,#000 40px,#000 calc(100% - 40p
 .other-grid>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}
 }
 </style>
+<style id="mv-layout-fix4-2026-12-15">
+/* ===== 1. CoveCore hero card: new full-frame image locked to its ratio,
+   scoped by filename so other brand hero-media cards are untouched. ===== */
+.hero-media img[src*="covecore-outdoor-hero-card"]{width:100%;height:auto;aspect-ratio:32/15;object-fit:cover;display:block}
+/* ===== 2a. CTA contrast. WhatsApp phone button was white on #25D366
+   (1.98:1); dark green keeps the WhatsApp identity, white text now 6.6:1.
+   Gold buttons (#C19A5B) had white text at 2.61:1; navy text on the same
+   gold is 5.85:1. Brand colours themselves are unchanged. ===== */
+.hb-cta-wa{background:#0B6B3A!important;color:#FFFFFF!important}
+.hb-cta-quote{background:#C19A5B!important;color:#12263F!important}
+.btn-primary,.btn-orange,.btn-quote,.quote-btn,.nav-cta,.hero-cta a.d,.mm-cta{color:#12263F!important}
+/* ===== 2b. Explore More pills: equal width already on desktop, but long
+   names wrapped to 2 lines and stretched their row. Reserve the 2-line
+   height everywhere so all pills in a row match; mobile gets equal
+   2-column pills instead of ragged widths. No text is truncated. ===== */
+.mv-explore .mv-explore-pills{align-items:stretch}
+.mv-explore .cat-btn{min-height:54px;box-sizing:border-box;justify-content:center;text-align:center;line-height:1.25;overflow-wrap:break-word;hyphens:auto}
+@media(max-width:1000px){.mv-explore .cat-btn{min-height:48px}}
+@media(max-width:640px){.mv-explore .cat-btn{flex:1 1 calc(50% - 5px);max-width:calc(50% - 5px);padding:8px 10px}}
+/* ===== 2c. Landing product cards: rows differed by 20-38px because title
+   (1 vs 2 lines) and meta (1 vs 2 lines) heights varied. Reserve 2 lines
+   for both on tablet/desktop; longer titles still grow (nothing is cut
+   off). Mobile 2-column cards are left alone. ===== */
+@media(min-width:641px){
+#productGrid .card-body h3{min-height:2.8em}
+#productGrid .card-body .meta{min-height:2.6em}
+}
+/* ===== 2d. Detail pages: Highlights cards were stretched to the tallest
+   card with the lower half empty; let each card hug its content and trim
+   padding. Spec double tables: stretch both to the same bottom edge
+   (rows absorb the difference, text stays top-aligned). ===== */
+#tHighlights{align-items:start!important}
+#tHighlights .feat-card{height:auto!important;padding:18px 20px}
+@media(min-width:961px){
+.spec-cols{align-items:stretch!important}
+.spec-cols>.spec-table{height:100%}
+.spec-cols>.spec-table td{vertical-align:top}
+}
+/* ===== 2e. Mobile header: topbar (contact lines + address) plus nav took
+   ~180px. Compact the topbar to one line (email + phone; address line and
+   brand/labels hidden on small screens only - still in footer/float),
+   tighten nav padding. Quote / language / menu entries stay visible. ===== */
+@media(max-width:820px){
+.topbar{justify-content:center;text-align:center;padding:6px 10px!important;font-size:11px;gap:2px 6px;line-height:1.35}
+.topbar>div:last-child{display:none}
+.topbar b,.topbar [data-i="topbar_email_label"],.topbar [data-i="topbar_tel_label"]{display:none}
+.nav{padding:10px 14px!important;row-gap:8px}
+.nav-right{gap:10px!important}
+.nav-cta{padding:8px 12px!important;font-size:12px!important}
+.lang-btn{padding:6px 9px!important}
+}
+</style>
 </head>
 <body id="top">
 <!-- AluVilla splash 2026-11-28: desktop-only brand intro (logo + slogan + tagline), dismiss 1s after the entrance animation ends (5s safety cap), click to skip. -->
 <div class="alu-splash" id="aluSplash" role="presentation"><img src="./logo-aluvilla.png" alt="AluVilla"><p>Where Architecture Meets Nature</p><p class="sub">Outdoor Courtyard Space Solution Designer</p></div>
 <script id="alu-splash-js">
+var MV_DELETED={"/blog-flatbed-car-hauler-buying-guide":1,"/car-hauler-trailers":1,"/fence-utility-trailers":1,"/flatbed-trailers":1,"/moduvilla-trailers":1,"/products/20ft-flatbed-trailer":1,"/products/30ft-flatbed-trailer":1,"/products/car-hauler-trailer":1,"/products/fence-dual-purpose-trailer":1,"/products/fence-utility-trailer":1,"/products/fenced-flatbed-trailer":1,"/products/flatbed-trailer":1,"/products/flatbed-trailer-4pro":1,"/products/flatbed-trailer-4pro-plus":1,"/products/flatbed-trailer-basic":1,"/products/professional-race-car-trailer":1,"/products/race-car-trailer-2pro":1,"/products/race-car-trailer-das":1,"/products/race-car-trailer-moduvilla":1,"/products/retractable-flatbed-trailer":1,"/products/trailer-mounted-mobile-toilet":1};
+function mvLangUrl(u,l){/*mv-lang-v2*/try{if(!u||u.charAt(0)==="#")return u;var x=new URL(u,location.href);if(x.hostname!=="moduvilla.com")return u;var p=x.pathname;if(/\.(jpg|jpeg|png|webp|gif|svg|ico|mp4|webm|pdf|zip|css|js|txt|xml|json|mp3|wav|avif)$/i.test(p))return x.href;p=p.replace(/^\/(ar|es|de|fr|ru)(?=\/|$)/,"");if(p===""||p==="/index.html"||p==="/index")p="/";else p=p.replace(/\.html$/,"").replace(/\/index$/,"/");if(typeof MV_DELETED!=="undefined"&&MV_DELETED[p])p="/";x.searchParams.delete("lang");var q=x.searchParams.toString();if(l&&l!=="en")p="/"+l+(p==="/"?"/":p);return "https://moduvilla.com"+p+(q?"?"+q:"")+x.hash}catch(e){return u}}
+
 (function(){var sp=document.getElementById('aluSplash');if(!sp)return;
 var desktop=window.matchMedia?window.matchMedia('(min-width:768px)').matches:window.innerWidth>=768;
 var reduce=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)').matches:false;
@@ -890,7 +939,7 @@ if(p&&p.addEventListener){p.addEventListener('animationend',arm,{once:true});}
 setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
 </script>
 <noscript><style>.alu-splash{display:none!important}</style></noscript>
-<noscript><div style="padding:16px;background:#FFFFFF;color:#1F2937;text-align:center;font-size:14px"><strong>AluVilla Aluminum Louvered Pergolas | ModuVilla</strong><br>Contact: dasleben@moduvilla.com | +86 185 6179 0765. <a href="https://moduvilla.com/outdoor-pergolas?lang=en">English</a></div></noscript>
+<noscript><div style="padding:16px;background:#FFFFFF;color:#1F2937;text-align:center;font-size:14px"><strong>AluVilla Aluminum Louvered Pergolas | ModuVilla</strong><br>Contact: dasleben@moduvilla.com | +86 185 6179 0765. <a href="https://moduvilla.com/outdoor-pergolas" hreflang="en" onclick="try{localStorage.setItem('moduvilla_lang','en')}catch(e){}">English</a></div></noscript>
 
 <!-- Top Bar -->
 <div class="topbar">
@@ -914,12 +963,12 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
       <div class="lang" id="langDrop">
         <button class="lang-btn" type="button" aria-label="Select language" onclick="event.stopPropagation();document.getElementById('langDrop').classList.toggle('open')">🌐 <span id="curLang">EN</span> ▾</button>
         <div class="lang-menu">
-          <a href="?lang=en" onclick="event.preventDefault();setLang('en')">English</a>
-          <a href="?lang=ar" onclick="event.preventDefault();setLang('ar')">العربية</a>
-          <a href="?lang=es" onclick="event.preventDefault();setLang('es')">Español</a>
-          <a href="?lang=de" onclick="event.preventDefault();setLang('de')">Deutsch</a>
-          <a href="?lang=fr" onclick="event.preventDefault();setLang('fr')">Français</a>
-          <a href="?lang=ru" onclick="event.preventDefault();setLang('ru')">Русский</a>
+          <a href="https://moduvilla.com/outdoor-pergolas" onclick="try{localStorage.setItem('moduvilla_lang','en')}catch(e){}" hreflang="en">English</a>
+          <a href="https://moduvilla.com/ar/outdoor-pergolas" onclick="try{localStorage.setItem('moduvilla_lang','ar')}catch(e){}" hreflang="ar">العربية</a>
+          <a href="https://moduvilla.com/es/outdoor-pergolas" onclick="try{localStorage.setItem('moduvilla_lang','es')}catch(e){}" hreflang="es">Español</a>
+          <a href="https://moduvilla.com/de/outdoor-pergolas" onclick="try{localStorage.setItem('moduvilla_lang','de')}catch(e){}" hreflang="de">Deutsch</a>
+          <a href="https://moduvilla.com/fr/outdoor-pergolas" onclick="try{localStorage.setItem('moduvilla_lang','fr')}catch(e){}" hreflang="fr">Français</a>
+          <a href="https://moduvilla.com/ru/outdoor-pergolas" onclick="try{localStorage.setItem('moduvilla_lang','ru')}catch(e){}" hreflang="ru">Русский</a>
         </div>
       </div>
       <button class="ham" type="button" aria-label="Menu" aria-controls="mobileMenu" aria-expanded="false" onclick="toggleMobile()">☰</button>
@@ -1007,10 +1056,10 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
         <button type="button" class="scroll-arrow scroll-prev" id="modelsPrev" aria-label="Show previous models"><span aria-hidden="true">‹</span></button>
         <div class="models-scroll" id="modelsScroll" tabindex="0" role="region" aria-label="AluVilla Outdoor Shade Collection">
         <article class="model-card">
-          <a class="model-media" href="./pergola-4-series" onclick="return goPage(event,'./pergola-4-series')" aria-label="AluVilla Pergola 4"><img src="./showcase-pergola-4.jpg" alt="AluVilla Pergola 4 manual louvered aluminum pergola" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./pergola-4-series" aria-label="AluVilla Pergola 4"><img src="./showcase-pergola-4.jpg" alt="AluVilla Pergola 4 manual louvered aluminum pergola" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_pergola">Aluminum Pergola</div>
-            <h3><a class="model-title-link" href="./pergola-4-series" onclick="return goPage(event,'./pergola-4-series')" data-i="c1_name">AluVilla Pergola 4</a></h3>
+            <h3><a class="model-title-link" href="./pergola-4-series" data-i="c1_name">AluVilla Pergola 4</a></h3>
             <ul class="model-feats">
               <li data-i="c1_f1">Manual louvered roof / manually adjustable roof</li>
               <li data-i="c1_f2">SnapFIT channel, tool-free accessory installation</li>
@@ -1022,15 +1071,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             <p class="model-intro" data-i="c1_desc">Classic profile — our 4th-generation manual louvered aluminum pergola delivers adjustable shade with no motor or wiring.</p>
             <p class="model-price"><span class="model-now" data-i="c1_price">$4,543</span> <span class="model-was" data-i="c1_was">was $6,499</span> <span class="model-off" data-i="c1_off">-30%</span></p>
             <div class="model-actions">
-              <a class="btn-detail" href="./pergola-4-series" onclick="return goPage(event,'./pergola-4-series')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./pergola-4-series" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./pergola-4pro-series" onclick="return goPage(event,'./pergola-4pro-series')" aria-label="AluVilla Pergola 4Pro"><img src="./showcase-pergola-4pro.jpg" alt="AluVilla Pergola 4Pro motorized louvered pergola with integrated LED lights" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./pergola-4pro-series" aria-label="AluVilla Pergola 4Pro"><img src="./showcase-pergola-4pro.jpg" alt="AluVilla Pergola 4Pro motorized louvered pergola with integrated LED lights" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_pergola">Aluminum Pergola</div>
-            <h3><a class="model-title-link" href="./pergola-4pro-series" onclick="return goPage(event,'./pergola-4pro-series')" data-i="c2_name">AluVilla Pergola 4Pro</a></h3>
+            <h3><a class="model-title-link" href="./pergola-4pro-series" data-i="c2_name">AluVilla Pergola 4Pro</a></h3>
             <ul class="model-feats">
               <li data-i="c2_f1">Motorized louvered roof</li>
               <li data-i="c2_f2">Remote / app / smart-home control</li>
@@ -1043,15 +1092,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             <p class="model-intro" data-i="c2_desc">This motorized louvered pergola comes with integrated strip lighting, controlled by remote, app, or smart-home connection.</p>
             <p class="model-price"><span class="model-now" data-i="c2_price">$5,593</span> <span class="model-was" data-i="c2_was">was $7,999</span> <span class="model-off" data-i="c2_off">-30%</span></p>
             <div class="model-actions">
-              <a class="btn-detail" href="./pergola-4pro-series" onclick="return goPage(event,'./pergola-4pro-series')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./pergola-4pro-series" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./pergola-4pro-max-series" onclick="return goPage(event,'./pergola-4pro-max-series')" aria-label="AluVilla Pergola 4Pro Max"><img src="./showcase-pergola-4pro-max.jpg" alt="AluVilla Pergola 4Pro Max motorized louvered pergola" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./pergola-4pro-max-series" aria-label="AluVilla Pergola 4Pro Max"><img src="./showcase-pergola-4pro-max.jpg" alt="AluVilla Pergola 4Pro Max motorized louvered pergola" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_pergola">Aluminum Pergola</div>
-            <h3><a class="model-title-link" href="./pergola-4pro-max-series" onclick="return goPage(event,'./pergola-4pro-max-series')" data-i="c3_name">AluVilla Pergola 4Pro Max</a></h3>
+            <h3><a class="model-title-link" href="./pergola-4pro-max-series" data-i="c3_name">AluVilla Pergola 4Pro Max</a></h3>
             <ul class="model-feats">
               <li data-i="c3_f1">Premium motorized louvered roof</li>
               <li data-i="c3_f2">Remote / app / smart-home control</li>
@@ -1064,15 +1113,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             <p class="model-intro" data-i="c3_desc">An all-weather motorized louvered pergola with integrated louver lighting and thicker structural profiles.</p>
             <p class="model-price"><span class="model-now" data-i="c3_price">From $8,043</span> <span class="model-was" data-i="c3_was">was $11,490</span> <span class="model-off" data-i="c3_off">-30%</span></p>
             <div class="model-actions">
-              <a class="btn-detail" href="./pergola-4pro-max-series" onclick="return goPage(event,'./pergola-4pro-max-series')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./pergola-4pro-max-series" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./pergola-4pro-max-plus-series" onclick="return goPage(event,'./pergola-4pro-max-plus-series')" aria-label="AluVilla Pergola 4Pro Max+"><img src="./showcase-pergola-4pro-max-plus.jpg" alt="AluVilla Pergola 4Pro Max+ Starry Sky motorized louvered pergola" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./pergola-4pro-max-plus-series" aria-label="AluVilla Pergola 4Pro Max+"><img src="./showcase-pergola-4pro-max-plus.jpg" alt="AluVilla Pergola 4Pro Max+ Starry Sky motorized louvered pergola" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_pergola">Aluminum Pergola</div>
-            <h3><a class="model-title-link" href="./pergola-4pro-max-plus-series" onclick="return goPage(event,'./pergola-4pro-max-plus-series')" data-i="c4_name" dir="ltr" style="unicode-bidi:isolate">AluVilla Pergola 4Pro Max+</a></h3>
+            <h3><a class="model-title-link" href="./pergola-4pro-max-plus-series" data-i="c4_name" dir="ltr" style="unicode-bidi:isolate">AluVilla Pergola 4Pro Max+</a></h3>
             <ul class="model-feats">
               <li data-i="c4_f1">Starry Sky LED ceiling</li>
               <li data-i="c4_f2">Premium motorized louvered roof</li>
@@ -1086,15 +1135,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             <p class="model-intro" data-i="c4_desc">The top-tier Max+ series with a Starry Sky LED ceiling — premium motorized shade with an ambient night-sky glow.</p>
             <p class="model-price"><span class="model-now" data-i="c4_price">From $9,299</span> <span class="model-was" data-i="c4_was">was $13,299</span> <span class="model-off" data-i="c4_off">-30%</span></p>
             <div class="model-actions">
-              <a class="btn-detail" href="./pergola-4pro-max-plus-series" onclick="return goPage(event,'./pergola-4pro-max-plus-series')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./pergola-4pro-max-plus-series" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./pergola-4s-series" onclick="return goPage(event,'./pergola-4s-series')" aria-label="AluVilla Pergola 4S"><img src="./showcase-pergola-4s.jpg" alt="AluVilla Pergola 4S custom design aluminum pergola" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./pergola-4s-series" aria-label="AluVilla Pergola 4S"><img src="./showcase-pergola-4s.jpg" alt="AluVilla Pergola 4S custom design aluminum pergola" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_pergola">Aluminum Pergola</div>
-            <h3><a class="model-title-link" href="./pergola-4s-series" onclick="return goPage(event,'./pergola-4s-series')" data-i="c5_name">AluVilla Pergola 4S</a></h3>
+            <h3><a class="model-title-link" href="./pergola-4s-series" data-i="c5_name">AluVilla Pergola 4S</a></h3>
             <ul class="model-feats">
               <li data-i="c5_f1">Custom height, depth and width</li>
               <li data-i="c5_f2">Motorized roof via remote / app / smart home</li>
@@ -1103,15 +1152,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             <p class="model-intro" data-i="c5_desc">Your vision, our craft. The Custom Design Pro series pairs a rugged Pro Series frame with reinforced bracing, blending personal style with unmatched durability.</p>
             <p class="model-price"><span class="model-now" data-i="c5_price">From $8,631</span></p>
             <div class="model-actions">
-              <a class="btn-detail" href="./pergola-4s-series" onclick="return goPage(event,'./pergola-4s-series')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./pergola-4s-series" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./pergola-4s-pro-series" onclick="return goPage(event,'./pergola-4s-pro-series')" aria-label="AluVilla Pergola 4S Pro"><img src="./showcase-pergola-4s-pro.jpg" alt="AluVilla Pergola 4S Pro flagship aluminum pergola" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./pergola-4s-pro-series" aria-label="AluVilla Pergola 4S Pro"><img src="./showcase-pergola-4s-pro.jpg" alt="AluVilla Pergola 4S Pro flagship aluminum pergola" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_pergola">Aluminum Pergola</div>
-            <h3><a class="model-title-link" href="./pergola-4s-pro-series" onclick="return goPage(event,'./pergola-4s-pro-series')" data-i="c6_name">AluVilla Pergola 4S Pro</a></h3>
+            <h3><a class="model-title-link" href="./pergola-4s-pro-series" data-i="c6_name">AluVilla Pergola 4S Pro</a></h3>
             <ul class="model-feats">
               <li data-i="c6_f1">AluVilla flagship custom design</li>
               <li data-i="c6_f2">Custom height, depth and width</li>
@@ -1122,15 +1171,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             <p class="model-intro" data-i="c6_desc">The AluVilla flagship — a fully custom pergola built on the reinforced Pro Series frame, made to order for landmark projects.</p>
             <p class="model-price"><span class="model-now" data-i="c6_price">From $10,499</span> <span class="model-was" data-i="c6_was">was $14,999</span> <span class="model-off" data-i="c6_off">-30%</span></p>
             <div class="model-actions">
-              <a class="btn-detail" href="./pergola-4s-pro-series" onclick="return goPage(event,'./pergola-4s-pro-series')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./pergola-4s-pro-series" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./sunshade-canopy-4-manual" onclick="return goPage(event,'./sunshade-canopy-4-manual')" aria-label="AluVilla Sunshade Canopy 4 Manual"><img src="./showcase-sunshade-canopy-manual.jpg" alt="AluVilla Sunshade Canopy 4 Manual" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./sunshade-canopy-4-manual" aria-label="AluVilla Sunshade Canopy 4 Manual"><img src="./showcase-sunshade-canopy-manual.jpg" alt="AluVilla Sunshade Canopy 4 Manual" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_sunshade">Sunshade Canopy</div>
-            <h3><a class="model-title-link" href="./sunshade-canopy-4-manual" onclick="return goPage(event,'./sunshade-canopy-4-manual')" data-i="c7_name">AluVilla Sunshade Canopy 4 Manual</a></h3>
+            <h3><a class="model-title-link" href="./sunshade-canopy-4-manual" data-i="c7_name">AluVilla Sunshade Canopy 4 Manual</a></h3>
             <ul class="model-feats">
               <li data-i="c7_f1">Manual crank + 1:11 reduction gearbox</li>
               <li data-i="c7_f2">6063-T5 aluminum frame, powder-coated</li>
@@ -1140,15 +1189,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c7_desc">Retractable folding-arm awning with a hand crank — simple, reliable shade for patios and terraces.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="./sunshade-canopy-4-manual" onclick="return goPage(event,'./sunshade-canopy-4-manual')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./sunshade-canopy-4-manual" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./sunshade-canopy-4pro-electric" onclick="return goPage(event,'./sunshade-canopy-4pro-electric')" aria-label="AluVilla Sunshade Canopy 4Pro Electric"><img src="./showcase-sunshade-canopy-electric.jpg" alt="AluVilla Sunshade Canopy 4Pro Electric" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./sunshade-canopy-4pro-electric" aria-label="AluVilla Sunshade Canopy 4Pro Electric"><img src="./showcase-sunshade-canopy-electric.jpg" alt="AluVilla Sunshade Canopy 4Pro Electric" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_sunshade">Sunshade Canopy</div>
-            <h3><a class="model-title-link" href="./sunshade-canopy-4pro-electric" onclick="return goPage(event,'./sunshade-canopy-4pro-electric')" data-i="c8_name">AluVilla Sunshade Canopy 4Pro Electric</a></h3>
+            <h3><a class="model-title-link" href="./sunshade-canopy-4pro-electric" data-i="c8_name">AluVilla Sunshade Canopy 4Pro Electric</a></h3>
             <ul class="model-feats">
               <li data-i="c8_f1">Tubular motor built into the roller tube</li>
               <li data-i="c8_f2">Remote / button control, 433.92 MHz</li>
@@ -1159,15 +1208,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c8_desc">Motorized folding-arm awning with remote control and optional sensors that retract it automatically in strong wind or rain.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="./sunshade-canopy-4pro-electric" onclick="return goPage(event,'./sunshade-canopy-4pro-electric')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./sunshade-canopy-4pro-electric" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./sunshade-canopy-4pro-max-voice" onclick="return goPage(event,'./sunshade-canopy-4pro-max-voice')" aria-label="AluVilla Sunshade Canopy 4Pro Max Voice"><img src="./showcase-sunshade-canopy-voice.jpg" alt="AluVilla Sunshade Canopy 4Pro Max Voice" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./sunshade-canopy-4pro-max-voice" aria-label="AluVilla Sunshade Canopy 4Pro Max Voice"><img src="./showcase-sunshade-canopy-voice.jpg" alt="AluVilla Sunshade Canopy 4Pro Max Voice" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_sunshade">Sunshade Canopy</div>
-            <h3><a class="model-title-link" href="./sunshade-canopy-4pro-max-voice" onclick="return goPage(event,'./sunshade-canopy-4pro-max-voice')" data-i="c9_name">AluVilla Sunshade Canopy 4Pro Max Voice</a></h3>
+            <h3><a class="model-title-link" href="./sunshade-canopy-4pro-max-voice" data-i="c9_name">AluVilla Sunshade Canopy 4Pro Max Voice</a></h3>
             <ul class="model-feats">
               <li data-i="c9_f1">Voice-controlled tubular motor</li>
               <li data-i="c9_f2">Remote / app / voice control via smart home</li>
@@ -1178,15 +1227,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c9_desc">The voice-controlled premium awning — open and close it hands-free, with sensors that protect it automatically.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="./sunshade-canopy-4pro-max-voice" onclick="return goPage(event,'./sunshade-canopy-4pro-max-voice')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./sunshade-canopy-4pro-max-voice" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./roller-blind-4-manual" onclick="return goPage(event,'./roller-blind-4-manual')" aria-label="AluVilla Roller Blind 4 Manual"><img src="./showcase-roller-blind-manual.jpg" alt="AluVilla roller-blind-4-manual" loading="lazy"></a>
+          <a class="model-media" href="./roller-blind-4-manual" aria-label="AluVilla Roller Blind 4 Manual"><img src="./showcase-roller-blind-manual.jpg" alt="AluVilla roller-blind-4-manual" loading="lazy"></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_blind">Outdoor Roller Blind</div>
-            <h3><a class="model-title-link" href="./roller-blind-4-manual" onclick="return goPage(event,'./roller-blind-4-manual')" data-i="c10_name">AluVilla Roller Blind 4 Manual</a></h3>
+            <h3><a class="model-title-link" href="./roller-blind-4-manual" data-i="c10_name">AluVilla Roller Blind 4 Manual</a></h3>
             <ul class="model-feats">
               <li data-i="c10_f1">Bead-chain / cord / hand crank with self-locking</li>
               <li data-i="c10_f2">Aluminum top rail and roller tube Ø40–130 mm by size</li>
@@ -1197,15 +1246,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c10_desc">Outdoor windproof roller blind with a manual self-locking drive — shade and privacy for patios, balconies and pergolas.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="./roller-blind-4-manual" onclick="return goPage(event,'./roller-blind-4-manual')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./roller-blind-4-manual" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./roller-blind-4pro-electric" onclick="return goPage(event,'./roller-blind-4pro-electric')" aria-label="AluVilla Roller Blind 4Pro Electric"><img src="./showcase-roller-blind-electric.jpg" alt="AluVilla roller-blind-4pro-electric" loading="lazy"></a>
+          <a class="model-media" href="./roller-blind-4pro-electric" aria-label="AluVilla Roller Blind 4Pro Electric"><img src="./showcase-roller-blind-electric.jpg" alt="AluVilla roller-blind-4pro-electric" loading="lazy"></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_blind">Outdoor Roller Blind</div>
-            <h3><a class="model-title-link" href="./roller-blind-4pro-electric" onclick="return goPage(event,'./roller-blind-4pro-electric')" data-i="c11_name">AluVilla Roller Blind 4Pro Electric</a></h3>
+            <h3><a class="model-title-link" href="./roller-blind-4pro-electric" data-i="c11_name">AluVilla Roller Blind 4Pro Electric</a></h3>
             <ul class="model-feats">
               <li data-i="c11_f1">Tubular motor (35/45 mm) built into the tube</li>
               <li data-i="c11_f2">Remote / button control, 433.92 MHz (outdoor range ≥ 60 m)</li>
@@ -1216,15 +1265,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c11_desc">Motorized outdoor roller blind with remote and smart-home control — shade at the touch of a button or a voice command.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="./roller-blind-4pro-electric" onclick="return goPage(event,'./roller-blind-4pro-electric')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./roller-blind-4pro-electric" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./roller-blind-4pro-max-electric" onclick="return goPage(event,'./roller-blind-4pro-max-electric')" aria-label="AluVilla Roller Blind 4Pro Max Electric"><img src="./showcase-roller-blind-max-electric.jpg" alt="AluVilla roller-blind-4pro-max-electric" loading="lazy"></a>
+          <a class="model-media" href="./roller-blind-4pro-max-electric" aria-label="AluVilla Roller Blind 4Pro Max Electric"><img src="./showcase-roller-blind-max-electric.jpg" alt="AluVilla roller-blind-4pro-max-electric" loading="lazy"></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_blind">Outdoor Roller Blind</div>
-            <h3><a class="model-title-link" href="./roller-blind-4pro-max-electric" onclick="return goPage(event,'./roller-blind-4pro-max-electric')" data-i="c12_name">AluVilla Roller Blind 4Pro Max Electric</a></h3>
+            <h3><a class="model-title-link" href="./roller-blind-4pro-max-electric" data-i="c12_name">AluVilla Roller Blind 4Pro Max Electric</a></h3>
             <ul class="model-feats">
               <li data-i="c12_f1">Premium tubular motor with higher torque for large panels</li>
               <li data-i="c12_f2">Remote / app / voice control via smart home</li>
@@ -1235,7 +1284,7 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c12_desc">The premium Max electric blind — built for the largest panels, with smart control and automatic weather protection.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="./roller-blind-4pro-max-electric" onclick="return goPage(event,'./roller-blind-4pro-max-electric')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./roller-blind-4pro-max-electric" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
@@ -3103,19 +3152,7 @@ function G(id){return document.getElementById(id)}
 function setAddrRow(el,v){el.replaceChildren();v.split("<br>").forEach(function(part,i){if(i>0){var s=document.createElement("span");s.className="mv-addr-sep";s.textContent="\u00b7";el.appendChild(s);}var sp=document.createElement("span");sp.className="mv-addr-item";sp.textContent=part;el.appendChild(sp);});}
 function setBr(el,v){el.replaceChildren();v.split("<br>").forEach(function(part,i){if(i>0)el.appendChild(document.createElement("br"));el.appendChild(document.createTextNode(part))})}
 
-function syncPageLinks(lang){
-  var pages=["./","./outdoor-pergolas","./large-tents","./building-materials","./construction-machinery","./hot-air-balloons","./blog-articles","./faq","./modular-prefab-homes","./folding-expandable-homes","./shipping-container-homes","./a-frame-triangle-homes","./wooden-prefab-cabins","./portable-mobile-toilets","./products/outdoor-kitchen","./container-swimming-pools","./privacy-notice","./pergola-4-series","./pergola-4pro-series","./products/pergola-smart","./pergola-4pro-max-series","./pergola-4pro-max-plus-series","./pergola-4s-series","./pergola-4s-pro-series","./sunshade-canopy-4-manual","./sunshade-canopy-4pro-electric","./sunshade-canopy-4pro-max-voice","./roller-blind-4-manual","./roller-blind-4pro-electric","./roller-blind-4pro-max-electric"];
-  var suffix=lang&&lang!=="en"?"?lang="+encodeURIComponent(lang):"";
-  document.querySelectorAll("a[href]").forEach(function(a){
-    var raw=a.getAttribute("href")||"";
-    var hashIdx=raw.indexOf("#");
-    var hash=hashIdx!==-1?raw.slice(hashIdx):"";
-    var base=(hashIdx!==-1?raw.slice(0,hashIdx):raw).split("?")[0].replace(/\.html$/i,"");
-    if(pages.indexOf(base)!==-1){
-      a.setAttribute("href",base+suffix+hash);
-    }
-  });
-}
+function syncPageLinks(lang){document.querySelectorAll("a[href]").forEach(function(a){if(a.hasAttribute("hreflang"))return;var raw=a.getAttribute("href")||"";if(!raw||raw.charAt(0)==="#"||/^(mailto:|tel:|javascript:)/i.test(raw))return;try{var x=new URL(raw,location.href);if(x.hostname!=="moduvilla.com")return;var m=x.pathname.match(/^\/(ar|es|de|fr|ru)(?=\/|$)/);if(m&&m[1]!==lang)return;}catch(e){return;}var next=mvLangUrl(raw,lang);if(next!==raw)a.setAttribute("href",next);})}
 
 function getModelLabel(code,lang){
   var map=MODEL_NAMES[code]||MODEL_NAMES["4pro"];
@@ -3136,7 +3173,7 @@ function setLang(l){
   var s=SEO[l]||SEO.en;
   document.title=s.t;
   var d=G("seo-desc");if(d)d.setAttribute("content",s.d);
-  var canonicalUrl=l==="en"?"https://moduvilla.com/outdoor-pergolas":"https://moduvilla.com/outdoor-pergolas?lang="+l;
+  var canonicalUrl=l==="en"?"https://moduvilla.com/outdoor-pergolas":mvLangUrl("https://moduvilla.com/outdoor-pergolas",l);
   var cu=G("seo-canonical");if(cu)cu.href=canonicalUrl;
   var ou=G("seo-og-url");if(ou)ou.setAttribute("content",canonicalUrl);
   var ogt=G("seo-og-title");if(ogt)ogt.setAttribute("content",s.t);
@@ -3203,7 +3240,7 @@ function setLang(l){
   try{
     var u=new URL(location.href);
     if(l==="en")u.searchParams.delete("lang");
-    else u.searchParams.set("lang",l);
+    else u.searchParams.delete("lang");
     history.replaceState(null,"",u.pathname+u.search+u.hash);
   }catch(e){}
  /* wa-synclang 2026-11-26: hero height changed with the language; recompute the WA-button threshold now, no scroll needed */ if(window.syncWa)window.syncWa();}
@@ -3216,13 +3253,7 @@ function toggleProdDrop(){
   if(btn)btn.setAttribute("aria-expanded",next?"true":"false");
 }
 
-function goPage(e,url){
-  if(e)e.preventDefault();
-  try{localStorage.setItem("moduvilla_lang",curLang)}catch(err){}
-  var cleanUrl=(url||"./").split("?")[0];
-  location.href=cleanUrl+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"");
-  return false;
-}
+function goPage(e,url){if(e)e.preventDefault();try{localStorage.setItem("moduvilla_lang",curLang)}catch(err){}location.href=mvLangUrl((url||"./").split("?")[0],curLang);return false;}
 
 function modelImgError(img){
   img.style.display="none";

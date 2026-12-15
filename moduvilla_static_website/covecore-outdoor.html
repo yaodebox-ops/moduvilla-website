@@ -11,15 +11,16 @@
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 
-<link rel="preload" as="image" href="./hero-slider-covecore-outdoor-kitchen-system.webp" fetchpriority="high">
+<link rel="preload" as="image" href="./covecore-outdoor-hero-card.jpg" fetchpriority="high">
 
 <link id="seo-canonical" rel="canonical" href="https://moduvilla.com/covecore-outdoor">
-<link id="hreflang-en" rel="alternate" hreflang="en" href="https://moduvilla.com/covecore-outdoor?lang=en">
-<link id="hreflang-ar" rel="alternate" hreflang="ar" href="https://moduvilla.com/covecore-outdoor?lang=ar">
-<link id="hreflang-es" rel="alternate" hreflang="es" href="https://moduvilla.com/covecore-outdoor?lang=es">
-<link id="hreflang-de" rel="alternate" hreflang="de" href="https://moduvilla.com/covecore-outdoor?lang=de">
-<link id="hreflang-fr" rel="alternate" hreflang="fr" href="https://moduvilla.com/covecore-outdoor?lang=fr">
-<link id="hreflang-ru" rel="alternate" hreflang="ru" href="https://moduvilla.com/covecore-outdoor?lang=ru">
+<link rel="alternate" hreflang="en" href="https://moduvilla.com/covecore-outdoor">
+<link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/covecore-outdoor">
+<link rel="alternate" hreflang="es" href="https://moduvilla.com/es/covecore-outdoor">
+<link rel="alternate" hreflang="de" href="https://moduvilla.com/de/covecore-outdoor">
+<link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/covecore-outdoor">
+<link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/covecore-outdoor">
+<link rel="alternate" hreflang="x-default" href="https://moduvilla.com/covecore-outdoor">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="YAODENIGUAN - Modular Homes Technology">
 <meta id="seo-og-url" property="og:url" content="https://moduvilla.com/covecore-outdoor">
@@ -641,13 +642,6 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
 .vid-media video{object-fit:contain!important;background:#111827}
 @media(max-width:768px){.hero.lh-hero{height:clamp(380px,58vh,480px)}}
 </style>
-<link rel="alternate" hreflang="en" href="https://moduvilla.com/covecore-outdoor">
-<link rel="alternate" hreflang="ar" href="https://moduvilla.com/ar/covecore-outdoor">
-<link rel="alternate" hreflang="es" href="https://moduvilla.com/es/covecore-outdoor">
-<link rel="alternate" hreflang="de" href="https://moduvilla.com/de/covecore-outdoor">
-<link rel="alternate" hreflang="fr" href="https://moduvilla.com/fr/covecore-outdoor">
-<link rel="alternate" hreflang="ru" href="https://moduvilla.com/ru/covecore-outdoor">
-<link rel="alternate" hreflang="x-default" href="https://moduvilla.com/covecore-outdoor">
 <style id="mv-hero-lr">
 /* mv-hero-lr 2026-12-13 left text / right product, full-bleed */
 .lh-shade,.kh-shade{background:linear-gradient(90deg,rgba(247,243,236,.97) 0%,rgba(247,243,236,.93) 34%,rgba(247,243,236,.55) 56%,rgba(247,243,236,0) 76%)!important}
@@ -927,11 +921,66 @@ mask-image:linear-gradient(to right,transparent 0,#000 40px,#000 calc(100% - 40p
 .other-grid>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}
 }
 </style>
+<style id="mv-layout-fix4-2026-12-15">
+/* ===== 1. CoveCore hero card: new full-frame image locked to its ratio,
+   scoped by filename so other brand hero-media cards are untouched. ===== */
+.hero-media img[src*="covecore-outdoor-hero-card"]{width:100%;height:auto;aspect-ratio:32/15;object-fit:cover;display:block}
+/* ===== 2a. CTA contrast. WhatsApp phone button was white on #25D366
+   (1.98:1); dark green keeps the WhatsApp identity, white text now 6.6:1.
+   Gold buttons (#C19A5B) had white text at 2.61:1; navy text on the same
+   gold is 5.85:1. Brand colours themselves are unchanged. ===== */
+.hb-cta-wa{background:#0B6B3A!important;color:#FFFFFF!important}
+.hb-cta-quote{background:#C19A5B!important;color:#12263F!important}
+.btn-primary,.btn-orange,.btn-quote,.quote-btn,.nav-cta,.hero-cta a.d,.mm-cta{color:#12263F!important}
+/* ===== 2b. Explore More pills: equal width already on desktop, but long
+   names wrapped to 2 lines and stretched their row. Reserve the 2-line
+   height everywhere so all pills in a row match; mobile gets equal
+   2-column pills instead of ragged widths. No text is truncated. ===== */
+.mv-explore .mv-explore-pills{align-items:stretch}
+.mv-explore .cat-btn{min-height:54px;box-sizing:border-box;justify-content:center;text-align:center;line-height:1.25;overflow-wrap:break-word;hyphens:auto}
+@media(max-width:1000px){.mv-explore .cat-btn{min-height:48px}}
+@media(max-width:640px){.mv-explore .cat-btn{flex:1 1 calc(50% - 5px);max-width:calc(50% - 5px);padding:8px 10px}}
+/* ===== 2c. Landing product cards: rows differed by 20-38px because title
+   (1 vs 2 lines) and meta (1 vs 2 lines) heights varied. Reserve 2 lines
+   for both on tablet/desktop; longer titles still grow (nothing is cut
+   off). Mobile 2-column cards are left alone. ===== */
+@media(min-width:641px){
+#productGrid .card-body h3{min-height:2.8em}
+#productGrid .card-body .meta{min-height:2.6em}
+}
+/* ===== 2d. Detail pages: Highlights cards were stretched to the tallest
+   card with the lower half empty; let each card hug its content and trim
+   padding. Spec double tables: stretch both to the same bottom edge
+   (rows absorb the difference, text stays top-aligned). ===== */
+#tHighlights{align-items:start!important}
+#tHighlights .feat-card{height:auto!important;padding:18px 20px}
+@media(min-width:961px){
+.spec-cols{align-items:stretch!important}
+.spec-cols>.spec-table{height:100%}
+.spec-cols>.spec-table td{vertical-align:top}
+}
+/* ===== 2e. Mobile header: topbar (contact lines + address) plus nav took
+   ~180px. Compact the topbar to one line (email + phone; address line and
+   brand/labels hidden on small screens only - still in footer/float),
+   tighten nav padding. Quote / language / menu entries stay visible. ===== */
+@media(max-width:820px){
+.topbar{justify-content:center;text-align:center;padding:6px 10px!important;font-size:11px;gap:2px 6px;line-height:1.35}
+.topbar>div:last-child{display:none}
+.topbar b,.topbar [data-i="topbar_email_label"],.topbar [data-i="topbar_tel_label"]{display:none}
+.nav{padding:10px 14px!important;row-gap:8px}
+.nav-right{gap:10px!important}
+.nav-cta{padding:8px 12px!important;font-size:12px!important}
+.lang-btn{padding:6px 9px!important}
+}
+</style>
 </head>
 <body id="top">
 <!-- CoveCore splash 2026-12-01: desktop-only brand intro (logo + slogan + tagline), dismiss 1s after the entrance animation ends (5s safety cap), click to skip. -->
 <div class="cc-splash" id="ccSplash" role="presentation"><img src="./logo-covecore.png" alt="CoveCore"><p>Where Architecture Meets Nature</p><p class="sub">Family Gathering Outdoor BBQ Solution Provider</p></div>
 <script id="cc-splash-js">
+var MV_DELETED={"/blog-flatbed-car-hauler-buying-guide":1,"/car-hauler-trailers":1,"/fence-utility-trailers":1,"/flatbed-trailers":1,"/moduvilla-trailers":1,"/products/20ft-flatbed-trailer":1,"/products/30ft-flatbed-trailer":1,"/products/car-hauler-trailer":1,"/products/fence-dual-purpose-trailer":1,"/products/fence-utility-trailer":1,"/products/fenced-flatbed-trailer":1,"/products/flatbed-trailer":1,"/products/flatbed-trailer-4pro":1,"/products/flatbed-trailer-4pro-plus":1,"/products/flatbed-trailer-basic":1,"/products/professional-race-car-trailer":1,"/products/race-car-trailer-2pro":1,"/products/race-car-trailer-das":1,"/products/race-car-trailer-moduvilla":1,"/products/retractable-flatbed-trailer":1,"/products/trailer-mounted-mobile-toilet":1};
+function mvLangUrl(u,l){/*mv-lang-v2*/try{if(!u||u.charAt(0)==="#")return u;var x=new URL(u,location.href);if(x.hostname!=="moduvilla.com")return u;var p=x.pathname;if(/\.(jpg|jpeg|png|webp|gif|svg|ico|mp4|webm|pdf|zip|css|js|txt|xml|json|mp3|wav|avif)$/i.test(p))return x.href;p=p.replace(/^\/(ar|es|de|fr|ru)(?=\/|$)/,"");if(p===""||p==="/index.html"||p==="/index")p="/";else p=p.replace(/\.html$/,"").replace(/\/index$/,"/");if(typeof MV_DELETED!=="undefined"&&MV_DELETED[p])p="/";x.searchParams.delete("lang");var q=x.searchParams.toString();if(l&&l!=="en")p="/"+l+(p==="/"?"/":p);return "https://moduvilla.com"+p+(q?"?"+q:"")+x.hash}catch(e){return u}}
+
 (function(){var sp=document.getElementById('ccSplash');if(!sp)return;
 var desktop=window.matchMedia?window.matchMedia('(min-width:768px)').matches:window.innerWidth>=768;
 var reduce=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)').matches:false;
@@ -943,7 +992,7 @@ if(p&&p.addEventListener){p.addEventListener('animationend',arm,{once:true});}
 setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
 </script>
 <noscript><style>.cc-splash{display:none!important}</style></noscript>
-<noscript><div style="padding:16px;background:#FFFFFF;color:#1F2937;text-align:center;font-size:14px"><strong>CoveCore Outdoor Kitchens &amp; Container Pools | ModuVilla</strong><br>Contact: dasleben@moduvilla.com | +86 185 6179 0765. <a href="https://moduvilla.com/covecore-outdoor?lang=en">English</a></div></noscript>
+<noscript><div style="padding:16px;background:#FFFFFF;color:#1F2937;text-align:center;font-size:14px"><strong>CoveCore Outdoor Kitchens &amp; Container Pools | ModuVilla</strong><br>Contact: dasleben@moduvilla.com | +86 185 6179 0765. <a href="https://moduvilla.com/covecore-outdoor" hreflang="en" onclick="try{localStorage.setItem('moduvilla_lang','en')}catch(e){}">English</a></div></noscript>
 
 <!-- Top Bar -->
 <div class="topbar">
@@ -967,12 +1016,12 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
       <div class="lang" id="langDrop">
         <button class="lang-btn" type="button" aria-label="Select language" onclick="event.stopPropagation();document.getElementById('langDrop').classList.toggle('open')">🌐 <span id="curLang">EN</span> ▾</button>
         <div class="lang-menu">
-          <a href="?lang=en" onclick="event.preventDefault();setLang('en')">English</a>
-          <a href="?lang=ar" onclick="event.preventDefault();setLang('ar')">العربية</a>
-          <a href="?lang=es" onclick="event.preventDefault();setLang('es')">Español</a>
-          <a href="?lang=de" onclick="event.preventDefault();setLang('de')">Deutsch</a>
-          <a href="?lang=fr" onclick="event.preventDefault();setLang('fr')">Français</a>
-          <a href="?lang=ru" onclick="event.preventDefault();setLang('ru')">Русский</a>
+          <a href="https://moduvilla.com/covecore-outdoor" onclick="try{localStorage.setItem('moduvilla_lang','en')}catch(e){}" hreflang="en">English</a>
+          <a href="https://moduvilla.com/ar/covecore-outdoor" onclick="try{localStorage.setItem('moduvilla_lang','ar')}catch(e){}" hreflang="ar">العربية</a>
+          <a href="https://moduvilla.com/es/covecore-outdoor" onclick="try{localStorage.setItem('moduvilla_lang','es')}catch(e){}" hreflang="es">Español</a>
+          <a href="https://moduvilla.com/de/covecore-outdoor" onclick="try{localStorage.setItem('moduvilla_lang','de')}catch(e){}" hreflang="de">Deutsch</a>
+          <a href="https://moduvilla.com/fr/covecore-outdoor" onclick="try{localStorage.setItem('moduvilla_lang','fr')}catch(e){}" hreflang="fr">Français</a>
+          <a href="https://moduvilla.com/ru/covecore-outdoor" onclick="try{localStorage.setItem('moduvilla_lang','ru')}catch(e){}" hreflang="ru">Русский</a>
         </div>
       </div>
       <button class="ham" type="button" aria-label="Menu" aria-controls="mobileMenu" aria-expanded="false" onclick="toggleMobile()">☰</button>
@@ -1023,7 +1072,7 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
         </div>
       </div>
       <div class="hero-media">
-        <img id="img-hero" src="./hero-slider-covecore-outdoor-kitchen-system.webp" alt="CoveCore outdoor kitchen system — stainless steel kitchen module" fetchpriority="high" decoding="async" width="800" height="540">
+        <img id="img-hero" src="./covecore-outdoor-hero-card.jpg" alt="CoveCore outdoor kitchen system — stainless steel kitchen module" fetchpriority="high" decoding="async" width="1600" height="750">
         <div class="hero-media-cap">
           <span><b style="color:#111827">CoveCore</b> · <span data-i="cap_l">304 Stainless Steel Outdoor Kitchens & Container Pools</span></span>
           <span style="color:#1D4ED8;font-weight:600" data-i="cap_r">OEM / ODM · 20–35 Days Lead Time</span>
@@ -1060,10 +1109,10 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
         <button type="button" class="scroll-arrow scroll-prev" id="modelsPrev" aria-label="Show previous models"><span aria-hidden="true">‹</span></button>
         <div class="models-scroll" id="modelsScroll" tabindex="0" role="region" aria-label="CoveCore Outdoor Collection">
         <article class="model-card">
-          <a class="model-media" href="./outdoor-kitchen-4" onclick="return goPage(event,'./outdoor-kitchen-4')" aria-label="Outdoor Kitchen 4 Mini by CoveCore"><img src="./outdoor-kitchen-4-series.jpg" alt="Outdoor Kitchen 4 Mini by CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./outdoor-kitchen-4" aria-label="Outdoor Kitchen 4 Mini by CoveCore"><img src="./outdoor-kitchen-4-series.jpg" alt="Outdoor Kitchen 4 Mini by CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_kitchen">Outdoor Kitchen</div>
-            <h3><a class="model-title-link" href="./outdoor-kitchen-4" onclick="return goPage(event,'./outdoor-kitchen-4')" data-i="c1_name">Outdoor Kitchen 4 Mini</a></h3>
+            <h3><a class="model-title-link" href="./outdoor-kitchen-4" data-i="c1_name">Outdoor Kitchen 4 Mini</a></h3>
             <ul class="model-feats">
               <li data-i="c1_f1">2200 × 930 × 2350 mm</li>
               <li data-i="c1_f2">Weather-resistant cabinet frame & countertop</li>
@@ -1074,15 +1123,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c1_desc">Outdoor Kitchen 4 Mini by CoveCore — compact and practical; space-saving; basic cooking functions; ideal for small patios, balconies and terraces. Size 2200 × 930 × 2350 mm. MOQ 1 set.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="./outdoor-kitchen-4" onclick="return goPage(event,'./outdoor-kitchen-4')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./outdoor-kitchen-4" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./outdoor-kitchen-4pro" onclick="return goPage(event,'./outdoor-kitchen-4pro')" aria-label="Outdoor Kitchen 4Pro Deluxe by CoveCore"><img src="./outdoor-kitchen-4pro-series.jpg" alt="Outdoor Kitchen 4Pro Deluxe by CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./outdoor-kitchen-4pro" aria-label="Outdoor Kitchen 4Pro Deluxe by CoveCore"><img src="./outdoor-kitchen-4pro-series.jpg" alt="Outdoor Kitchen 4Pro Deluxe by CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_kitchen">Outdoor Kitchen</div>
-            <h3><a class="model-title-link" href="./outdoor-kitchen-4pro" onclick="return goPage(event,'./outdoor-kitchen-4pro')" data-i="c2_name">Outdoor Kitchen 4Pro Deluxe</a></h3>
+            <h3><a class="model-title-link" href="./outdoor-kitchen-4pro" data-i="c2_name">Outdoor Kitchen 4Pro Deluxe</a></h3>
             <ul class="model-feats">
               <li data-i="c2_f1">3500 × 910 × 2350 mm</li>
               <li data-i="c2_f2">Weather-resistant cabinet frame & countertop</li>
@@ -1093,15 +1142,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c2_desc">Outdoor Kitchen 4Pro Deluxe by CoveCore — premium appearance; quality materials and finishes; LED ambient lighting; upgraded cooking experience. Size 3500 × 910 × 2350 mm. MOQ 1 set.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="./outdoor-kitchen-4pro" onclick="return goPage(event,'./outdoor-kitchen-4pro')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./outdoor-kitchen-4pro" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./outdoor-kitchen-4s" onclick="return goPage(event,'./outdoor-kitchen-4s')" aria-label="Outdoor Kitchen 4S Standard by CoveCore"><img src="./outdoor-kitchen-4s-series.jpg" alt="Outdoor Kitchen 4S Standard by CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./outdoor-kitchen-4s" aria-label="Outdoor Kitchen 4S Standard by CoveCore"><img src="./outdoor-kitchen-4s-series.jpg" alt="Outdoor Kitchen 4S Standard by CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_kitchen">Outdoor Kitchen</div>
-            <h3><a class="model-title-link" href="./outdoor-kitchen-4s" onclick="return goPage(event,'./outdoor-kitchen-4s')" data-i="c4_name">Outdoor Kitchen 4S Standard</a></h3>
+            <h3><a class="model-title-link" href="./outdoor-kitchen-4s" data-i="c4_name">Outdoor Kitchen 4S Standard</a></h3>
             <ul class="model-feats">
               <li data-i="c4_f1">2800 × 930 × 2350 mm</li>
               <li data-i="c4_f2">Weather-resistant cabinet frame & countertop</li>
@@ -1112,15 +1161,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c4_desc">Outdoor Kitchen 4S Standard by CoveCore — balanced and multifunctional; spacious cooking area; complete appliance configuration; ideal for family gatherings. Size 2800 × 930 × 2350 mm. MOQ 1 set.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="./outdoor-kitchen-4s" onclick="return goPage(event,'./outdoor-kitchen-4s')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./outdoor-kitchen-4s" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./outdoor-kitchen-4promax" onclick="return goPage(event,'./outdoor-kitchen-4promax')" aria-label="Outdoor Kitchen 4ProMax Flagship by CoveCore"><img src="./outdoor-kitchen-4promax-series.jpg" alt="Outdoor Kitchen 4ProMax Flagship by CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./outdoor-kitchen-4promax" aria-label="Outdoor Kitchen 4ProMax Flagship by CoveCore"><img src="./outdoor-kitchen-4promax-series.jpg" alt="Outdoor Kitchen 4ProMax Flagship by CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_kitchen">Outdoor Kitchen</div>
-            <h3><a class="model-title-link" href="./outdoor-kitchen-4promax" onclick="return goPage(event,'./outdoor-kitchen-4promax')" data-i="c3_name">Outdoor Kitchen 4ProMax Flagship</a></h3>
+            <h3><a class="model-title-link" href="./outdoor-kitchen-4promax" data-i="c3_name">Outdoor Kitchen 4ProMax Flagship</a></h3>
             <ul class="model-feats">
               <li data-i="c3_f1">4080 × 950 × 2350 mm</li>
               <li data-i="c3_f2">Weather-resistant cabinet frame & countertop</li>
@@ -1131,15 +1180,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c3_desc">Outdoor Kitchen 4ProMax Flagship by CoveCore — fully equipped flagship; complete kitchen configuration; premium appliances and accessories; ultimate outdoor living experience. Size 4080 × 950 × 2350 mm. MOQ 1 set.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="./outdoor-kitchen-4promax" onclick="return goPage(event,'./outdoor-kitchen-4promax')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./outdoor-kitchen-4promax" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
 <article class="model-card">
-          <a class="model-media" href="./products/outdoor-kitchen-premium-custom.html" onclick="return goPage(event,'./products/outdoor-kitchen-premium-custom.html')" aria-label="Premium Custom Outdoor Kitchen by CoveCore"><img src="./outdoor-kitchen-premium-custom-1.jpg" alt="Premium Custom Outdoor Kitchen by CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./products/outdoor-kitchen-premium-custom" aria-label="Premium Custom Outdoor Kitchen by CoveCore"><img src="./outdoor-kitchen-premium-custom-1.jpg" alt="Premium Custom Outdoor Kitchen by CoveCore" loading="lazy" decoding="async" width="400" height="400" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_kitchen">Outdoor Kitchen</div>
-            <h3><a class="model-title-link" href="./products/outdoor-kitchen-premium-custom.html" onclick="return goPage(event,'./products/outdoor-kitchen-premium-custom.html')">Premium Custom Outdoor Kitchen</a></h3>
+            <h3><a class="model-title-link" href="./products/outdoor-kitchen-premium-custom">Premium Custom Outdoor Kitchen</a></h3>
             <ul class="model-feats">
               <li>Made to order for your space</li>
               <li>Custom size</li>
@@ -1150,15 +1199,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro">Made to order for your space · Custom size · MOQ 1 set</p>
             <div class="model-actions">
-              <a class="btn-detail" href="./products/outdoor-kitchen-premium-custom.html" onclick="return goPage(event,'./products/outdoor-kitchen-premium-custom.html')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./products/outdoor-kitchen-premium-custom" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./container-swimming-pools" onclick="return goPage(event,'./container-swimming-pools')" aria-label="Container Pool 1"><img src="./product-covecore-modular-container-pool-leisure.jpg" alt="Container Pool 1 by CoveCore" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./container-swimming-pools" aria-label="Container Pool 1"><img src="./product-covecore-modular-container-pool-leisure.jpg" alt="Container Pool 1 by CoveCore" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_pool">Container Pool</div>
-            <h3><a class="model-title-link" href="./container-swimming-pools" onclick="return goPage(event,'./container-swimming-pools')" data-i="c5_name">Container Pool 1</a></h3>
+            <h3><a class="model-title-link" href="./container-swimming-pools" data-i="c5_name">Container Pool 1</a></h3>
             <ul class="model-feats">
               <li data-i="c5_f1">20FT / 40FT / custom sizes</li>
               <li data-i="c5_f2">Steel container + waterproof lining</li>
@@ -1169,15 +1218,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c5_desc">Prefabricated container swimming pool in 20FT, 40FT, or customizable sizes built with a steel container and waterproof lining, with optional equipment.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="./container-swimming-pools" onclick="return goPage(event,'./container-swimming-pools')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./container-swimming-pools" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./container-pool-1pro" onclick="return goPage(event,'./container-pool-1pro')" aria-label="Container Pool 1Pro"><img src="./product-covecore-container-pool-1pro.jpg" alt="Container Pool 1Pro by CoveCore" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./container-pool-1pro" aria-label="Container Pool 1Pro"><img src="./product-covecore-container-pool-1pro.jpg" alt="Container Pool 1Pro by CoveCore" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_pool">Container Pool</div>
-            <h3><a class="model-title-link" href="./container-pool-1pro" onclick="return goPage(event,'./container-pool-1pro')" data-i="c6_name">Container Pool 1Pro</a></h3>
+            <h3><a class="model-title-link" href="./container-pool-1pro" data-i="c6_name">Container Pool 1Pro</a></h3>
             <ul class="model-feats">
               <li data-i="c6_f1">6 sizes</li>
               <li data-i="c6_f2">20FT / 40FT / custom / heated / glass-wall</li>
@@ -1188,15 +1237,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c6_desc">Container Pool 1Pro by CoveCore — Pro version of the container swimming pool range in six sizes: 20FT, 40FT, custom-size, heated, glass-wall, and with steps & filtration. Steel container with waterproof lining, MOQ 1 set.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="./container-pool-1pro" onclick="return goPage(event,'./container-pool-1pro')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./container-pool-1pro" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./container-pool-1pro-max" onclick="return goPage(event,'./container-pool-1pro-max')" aria-label="Container Pool 1Pro Max"><img src="./product-covecore-container-pool-1pro-max.jpg" alt="Container Pool 1Pro Max by CoveCore" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./container-pool-1pro-max" aria-label="Container Pool 1Pro Max"><img src="./product-covecore-container-pool-1pro-max.jpg" alt="Container Pool 1Pro Max by CoveCore" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_pool">Container Pool</div>
-            <h3><a class="model-title-link" href="./container-pool-1pro-max" onclick="return goPage(event,'./container-pool-1pro-max')" data-i="c7_name">Container Pool 1Pro Max</a></h3>
+            <h3><a class="model-title-link" href="./container-pool-1pro-max" data-i="c7_name">Container Pool 1Pro Max</a></h3>
             <ul class="model-feats">
               <li data-i="c7_f1">6 sizes</li>
               <li data-i="c7_f2">20FT / 40FT / custom / heated / glass-wall</li>
@@ -1207,15 +1256,15 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c7_desc">Container Pool 1Pro Max by CoveCore — Pro Max version of the container swimming pool range in six sizes: 20FT, 40FT, custom-size, heated, glass-wall, and with steps & filtration. Steel container with waterproof lining, MOQ 1 set.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="./container-pool-1pro-max" onclick="return goPage(event,'./container-pool-1pro-max')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./container-pool-1pro-max" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
         <article class="model-card">
-          <a class="model-media" href="./container-pool-1pro-s" onclick="return goPage(event,'./container-pool-1pro-s')" aria-label="Container Pool 1Pro S"><img src="./product-covecore-container-pool-1pro-s.jpg" alt="Container Pool 1Pro S by CoveCore" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
+          <a class="model-media" href="./container-pool-1pro-s" aria-label="Container Pool 1Pro S"><img src="./product-covecore-container-pool-1pro-s.jpg" alt="Container Pool 1Pro S by CoveCore" loading="lazy" decoding="async" width="600" height="360" onerror="modelImgError(this)"><span class="model-ph" data-i="ph_soon" hidden>Photo coming soon</span></a>
           <div class="model-body">
             <div class="model-tag" data-i="cat_pool">Container Pool</div>
-            <h3><a class="model-title-link" href="./container-pool-1pro-s" onclick="return goPage(event,'./container-pool-1pro-s')" data-i="c8_name">Container Pool 1Pro S</a></h3>
+            <h3><a class="model-title-link" href="./container-pool-1pro-s" data-i="c8_name">Container Pool 1Pro S</a></h3>
             <ul class="model-feats">
               <li data-i="c8_f1">6 sizes</li>
               <li data-i="c8_f2">20FT / 40FT / custom / heated / glass-wall</li>
@@ -1226,7 +1275,7 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
             </ul>
             <p class="model-intro" data-i="c8_desc">Container Pool 1Pro S by CoveCore — Pro S version of the container swimming pool range in six sizes: 20FT, 40FT, custom-size, heated, glass-wall, and with steps & filtration. Steel container with waterproof lining, MOQ 1 set.</p>
             <div class="model-actions">
-              <a class="btn-detail" href="./container-pool-1pro-s" onclick="return goPage(event,'./container-pool-1pro-s')" data-i="btn_detail_page">Detail Page →</a>
+              <a class="btn-detail" href="./container-pool-1pro-s" data-i="btn_detail_page">Detail Page →</a>
             </div>
           </div>
         </article>
@@ -3679,19 +3728,7 @@ function G(id){return document.getElementById(id)}
 function setAddrRow(el,v){el.replaceChildren();v.split("<br>").forEach(function(part,i){if(i>0){var s=document.createElement("span");s.className="mv-addr-sep";s.textContent="\u00b7";el.appendChild(s);}var sp=document.createElement("span");sp.className="mv-addr-item";sp.textContent=part;el.appendChild(sp);});}
 function setBr(el,v){el.replaceChildren();v.split("<br>").forEach(function(part,i){if(i>0)el.appendChild(document.createElement("br"));el.appendChild(document.createTextNode(part))})}
 
-function syncPageLinks(lang){
-  var pages=["./", "./outdoor-pergolas", "./large-tents", "./building-materials", "./construction-machinery", "./hot-air-balloons", "./blog-articles", "./faq", "./modular-prefab-homes", "./folding-expandable-homes", "./shipping-container-homes", "./a-frame-triangle-homes", "./wooden-prefab-cabins", "./portable-mobile-toilets", "./products/outdoor-kitchen", "./container-swimming-pools", "./privacy-notice", "./pergola-4-series", "./pergola-4pro-series", "./products/pergola-smart", "./pergola-4pro-max-series", "./pergola-4pro-max-plus-series", "./pergola-4s-series", "./pergola-4s-pro-series", "./sunshade-canopy-4-manual", "./sunshade-canopy-4pro-electric", "./sunshade-canopy-4pro-max-voice", "./roller-blind-4-manual", "./roller-blind-4pro-electric", "./roller-blind-4pro-max-electric", "./moduvilla-houses", "./covecore-outdoor", "./z-folding-houses", "./mobile-office-cabins", "./flat-pack-houses", "./garden-storage-houses", "./products/outdoor-kitchen", "./outdoor-kitchen-4", "./outdoor-kitchen-4pro", "./outdoor-kitchen-4s", "./products/container-pool", "./container-pool-1pro", "./container-pool-1pro-max", "./container-pool-1pro-s"];
-  var suffix=lang&&lang!=="en"?"?lang="+encodeURIComponent(lang):"";
-  document.querySelectorAll("a[href]").forEach(function(a){
-    var raw=a.getAttribute("href")||"";
-    var hashIdx=raw.indexOf("#");
-    var hash=hashIdx!==-1?raw.slice(hashIdx):"";
-    var base=(hashIdx!==-1?raw.slice(0,hashIdx):raw).split("?")[0].replace(/\.html$/i,"");
-    if(pages.indexOf(base)!==-1){
-      a.setAttribute("href",base+suffix+hash);
-    }
-  });
-}
+function syncPageLinks(lang){document.querySelectorAll("a[href]").forEach(function(a){if(a.hasAttribute("hreflang"))return;var raw=a.getAttribute("href")||"";if(!raw||raw.charAt(0)==="#"||/^(mailto:|tel:|javascript:)/i.test(raw))return;try{var x=new URL(raw,location.href);if(x.hostname!=="moduvilla.com")return;var m=x.pathname.match(/^\/(ar|es|de|fr|ru)(?=\/|$)/);if(m&&m[1]!==lang)return;}catch(e){return;}var next=mvLangUrl(raw,lang);if(next!==raw)a.setAttribute("href",next);})}
 
 function getModelLabel(code,lang){
   var map=MODEL_NAMES[code]||MODEL_NAMES["kitchen3"];
@@ -3712,7 +3749,7 @@ function setLang(l){
   var s=SEO[l]||SEO.en;
   document.title=s.t;
   var d=G("seo-desc");if(d)d.setAttribute("content",s.d);
-  var canonicalUrl=l==="en"?"https://moduvilla.com/covecore-outdoor":"https://moduvilla.com/covecore-outdoor?lang="+l;
+  var canonicalUrl=l==="en"?"https://moduvilla.com/covecore-outdoor":mvLangUrl("https://moduvilla.com/covecore-outdoor",l);
   var cu=G("seo-canonical");if(cu)cu.href=canonicalUrl;
   var ou=G("seo-og-url");if(ou)ou.setAttribute("content",canonicalUrl);
   var ogt=G("seo-og-title");if(ogt)ogt.setAttribute("content",s.t);
@@ -3779,7 +3816,7 @@ function setLang(l){
   try{
     var u=new URL(location.href);
     if(l==="en")u.searchParams.delete("lang");
-    else u.searchParams.set("lang",l);
+    else u.searchParams.delete("lang");
     history.replaceState(null,"",u.pathname+u.search+u.hash);
   }catch(e){}
  /* wa-synclang 2026-11-26: hero height changed with the language; recompute the WA-button threshold now, no scroll needed */ if(window.syncWa)window.syncWa();}
@@ -3792,13 +3829,7 @@ function toggleProdDrop(){
   if(btn)btn.setAttribute("aria-expanded",next?"true":"false");
 }
 
-function goPage(e,url){
-  if(e)e.preventDefault();
-  try{localStorage.setItem("moduvilla_lang",curLang)}catch(err){}
-  var cleanUrl=(url||"./").split("?")[0];
-  location.href=cleanUrl+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"");
-  return false;
-}
+function goPage(e,url){if(e)e.preventDefault();try{localStorage.setItem("moduvilla_lang",curLang)}catch(err){}location.href=mvLangUrl((url||"./").split("?")[0],curLang);return false;}
 
 function modelImgError(img){
   img.style.display="none";
