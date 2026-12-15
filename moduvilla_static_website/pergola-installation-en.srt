@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:03,819
+Electric louvered pergola installation.
+
+2
+00:00:03,799 --> 00:00:11,200
+Position the four mounting bases to the dimensions on the drawing, and install the expansion bolts.
+
+3
+00:00:12,500 --> 00:00:20,739
+Insert the posts. Recheck the overall length and width against the drawing, then lock the expansion bolts tight.
+
+4
+00:00:24,000 --> 00:00:28,439
+Fit the side frames onto the posts, on both sides.
+
+5
+00:00:31,000 --> 00:00:33,039
+Tighten the nuts.
+
+6
+00:00:35,000 --> 00:00:41,199
+Fit the remaining frames to complete the rectangle, and insert the corner plates.
+
+7
+00:00:42,000 --> 00:00:48,240
+Keep each corner tight and square, then drive in the self-tapping screws.
+
+8
+00:00:48,500 --> 00:00:51,619
+Place the louvers in one by one.
+
+9
+00:00:52,000 --> 00:01:02,000
+Lock the motor drive linkage. The nuts are anti-loosening nuts, so do not overtighten them. Leave clearance so the linkage can move.
+
+10
+00:01:02,500 --> 00:01:08,100
+Install the push-rod motor, adjust its travel, and lock the motor clamp.
+
+11
+00:01:10,000 --> 00:01:15,280
+Now test the operation. The louvers should open and close smoothly.
+
+12
+00:01:31,000 --> 00:01:37,000
+Finally, pair the remote control, and test it again. Installation complete.
