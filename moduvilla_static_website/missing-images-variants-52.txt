@@ -283,24 +283,6 @@ container-pool-with-steps-filtration-4.jpg — used by products/container-pool-w
 container-pool-with-steps-filtration-video.mp4 — used by products/container-pool-with-steps-filtration.html (carousel video slide) [new]
 
 ## C — trailer family pages, 4 models x 6 = 24 files (12 [existing] hero/1/2 + 12 [new] 3/4/video)
-flatbed-trailer-hero.jpg — used by products/flatbed-trailer.html (None) [existing]
-flatbed-trailer-1.jpg — used by products/flatbed-trailer.html (None) [existing]
-flatbed-trailer-2.jpg — used by products/flatbed-trailer.html (None) [existing]
-flatbed-trailer-3.jpg — used by products/flatbed-trailer.html (carousel slide 4) [new]
-flatbed-trailer-4.jpg — used by products/flatbed-trailer.html (carousel slide 5) [new]
-flatbed-trailer-video.mp4 — used by products/flatbed-trailer.html (carousel video slide) [new]
-fence-utility-trailer-hero.jpg — used by products/fence-utility-trailer.html (None) [existing]
-fence-utility-trailer-1.jpg — used by products/fence-utility-trailer.html (None) [existing]
-fence-utility-trailer-2.jpg — used by products/fence-utility-trailer.html (None) [existing]
-fence-utility-trailer-3.jpg — used by products/fence-utility-trailer.html (carousel slide 4) [new]
-fence-utility-trailer-4.jpg — used by products/fence-utility-trailer.html (carousel slide 5) [new]
-fence-utility-trailer-video.mp4 — used by products/fence-utility-trailer.html (carousel video slide) [new]
-car-hauler-trailer-hero.jpg — used by products/car-hauler-trailer.html (None) [existing]
-car-hauler-trailer-1.jpg — used by products/car-hauler-trailer.html (None) [existing]
-car-hauler-trailer-2.jpg — used by products/car-hauler-trailer.html (None) [existing]
-car-hauler-trailer-3.jpg — used by products/car-hauler-trailer.html (carousel slide 4) [new]
-car-hauler-trailer-4.jpg — used by products/car-hauler-trailer.html (carousel slide 5) [new]
-car-hauler-trailer-video.mp4 — used by products/car-hauler-trailer.html (carousel video slide) [new]
 
 ## Done earlier — 20ft / 40ft folding models, 2 models x 6 = 12 files, all [existing] (already in missing-images-folding-12.txt)
 20ft-folding-expandable-house-hero.jpg — used by products/20ft-folding-expandable-house.html (carousel slide 1) [existing]
