@@ -533,6 +533,30 @@ mask-image:linear-gradient(to right,transparent 0,#000 40px,#000 calc(100% - 40p
 .lang-btn{padding:6px 9px!important}
 }
 </style>
+<style id="mv-batch5-css-2026-12-15">
+/* mv-batch5-repo: footer 5-col equal-height alignment + detail gallery frame.
+   Injection only, no structure change. Product images stay contain (no crop). */
+.mv-footrow{align-items:stretch!important;grid-template-columns:1.15fr 1fr 1.05fr 1.15fr .85fr;gap:18px 28px}
+.mv-footrow>div{min-width:0;display:flex;flex-direction:column}
+.mv-footrow>div+div{border-inline-start:1px solid rgba(193,154,91,.22);padding-inline-start:20px}
+.mv-footrow h3{min-height:2.4em;display:flex;align-items:flex-end;margin-bottom:10px}
+.mv-footrow li{margin:4px 0;line-height:1.55}
+.mv-footrow a{overflow-wrap:break-word}
+@media(max-width:1100px){.mv-footrow{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.mv-footrow>div+div{border-inline-start:0;padding-inline-start:0}
+.mv-footrow h3{min-height:0}}
+@media(max-width:640px){.mv-footrow{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px 20px}}
+@media(max-width:420px){.mv-footrow{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:961px){
+.p-hero{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)!important;gap:36px;align-items:start}
+.p-gallery{width:100%;max-width:640px;margin-inline:auto}
+.p-gallery .fc-thumb{flex-basis:84px;height:84px}}
+.p-gallery .fc-slide img{object-fit:contain!important}
+.p-gallery .fc-thumb img{object-fit:contain!important;background:#fff}
+@media(max-width:960px){.p-gallery{max-width:560px;margin-inline:auto}
+.p-gallery .fc-thumb{flex-basis:64px;height:64px}}
+@media(max-width:480px){.p-gallery .fc-thumb{flex-basis:56px;height:56px}}
+</style>
 </head>
 <body id="top">
 
@@ -674,7 +698,7 @@ mask-image:linear-gradient(to right,transparent 0,#000 40px,#000 calc(100% - 40p
 
 
 <div class="mv-footcopy"><a href="https://moduvilla.com/fr/privacy-notice" style="text-decoration:underline">Avis de Confidentialité</a> <span dir="ltr" style="unicode-bidi:isolate">© 2024-2026</span> YAODENIGUAN - Modular Homes Technology Tous droits réservés. | ModuVilla · AluVilla · CoveCore — Là où l'Architecture Rencontre la Nature</div>
-<div class="mv-footaddr mv-addr-marquee"><div class="mv-addr-track"><div class="mv-addr-copy"><span class="mv-addr-item">Adresse : No.1, Beichang Industrial Park, Fucheng, Hengshui, Hebei</span><span class="mv-addr-sep">·</span><span class="mv-addr-item">Base de Production de Kuala Lumpur, Malaisie</span><span class="mv-addr-sep">·</span><span class="mv-addr-item">Usine de Pergolas de Foshan, Guangdong</span></div><div class="mv-addr-copy" aria-hidden="true"><span class="mv-addr-item">Adresse : No.1, Beichang Industrial Park, Fucheng, Hengshui, Hebei</span><span class="mv-addr-sep">·</span><span class="mv-addr-item">Base de Production de Kuala Lumpur, Malaisie</span><span class="mv-addr-sep">·</span><span class="mv-addr-item">Usine de Pergolas de Foshan, Guangdong</span></div></div></div>
+<div class="mv-footaddr mv-addr-marquee"><div class="mv-addr-track"><div class="mv-addr-copy"><span class="mv-addr-item">Adresse : No.1, Beichang Industrial Park, Fucheng, Hengshui, Hebei</span><span class="mv-addr-sep">·</span><span class="mv-addr-item">Base de Production Kuala Lumpur, Malaisie</span><span class="mv-addr-sep">·</span><span class="mv-addr-item">Usine de Pergolas Foshan, Guangdong</span></div><div class="mv-addr-copy" aria-hidden="true"><span class="mv-addr-item">Adresse : No.1, Beichang Industrial Park, Fucheng, Hengshui, Hebei</span><span class="mv-addr-sep">·</span><span class="mv-addr-item">Base de Production Kuala Lumpur, Malaisie</span><span class="mv-addr-sep">·</span><span class="mv-addr-item">Usine de Pergolas Foshan, Guangdong</span></div></div></div>
 </footer>
 <div id="mv-float" role="group" aria-label="Contacter ModuVilla">
 <button type="button" class="mv-float-online mv-float-online-off" id="mv-float-online-btn" aria-expanded="false" aria-controls="mv-float-card-wa"><span class="mv-float-dot" aria-hidden="true"></span><span data-i="float_online">En ligne</span></button>
