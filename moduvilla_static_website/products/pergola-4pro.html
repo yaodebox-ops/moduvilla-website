@@ -347,11 +347,30 @@ a:focus-visible,button:focus-visible,input:focus-visible,
 select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{
 outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
 </style>
-<link rel="icon" type="image/png" href="/logo-moduvilla.png">
-<link rel="apple-touch-icon" href="/logo-moduvilla.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+<link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
 <meta name="theme-color" content="#12263F">
+<style id="mv-batch8-layout-css-2026-12-15">
+/* mv-batch8 layout/a11y/perf 2026-12-15: injection only. B-class white-bg
+   images: pixels/size/position untouched, no enlargement, no crop; the
+   image area is white + contain so the white background blends in. */
+.card img,.model-card img,.other-card img,.fc-slide img,.fc-thumb img,
+.prod-img-box img,.p-photo-box img,.mbody img{
+object-fit:contain!important;background:#FFFFFF}
+.fc-thumb{background:#FFFFFF}
+/* Contrast: white on #EA580C was 3.56:1 -> #C2410C is 5.18:1 */
+.nav-cta,.mm-cta,.hb-cta-quote{background:#C2410C!important}
+.hb-svc-num{color:#C2410C!important}
+/* Footer titles: orange on navy 4.29:1 at 11px -> gold 5.85:1 */
+.mv-footrow h3{color:#C19A5B!important}
+/* Skip link: hidden until keyboard focus */
+#mv-skip-link{position:absolute;inset-inline-start:12px;top:-60px;z-index:999;
+background:#12263F;color:#FFFFFF;padding:10px 16px;border-radius:0 0 10px 10px;
+font-size:14px;font-weight:600;text-decoration:none;transition:top .15s}
+#mv-skip-link:focus{top:0;color:#FFFFFF}
+</style>
 </head>
-<body>
+<body><a id="mv-skip-link" href="#mv-main">Skip to content</a>
 
 <div class="topbar">
   <span id="tTopLeft">Factory Direct Supply • ModuVilla / AluVilla / CoveCore</span>
@@ -398,7 +417,7 @@ outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
         data-fallbacks='["/product-aluvilla-motorized-smart-aluminum-pergola.jpg","./product-aluvilla-motorized-smart-aluminum-pergola.jpg","../../product-aluvilla-motorized-smart-aluminum-pergola.jpg"]'
         onerror="handleImgFallback(this)"
         alt="AluVilla-4 Pro Pergola - Prefabricated Manufacturer Supply"
-        fetchpriority="high" width="800" height="800">
+        fetchpriority="high" width="800" height="800" decoding="async">
     </div>
     <div class="p-info">
       <span class="p-badge" id="tBadge">AluVilla • 4 Pro Series • MOQ: 1 Set</span>
@@ -452,31 +471,31 @@ outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
       <form onsubmit="sendQuote(event)">
         <div class="fg">
           <div class="f">
-            <label id="tLblName">Your Name *</label>
+            <label for="qName" id="tLblName">Your Name *</label>
             <input type="text" id="qName" required placeholder="Your name" autocomplete="name" aria-label="Your name">
           </div>
           <div class="f">
-            <label id="tLblCountry">Country / Region *</label>
+            <label for="qCountry" id="tLblCountry">Country / Region *</label>
             <input type="text" id="qCountry" required placeholder="Country or port" autocomplete="country-name" aria-label="Country or port">
           </div>
           <div class="f">
-            <label id="tLblPhone">WhatsApp / Phone *</label>
+            <label for="qPhone" id="tLblPhone">WhatsApp / Phone *</label>
             <input type="tel" id="qPhone" required placeholder="+86 / international number" autocomplete="tel" inputmode="tel" aria-label="+86 / international number">
           </div>
           <div class="f">
-            <label id="tLblEmail">Email *</label>
+            <label for="qEmail" id="tLblEmail">Email *</label>
             <input type="email" id="qEmail" required placeholder="you@company.com" autocomplete="email" aria-label="you@company.com">
           </div>
           <div class="f">
-            <label id="tLblProd">Product</label>
+            <label for="qProd" id="tLblProd">Product</label>
             <input type="text" id="qProd" value="AluVilla-4 Pro Pergola" readonly style="background:#F9FAFB;font-weight:600">
           </div>
           <div class="f">
-            <label id="tLblOpt">Customization / Size / Quantity</label>
+            <label for="qOpt" id="tLblOpt">Customization / Size / Quantity</label>
             <input type="text" id="qOpt" placeholder="e.g. Custom size, color finish, optional accessories">
           </div>
           <div class="f full">
-            <label id="tLblMsg">Project Details</label>
+            <label for="qMsg" id="tLblMsg">Project Details</label>
             <textarea id="qMsg" rows="4" placeholder="Share dimensions, quantity, or project location..."></textarea>
           </div>
         </div>
@@ -843,6 +862,13 @@ els.forEach(function(el){check(el);
 el.addEventListener('scroll',function(){check(el);},{passive:true});});
 window.addEventListener('resize',function(){els.forEach(check);});
 window.addEventListener('load',function(){els.forEach(check);});})();
+</script>
+<script id="mv-batch8-skip-2026-12-15">
+/* mv-batch8: give the skip-link target a stable id. */
+(function(){var t=document.querySelector('main')||
+document.querySelector('section')||document.querySelector('h1');
+if(t&&!document.getElementById('mv-main')){t.id='mv-main';
+if(!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');}})();
 </script>
 </body>
 </html>

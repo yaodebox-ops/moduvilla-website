@@ -297,11 +297,11 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
 #mv-float.mv-float-off{opacity:0!important;visibility:hidden!important;pointer-events:none!important}
 </style>
 <style>/* mv-fixed-btns */
-#mv-back-home{position:fixed;right:22px;bottom:78px;z-index:98;width:64px;height:44px;border-radius:12px;background:#FFFFFF;border:1px solid #E5E7EB;box-shadow:0 4px 16px rgba(0,0,0,.14);display:grid;place-items:center;cursor:pointer;text-decoration:none}
-#mv-back-home img{max-width:52px;max-height:32px;display:block}
+
+
 #mv-back-top{position:fixed;right:22px;bottom:22px;z-index:98;width:44px;height:44px;border-radius:50%;background:#1D4ED8;color:#FFFFFF;border:0;box-shadow:0 4px 16px rgba(0,0,0,.18);font-size:20px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s ease,visibility .3s}
 #mv-back-top.mv-show{opacity:1;visibility:visible;pointer-events:auto}
-@media(max-width:640px){#mv-back-home{width:56px;height:40px;right:14px;bottom:70px}#mv-back-top{right:14px;bottom:16px}}
+@media(max-width:640px){#mv-back-top{right:14px;bottom:16px}}
 @media(prefers-reduced-motion:reduce){#mv-back-top{transition:none}}
 </style>
 <style id="mv-display-uniform-2026-12-13">
@@ -683,11 +683,30 @@ a:focus-visible,button:focus-visible,input:focus-visible,
 select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{
 outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
 </style>
-<link rel="icon" type="image/png" href="/logo-moduvilla.png">
-<link rel="apple-touch-icon" href="/logo-moduvilla.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+<link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
 <meta name="theme-color" content="#12263F">
+<style id="mv-batch8-layout-css-2026-12-15">
+/* mv-batch8 layout/a11y/perf 2026-12-15: injection only. B-class white-bg
+   images: pixels/size/position untouched, no enlargement, no crop; the
+   image area is white + contain so the white background blends in. */
+.card img,.model-card img,.other-card img,.fc-slide img,.fc-thumb img,
+.prod-img-box img,.p-photo-box img,.mbody img{
+object-fit:contain!important;background:#FFFFFF}
+.fc-thumb{background:#FFFFFF}
+/* Contrast: white on #EA580C was 3.56:1 -> #C2410C is 5.18:1 */
+.nav-cta,.mm-cta,.hb-cta-quote{background:#C2410C!important}
+.hb-svc-num{color:#C2410C!important}
+/* Footer titles: orange on navy 4.29:1 at 11px -> gold 5.85:1 */
+.mv-footrow h3{color:#C19A5B!important}
+/* Skip link: hidden until keyboard focus */
+#mv-skip-link{position:absolute;inset-inline-start:12px;top:-60px;z-index:999;
+background:#12263F;color:#FFFFFF;padding:10px 16px;border-radius:0 0 10px 10px;
+font-size:14px;font-weight:600;text-decoration:none;transition:top .15s}
+#mv-skip-link:focus{top:0;color:#FFFFFF}
+</style>
 </head>
-<body id="top">
+<body id="top"><a id="mv-skip-link" href="#mv-main">Saltar al contenido</a>
 <div class="topbar">
   <div><b style="color:#fff">YAODENIGUAN</b> | <span data-i="top_contact_email_label">Email:</span> <span dir="ltr" style="unicode-bidi:isolate">dasleben@moduvilla.com</span> | <span data-i="top_contact_tel_label">Tel / WhatsApp:</span> <span dir="ltr" style="unicode-bidi:isolate">+86 185 6179 0765</span></div>
   <div data-i="top_addr">No.1, Beichang Industrial Park, Fucheng, Hengshui, Hebei</div>
@@ -743,7 +762,7 @@ outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
       <div class="fc-carousel" id="fcCarousel">
         <div class="fc-stage" id="fcStage" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Galería del producto">
         <div class="fc-slide is-active" data-kind="img">
-          <img src="https://moduvilla.com/ps-foam-carbon-crystal-solid-slat-panel.jpg" data-fallbacks='["https://moduvilla.com/ps-foam-carbon-crystal-solid-slat-panel.jpg","https://moduvilla.com/ps-foam-carbon-crystal-solid-slat-panel.jpg","https://moduvilla.com/ps-foam-carbon-crystal-solid-slat-panel.jpg"]' onerror="fcImgError(this)" alt="Panel de Listones Macizo de Espuma PS / Cristal de Carbono — WP-S06 — Imagen 1" fetchpriority="high" width="400" height="400">
+          <img src="https://moduvilla.com/ps-foam-carbon-crystal-solid-slat-panel.jpg" data-fallbacks='["https://moduvilla.com/ps-foam-carbon-crystal-solid-slat-panel.jpg","https://moduvilla.com/ps-foam-carbon-crystal-solid-slat-panel.jpg","https://moduvilla.com/ps-foam-carbon-crystal-solid-slat-panel.jpg"]' onerror="fcImgError(this)" alt="Panel de Listones Macizo de Espuma PS / Cristal de Carbono — WP-S06 — Imagen 1" fetchpriority="high" width="400" height="400" decoding="async">
           <div class="fc-ph" hidden><span data-gal-label="gal_img_1">Imagen del producto lista</span></div>
         </div>
         <div class="fc-slide" data-kind="img">
@@ -799,7 +818,7 @@ outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
     <p data-i="sec_spec_sub">Parámetros sincronizados en 6 idiomas desde las fichas técnicas de fábrica</p>
   </div>
   <div class="spec-wrap">
-    <table class="full-table" id="specTable"><tr><th>Modelo</th><td>WP-S06</td></tr><tr><th>Estilo (chino)</th><td>PS 发泡 / 碳晶实心格栅板</td></tr><tr><th>Estilo (inglés)</th><td>PS Foam / Carbon Crystal Solid Slat Panel</td></tr><tr><th>Material base</th><td>Núcleo macizo de espuma PS (o fibra de carbón de bambú)</td></tr><tr><th>Estructura</th><td>Panel de listones macizo de ranura estrecha</td></tr><tr><th>Medidas (ancho × espesor × largo)</th><td>Ancho 120–140 mm × espesor 15–17 mm × largo 2800 / 3000 mm; a medida</td></tr><tr><th>Densidad</th><td>Espuma de baja densidad y alta resistencia, aprox. 0,6–0,9 g/cm³</td></tr><tr><th>Acabado superficial</th><td>Soft-touch / revestimiento PUR / laminado, mate o brillo</td></tr><tr><th>Colores / Opciones</th><td>Veta de madera clara, blanco marfil, gris claro y colores lisos; a medida</td></tr><tr><th>Clasificación al fuego</th><td>Ignífugo clase B1 (GB 8624)</td></tr><tr><th>Clasificación ambiental</th><td>Grado E0 / ENF</td></tr><tr><th>Resistencia a la humedad y al agua</th><td>Resistente a la humedad y a la deformación, para interiores secos y ambientes húmedos habituales</td></tr><tr><th>Resistencia al desgaste / Dureza</th><td>Superficie fina resistente al rayado, ligera y sin deformación</td></tr><tr><th>Instalación</th><td>Uniones machihembradas, con adhesivo o clips. Visite el Centro de Tecnología para descargar o consultar los materiales técnicos de instalación correspondientes.</td></tr><tr><th>Aplicaciones</th><td>Paredes decorativas interiores de lujo ligero, oficinas, tiendas de ropa, pisos piloto y espacios modernos minimalistas</td></tr><tr><th>Características</th><td>Líneas de ranura estrecha limpias, aspecto ligero y juntas estrechas; gran afinidad con estilos modernos minimalistas y de lujo ligero.</td></tr><tr><th>Vida útil</th><td>Interior: 8–10 años</td></tr><tr><th>Certificaciones (referencia)</th><td>GB 18580 formaldehído; GB 8624 reacción al fuego; ISO 9001; CE; SGS (según el mercado de destino)</td></tr></table>
+    <table class="full-table" id="specTable"><tr><th scope="row">Modelo</th><td>WP-S06</td></tr><tr><th scope="row">Estilo (chino)</th><td>PS 发泡 / 碳晶实心格栅板</td></tr><tr><th scope="row">Estilo (inglés)</th><td>PS Foam / Carbon Crystal Solid Slat Panel</td></tr><tr><th scope="row">Material base</th><td>Núcleo macizo de espuma PS (o fibra de carbón de bambú)</td></tr><tr><th scope="row">Estructura</th><td>Panel de listones macizo de ranura estrecha</td></tr><tr><th scope="row">Medidas (ancho × espesor × largo)</th><td>Ancho 120–140 mm × espesor 15–17 mm × largo 2800 / 3000 mm; a medida</td></tr><tr><th scope="row">Densidad</th><td>Espuma de baja densidad y alta resistencia, aprox. 0,6–0,9 g/cm³</td></tr><tr><th scope="row">Acabado superficial</th><td>Soft-touch / revestimiento PUR / laminado, mate o brillo</td></tr><tr><th scope="row">Colores / Opciones</th><td>Veta de madera clara, blanco marfil, gris claro y colores lisos; a medida</td></tr><tr><th scope="row">Clasificación al fuego</th><td>Ignífugo clase B1 (GB 8624)</td></tr><tr><th scope="row">Clasificación ambiental</th><td>Grado E0 / ENF</td></tr><tr><th scope="row">Resistencia a la humedad y al agua</th><td>Resistente a la humedad y a la deformación, para interiores secos y ambientes húmedos habituales</td></tr><tr><th scope="row">Resistencia al desgaste / Dureza</th><td>Superficie fina resistente al rayado, ligera y sin deformación</td></tr><tr><th scope="row">Instalación</th><td>Uniones machihembradas, con adhesivo o clips. Visite el Centro de Tecnología para descargar o consultar los materiales técnicos de instalación correspondientes.</td></tr><tr><th scope="row">Aplicaciones</th><td>Paredes decorativas interiores de lujo ligero, oficinas, tiendas de ropa, pisos piloto y espacios modernos minimalistas</td></tr><tr><th scope="row">Características</th><td>Líneas de ranura estrecha limpias, aspecto ligero y juntas estrechas; gran afinidad con estilos modernos minimalistas y de lujo ligero.</td></tr><tr><th scope="row">Vida útil</th><td>Interior: 8–10 años</td></tr><tr><th scope="row">Certificaciones (referencia)</th><td>GB 18580 formaldehído; GB 8624 reacción al fuego; ISO 9001; CE; SGS (según el mercado de destino)</td></tr></table>
     <p class="spec-note" data-i="spec_note" style="font-size:12px;color:#6b7280;margin:10px 0 0">Nota: Los valores de esta tabla (medidas, densidad, ciclos de desgaste, clasificaciones de fuego y ambientales y vida útil) son rangos de referencia típicos del sector; los datos finales dependen de la formulación real del material base, del acabado superficial y de los informes de ensayo de terceros. Los productos de exterior deben verificarse según el clima local (temperatura, humedad, UV y niebla salina).</p>
   </div>
 <section class="sec" style="background:#fff">
@@ -1278,12 +1297,10 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"){var p=docum
 })();
 </script>
 <!-- mv-fixed-btns -->
-<a id="mv-back-home" href="https://moduvilla.com/es/" aria-label="Inicio"><img src="https://moduvilla.com/logo-moduvilla.png" alt="ModuVilla logo" decoding="async" width="353" height="88"></a>
 <button id="mv-back-top" type="button" aria-label="Volver arriba">↑</button>
-<script>/* mv-fixed-btns: back-to-home + back-to-top buttons (2026-11-30). */
+<script>/* mv-fixed-btns: back-to-top button (2026-11-30). */
 (function(){
   var topBtn=document.getElementById('mv-back-top');
-  var homeBtn=document.getElementById('mv-back-home');
   var rowTitle=document.querySelector('[data-i="explore_more"]');
   function dictFor(lang){
     var d=null;
@@ -1300,7 +1317,6 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"){var p=docum
     var D=dictFor(lang);
     if(!D)return;
     if(topBtn&&D.mv_back_top)topBtn.setAttribute('aria-label',D.mv_back_top);
-    if(homeBtn&&D.mv_back_home)homeBtn.setAttribute('aria-label',D.mv_back_home);
     if(rowTitle&&D.explore_more)rowTitle.textContent=D.explore_more;
   }
   function syncTop(){
@@ -1462,6 +1478,13 @@ els.forEach(function(el){check(el);
 el.addEventListener('scroll',function(){check(el);},{passive:true});});
 window.addEventListener('resize',function(){els.forEach(check);});
 window.addEventListener('load',function(){els.forEach(check);});})();
+</script>
+<script id="mv-batch8-skip-2026-12-15">
+/* mv-batch8: give the skip-link target a stable id. */
+(function(){var t=document.querySelector('main')||
+document.querySelector('section')||document.querySelector('h1');
+if(t&&!document.getElementById('mv-main')){t.id='mv-main';
+if(!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');}})();
 </script>
 </body>
 </html>

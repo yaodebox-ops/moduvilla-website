@@ -278,11 +278,11 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
 <style>.hp-field{position:absolute!important;left:0!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;white-space:nowrap!important}
 .hp-field label,.hp-field input{position:absolute!important;left:0!important;top:0!important;width:1px!important;height:1px!important;margin:0!important;padding:0!important;border:0!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;white-space:nowrap!important}</style>
 <style>/* mv-fixed-btns */
-#mv-back-home{position:fixed;right:22px;bottom:78px;z-index:98;width:64px;height:44px;border-radius:12px;background:#FFFFFF;border:1px solid #E5E7EB;box-shadow:0 4px 16px rgba(0,0,0,.14);display:grid;place-items:center;cursor:pointer;text-decoration:none}
-#mv-back-home img{max-width:52px;max-height:32px;display:block}
+
+
 #mv-back-top{position:fixed;right:22px;bottom:22px;z-index:98;width:44px;height:44px;border-radius:50%;background:#1D4ED8;color:#FFFFFF;border:0;box-shadow:0 4px 16px rgba(0,0,0,.18);font-size:20px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s ease,visibility .3s}
 #mv-back-top.mv-show{opacity:1;visibility:visible;pointer-events:auto}
-@media(max-width:640px){#mv-back-home{width:56px;height:40px;right:14px;bottom:70px}#mv-back-top{right:14px;bottom:16px}}
+@media(max-width:640px){#mv-back-top{right:14px;bottom:16px}}
 @media(prefers-reduced-motion:reduce){#mv-back-top{transition:none}}
 </style>
 <link rel="canonical" href="https://moduvilla.com/fr/products/sunshade-canopy-4-manual-3-5m">
@@ -640,11 +640,30 @@ a:focus-visible,button:focus-visible,input:focus-visible,
 select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{
 outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
 </style>
-<link rel="icon" type="image/png" href="/logo-moduvilla.png">
-<link rel="apple-touch-icon" href="/logo-moduvilla.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+<link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
 <meta name="theme-color" content="#12263F">
+<style id="mv-batch8-layout-css-2026-12-15">
+/* mv-batch8 layout/a11y/perf 2026-12-15: injection only. B-class white-bg
+   images: pixels/size/position untouched, no enlargement, no crop; the
+   image area is white + contain so the white background blends in. */
+.card img,.model-card img,.other-card img,.fc-slide img,.fc-thumb img,
+.prod-img-box img,.p-photo-box img,.mbody img{
+object-fit:contain!important;background:#FFFFFF}
+.fc-thumb{background:#FFFFFF}
+/* Contrast: white on #EA580C was 3.56:1 -> #C2410C is 5.18:1 */
+.nav-cta,.mm-cta,.hb-cta-quote{background:#C2410C!important}
+.hb-svc-num{color:#C2410C!important}
+/* Footer titles: orange on navy 4.29:1 at 11px -> gold 5.85:1 */
+.mv-footrow h3{color:#C19A5B!important}
+/* Skip link: hidden until keyboard focus */
+#mv-skip-link{position:absolute;inset-inline-start:12px;top:-60px;z-index:999;
+background:#12263F;color:#FFFFFF;padding:10px 16px;border-radius:0 0 10px 10px;
+font-size:14px;font-weight:600;text-decoration:none;transition:top .15s}
+#mv-skip-link:focus{top:0;color:#FFFFFF}
+</style>
 </head>
-<body id="top">
+<body id="top"><a id="mv-skip-link" href="#mv-main">Aller au contenu</a>
 
 <div class="topbar">
   <div><b style="color:#FFFFFF">YAODENIGUAN</b> | <span id="tTopLeftEmail">Email :</span> <span dir="ltr" style="unicode-bidi:isolate">dasleben@moduvilla.com</span> | <span id="tTopLeftTel">Tél / WhatsApp :</span> <span dir="ltr" style="unicode-bidi:isolate">+86 185 6179 0765</span></div>
@@ -701,7 +720,7 @@ outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
     <div class="p-gallery fc-carousel" id="fcCarousel">
       <div class="fc-stage" id="fcStage" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Produit gallery">
             <div class="fc-slide is-active" data-kind="img">
-        <img src="https://moduvilla.com/sunshade-canopy-4-manual-3-5m-hero.jpg" onerror="fcImgError(this)" alt="AluVilla Sunshade Canopy 4 Manual — 3-5m — Image 1" fetchpriority="high" width="1600" height="900">
+        <img src="https://moduvilla.com/sunshade-canopy-4-manual-3-5m-hero.jpg" onerror="fcImgError(this)" alt="AluVilla Sunshade Canopy 4 Manual — 3-5m — Image 1" fetchpriority="high" width="1600" height="900" decoding="async">
         <div class="fc-ph" hidden><span data-gal-label="gal_img_1">Image 1</span></div>
       </div>
       <div class="fc-slide" data-kind="img">
@@ -721,7 +740,7 @@ outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
         <div class="fc-ph" hidden><span data-gal-label="gal_img_5">Image 5</span></div>
       </div>
       <div class="fc-slide" data-kind="video">
-        <video controls preload="metadata" playsinline aria-label="Sunshade Canopy 4 Manual — 3.5 m — Vidéo">
+        <video controls preload="metadata" playsinline aria-label="Sunshade Canopy 4 Manual — 3.5 m — Vidéo" poster="https://moduvilla.com/sunshade-canopy-4-manual-3-5m-hero.jpg">
           <source src="https://moduvilla.com/sunshade-canopy-4-manual-3-5m-video.mp4" type="video/mp4" onerror="fcVidéoError(this)">
         </video>
         <div class="fc-ph" hidden><span data-gal-label="gal_video">Vidéo</span><span class="fc-ph-hint" data-gal-label="gal_video_hint">Vidéo bientôt disponible</span></div>
@@ -822,31 +841,31 @@ outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
       <form onsubmit="sendQuote(event)">
         <div class="fg">
           <div class="f">
-            <label id="tLblName">Votre Nom *</label>
+            <label for="qName" id="tLblName">Votre Nom *</label>
             <input type="text" id="qName" required placeholder="Votre nom" autocomplete="name" aria-label="Votre nom">
           </div>
           <div class="f">
-            <label id="tLblCountry">Pays / Région *</label>
+            <label for="qCountry" id="tLblCountry">Pays / Région *</label>
             <input type="text" id="qCountry" required placeholder="Pays ou port de livraison" autocomplete="country-name" aria-label="Pays ou port de livraison">
           </div>
           <div class="f">
-            <label id="tLblPhone">WhatsApp / Téléphone *</label>
+            <label for="qPhone" id="tLblPhone">WhatsApp / Téléphone *</label>
             <input type="tel" id="qPhone" required placeholder="+86 / numéro international" autocomplete="tel" inputmode="tel" aria-label="+86 / numéro international">
           </div>
           <div class="f">
-            <label id="tLblEmail">E-mail *</label>
+            <label for="qEmail" id="tLblEmail">E-mail *</label>
             <input type="email" id="qEmail" required placeholder="you@company.com" autocomplete="email" aria-label="you@company.com">
           </div>
           <div class="f">
-            <label id="tLblProd">Produit</label>
+            <label for="qProd" id="tLblProd">Produit</label>
             <input type="text" id="qProd" value="Sunshade Canopy 4 Manual — 3.5 m" readonly style="background:#F9FAFB;font-weight:600">
           </div>
           <div class="f">
-            <label id="tLblOpt">Option / Taille / Quantité</label>
+            <label for="qOpt" id="tLblOpt">Option / Taille / Quantité</label>
             <input type="text" id="qOpt" placeholder="Ex. Largeur, avancée, couleur de la toile, accessoires en option">
           </div>
           <div class="f full">
-            <label id="tLblMsg">Détails du Projet</label>
+            <label for="qMsg" id="tLblMsg">Détails du Projet</label>
             <textarea id="qMsg" rows="4" placeholder="Précisez dimensions, quantité ou localisation du projet..."></textarea>
           </div>
         </div>
@@ -1792,11 +1811,9 @@ function closeMobile(){var m=document.getElementById("mobileMenu"),btn=document.
 })();
 </script>
 <!-- mv-fixed-btns -->
-<a id="mv-back-home" href="https://moduvilla.com/fr/" aria-label="Accueil"><img src="https://moduvilla.com/logo-moduvilla.png" alt="ModuVilla logo" decoding="async" width="353" height="88"></a>
-<script>/* mv-fixed-btns: back-to-home + back-to-top buttons (2026-11-30). */
+<script>/* mv-fixed-btns: back-to-top button (2026-11-30). */
 (function(){
   var topBtn=document.getElementById('mv-back-top');
-  var homeBtn=document.getElementById('mv-back-home');
   var rowTitle=document.querySelector('[data-i="explore_more"]');
   function dictFor(lang){
     var d=null;
@@ -1813,7 +1830,6 @@ function closeMobile(){var m=document.getElementById("mobileMenu"),btn=document.
     var D=dictFor(lang);
     if(!D)return;
     if(topBtn&&D.mv_back_top)topBtn.setAttribute('aria-label',D.mv_back_top);
-    if(homeBtn&&D.mv_back_home)homeBtn.setAttribute('aria-label',D.mv_back_home);
     if(rowTitle&&D.explore_more)rowTitle.textContent=D.explore_more;
   }
   function syncTop(){
@@ -1975,6 +1991,13 @@ els.forEach(function(el){check(el);
 el.addEventListener('scroll',function(){check(el);},{passive:true});});
 window.addEventListener('resize',function(){els.forEach(check);});
 window.addEventListener('load',function(){els.forEach(check);});})();
+</script>
+<script id="mv-batch8-skip-2026-12-15">
+/* mv-batch8: give the skip-link target a stable id. */
+(function(){var t=document.querySelector('main')||
+document.querySelector('section')||document.querySelector('h1');
+if(t&&!document.getElementById('mv-main')){t.id='mv-main';
+if(!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');}})();
 </script>
 </body>
 </html>

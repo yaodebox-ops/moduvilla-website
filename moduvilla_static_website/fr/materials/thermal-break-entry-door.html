@@ -297,11 +297,11 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
 #mv-float.mv-float-off{opacity:0!important;visibility:hidden!important;pointer-events:none!important}
 </style>
 <style>/* mv-fixed-btns */
-#mv-back-home{position:fixed;right:22px;bottom:78px;z-index:98;width:64px;height:44px;border-radius:12px;background:#FFFFFF;border:1px solid #E5E7EB;box-shadow:0 4px 16px rgba(0,0,0,.14);display:grid;place-items:center;cursor:pointer;text-decoration:none}
-#mv-back-home img{max-width:52px;max-height:32px;display:block}
+
+
 #mv-back-top{position:fixed;right:22px;bottom:22px;z-index:98;width:44px;height:44px;border-radius:50%;background:#1D4ED8;color:#FFFFFF;border:0;box-shadow:0 4px 16px rgba(0,0,0,.18);font-size:20px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s ease,visibility .3s}
 #mv-back-top.mv-show{opacity:1;visibility:visible;pointer-events:auto}
-@media(max-width:640px){#mv-back-home{width:56px;height:40px;right:14px;bottom:70px}#mv-back-top{right:14px;bottom:16px}}
+@media(max-width:640px){#mv-back-top{right:14px;bottom:16px}}
 @media(prefers-reduced-motion:reduce){#mv-back-top{transition:none}}
 </style>
 <style id="mv-display-uniform-2026-12-13">
@@ -683,11 +683,30 @@ a:focus-visible,button:focus-visible,input:focus-visible,
 select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{
 outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
 </style>
-<link rel="icon" type="image/png" href="/logo-moduvilla.png">
-<link rel="apple-touch-icon" href="/logo-moduvilla.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+<link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
 <meta name="theme-color" content="#12263F">
+<style id="mv-batch8-layout-css-2026-12-15">
+/* mv-batch8 layout/a11y/perf 2026-12-15: injection only. B-class white-bg
+   images: pixels/size/position untouched, no enlargement, no crop; the
+   image area is white + contain so the white background blends in. */
+.card img,.model-card img,.other-card img,.fc-slide img,.fc-thumb img,
+.prod-img-box img,.p-photo-box img,.mbody img{
+object-fit:contain!important;background:#FFFFFF}
+.fc-thumb{background:#FFFFFF}
+/* Contrast: white on #EA580C was 3.56:1 -> #C2410C is 5.18:1 */
+.nav-cta,.mm-cta,.hb-cta-quote{background:#C2410C!important}
+.hb-svc-num{color:#C2410C!important}
+/* Footer titles: orange on navy 4.29:1 at 11px -> gold 5.85:1 */
+.mv-footrow h3{color:#C19A5B!important}
+/* Skip link: hidden until keyboard focus */
+#mv-skip-link{position:absolute;inset-inline-start:12px;top:-60px;z-index:999;
+background:#12263F;color:#FFFFFF;padding:10px 16px;border-radius:0 0 10px 10px;
+font-size:14px;font-weight:600;text-decoration:none;transition:top .15s}
+#mv-skip-link:focus{top:0;color:#FFFFFF}
+</style>
 </head>
-<body id="top">
+<body id="top"><a id="mv-skip-link" href="#mv-main">Aller au contenu</a>
 <div class="topbar">
   <div><b style="color:#fff">YAODENIGUAN</b> | <span data-i="top_contact_email_label">Email :</span> <span dir="ltr" style="unicode-bidi:isolate">dasleben@moduvilla.com</span> | <span data-i="top_contact_tel_label">Tél / WhatsApp :</span> <span dir="ltr" style="unicode-bidi:isolate">+86 185 6179 0765</span></div>
   <div data-i="top_addr">No.1, Beichang Industrial Park, Fucheng, Hengshui, Hebei</div>
@@ -794,7 +813,7 @@ outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
     <p data-i="sec_spec_sub">Caractéristiques synchronisées en 6 langues issues des fiches usine</p>
   </div>
   <div class="spec-wrap">
-    <table class="full-table" id="specTable"><tr><th>N° de Modèle</th><td>DW-E05</td></tr><tr><th>Mode d'Ouverture</th><td>Principalement battante ; un vantail ou porte double (principal + secondaire)</td></tr><tr><th>Série du Profilé</th><td>Série Porte de Sécurité 75 / 90</td></tr><tr><th>Épaisseur de Paroi du Profilé</th><td>2.0–3.0 mm</td></tr><tr><th>Matériau et Finition du Profilé</th><td>Cadre de porte alu 6063-T5 ; vantail en panneau composite alu / acier à âme isolante</td></tr><tr><th>Barrette de Rupture Thermique</th><td>Barrette PA66 + âme isolante du vantail</td></tr><tr><th>Configuration du Vitrage</th><td>Fenêtre d'observation : vitrage isolant trempé / feuilleté 5+12A+5 en option ; vantail plein isolant disponible</td></tr><tr><th>Épaisseur Totale du Vitrage</th><td>Fenêtre d'observation env. 22–27 mm</td></tr><tr><th>Quincaillerie</th><td>Charnières anti-effraction renforcées, serrure anti-effraction et verrouillage multipoint ; ferme-porte en option</td></tr><tr><th>Système d'Étanchéité</th><td>Joints multiples + bandes anti-poussière / anti-eau sur les bords</td></tr><tr><th>Dimensions Standard (L×H)</th><td>Un vantail ≤1500×2400 mm ; porte double / principale + secondaire disponible</td></tr><tr><th>Isolation Thermique (Valeur U)</th><td>1.6–2.0 W/(㎡·K)</td></tr><tr><th>Isolation Acoustique</th><td>32–38 dB</td></tr><tr><th>Classe de Résistance au Vent</th><td>Classe 6–7</td></tr><tr><th>Classe d'Étanchéité à l'Eau</th><td>Classe 4–5</td></tr><tr><th>Classe d'Étanchéité à l'Air</th><td>Classe 7–8</td></tr><tr><th>Couleurs Disponibles</th><td>Blanc, café, or champagne, gris foncé, noir, décor bois (couleurs RAL personnalisées disponibles)</td></tr><tr><th>Application</th><td>Porte d'entrée de maison, porte principale de villa, entrée d'immeuble, entrée principale de bureau</td></tr><tr><th>Caractéristiques du Produit</th><td>Accent sur la sécurité, l'isolation thermique et acoustique ; classements feu / effraction sur demande. Aspect digne, alliant sécurité et économie d'énergie.</td></tr><tr><th>Certifications (Réf.)</th><td>GB/T 8478 ; ISO 9001 ; CE (EN 14351-1) ; AS2047 / NFRC / AAMA sur demande</td></tr></table>
+    <table class="full-table" id="specTable"><tr><th scope="row">N° de Modèle</th><td>DW-E05</td></tr><tr><th scope="row">Mode d'Ouverture</th><td>Principalement battante ; un vantail ou porte double (principal + secondaire)</td></tr><tr><th scope="row">Série du Profilé</th><td>Série Porte de Sécurité 75 / 90</td></tr><tr><th scope="row">Épaisseur de Paroi du Profilé</th><td>2.0–3.0 mm</td></tr><tr><th scope="row">Matériau et Finition du Profilé</th><td>Cadre de porte alu 6063-T5 ; vantail en panneau composite alu / acier à âme isolante</td></tr><tr><th scope="row">Barrette de Rupture Thermique</th><td>Barrette PA66 + âme isolante du vantail</td></tr><tr><th scope="row">Configuration du Vitrage</th><td>Fenêtre d'observation : vitrage isolant trempé / feuilleté 5+12A+5 en option ; vantail plein isolant disponible</td></tr><tr><th scope="row">Épaisseur Totale du Vitrage</th><td>Fenêtre d'observation env. 22–27 mm</td></tr><tr><th scope="row">Quincaillerie</th><td>Charnières anti-effraction renforcées, serrure anti-effraction et verrouillage multipoint ; ferme-porte en option</td></tr><tr><th scope="row">Système d'Étanchéité</th><td>Joints multiples + bandes anti-poussière / anti-eau sur les bords</td></tr><tr><th scope="row">Dimensions Standard (L×H)</th><td>Un vantail ≤1500×2400 mm ; porte double / principale + secondaire disponible</td></tr><tr><th scope="row">Isolation Thermique (Valeur U)</th><td>1.6–2.0 W/(㎡·K)</td></tr><tr><th scope="row">Isolation Acoustique</th><td>32–38 dB</td></tr><tr><th scope="row">Classe de Résistance au Vent</th><td>Classe 6–7</td></tr><tr><th scope="row">Classe d'Étanchéité à l'Eau</th><td>Classe 4–5</td></tr><tr><th scope="row">Classe d'Étanchéité à l'Air</th><td>Classe 7–8</td></tr><tr><th scope="row">Couleurs Disponibles</th><td>Blanc, café, or champagne, gris foncé, noir, décor bois (couleurs RAL personnalisées disponibles)</td></tr><tr><th scope="row">Application</th><td>Porte d'entrée de maison, porte principale de villa, entrée d'immeuble, entrée principale de bureau</td></tr><tr><th scope="row">Caractéristiques du Produit</th><td>Accent sur la sécurité, l'isolation thermique et acoustique ; classements feu / effraction sur demande. Aspect digne, alliant sécurité et économie d'énergie.</td></tr><tr><th scope="row">Certifications (Réf.)</th><td>GB/T 8478 ; ISO 9001 ; CE (EN 14351-1) ; AS2047 / NFRC / AAMA sur demande</td></tr></table>
   </div>
   <p data-i="spec_note" style="margin-top:14px;font-size:13px;color:#7a7a82">Dimensions, valeurs U, isolation acoustique (dB) et classes de performance sont des plages de référence typiques du secteur ; les valeurs finales dépendent du profilé réel.</p>
 <section class="sec" style="background:#fff">
@@ -1280,12 +1299,10 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"){var p=docum
 })();
 </script>
 <!-- mv-fixed-btns -->
-<a id="mv-back-home" href="https://moduvilla.com/fr/" aria-label="Accueil"><img src="https://moduvilla.com/logo-moduvilla.png" alt="ModuVilla logo" decoding="async" width="353" height="88"></a>
 <button id="mv-back-top" type="button" aria-label="Retour en haut">↑</button>
-<script>/* mv-fixed-btns: back-to-home + back-to-top buttons (2026-11-30). */
+<script>/* mv-fixed-btns: back-to-top button (2026-11-30). */
 (function(){
   var topBtn=document.getElementById('mv-back-top');
-  var homeBtn=document.getElementById('mv-back-home');
   var rowTitle=document.querySelector('[data-i="explore_more"]');
   function dictFor(lang){
     var d=null;
@@ -1302,7 +1319,6 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"){var p=docum
     var D=dictFor(lang);
     if(!D)return;
     if(topBtn&&D.mv_back_top)topBtn.setAttribute('aria-label',D.mv_back_top);
-    if(homeBtn&&D.mv_back_home)homeBtn.setAttribute('aria-label',D.mv_back_home);
     if(rowTitle&&D.explore_more)rowTitle.textContent=D.explore_more;
   }
   function syncTop(){
@@ -1464,6 +1480,13 @@ els.forEach(function(el){check(el);
 el.addEventListener('scroll',function(){check(el);},{passive:true});});
 window.addEventListener('resize',function(){els.forEach(check);});
 window.addEventListener('load',function(){els.forEach(check);});})();
+</script>
+<script id="mv-batch8-skip-2026-12-15">
+/* mv-batch8: give the skip-link target a stable id. */
+(function(){var t=document.querySelector('main')||
+document.querySelector('section')||document.querySelector('h1');
+if(t&&!document.getElementById('mv-main')){t.id='mv-main';
+if(!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');}})();
 </script>
 </body>
 </html>

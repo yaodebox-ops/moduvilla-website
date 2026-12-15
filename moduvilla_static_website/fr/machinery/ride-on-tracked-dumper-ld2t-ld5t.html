@@ -290,11 +290,11 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
 #mv-float.mv-float-off{opacity:0!important;visibility:hidden!important;pointer-events:none!important}
 </style>
 <style>/* mv-fixed-btns */
-#mv-back-home{position:fixed;right:22px;bottom:78px;z-index:98;width:64px;height:44px;border-radius:12px;background:#FFFFFF;border:1px solid #E5E7EB;box-shadow:0 4px 16px rgba(0,0,0,.14);display:grid;place-items:center;cursor:pointer;text-decoration:none}
-#mv-back-home img{max-width:52px;max-height:32px;display:block}
+
+
 #mv-back-top{position:fixed;right:22px;bottom:22px;z-index:98;width:44px;height:44px;border-radius:50%;background:#1D4ED8;color:#FFFFFF;border:0;box-shadow:0 4px 16px rgba(0,0,0,.18);font-size:20px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s ease,visibility .3s}
 #mv-back-top.mv-show{opacity:1;visibility:visible;pointer-events:auto}
-@media(max-width:640px){#mv-back-home{width:56px;height:40px;right:14px;bottom:70px}#mv-back-top{right:14px;bottom:16px}}
+@media(max-width:640px){#mv-back-top{right:14px;bottom:16px}}
 @media(prefers-reduced-motion:reduce){#mv-back-top{transition:none}}
 </style>
 <style id="mv-display-uniform-2026-12-13">
@@ -679,11 +679,30 @@ a:focus-visible,button:focus-visible,input:focus-visible,
 select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{
 outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
 </style>
-<link rel="icon" type="image/png" href="/logo-moduvilla.png">
-<link rel="apple-touch-icon" href="/logo-moduvilla.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+<link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
 <meta name="theme-color" content="#12263F">
+<style id="mv-batch8-layout-css-2026-12-15">
+/* mv-batch8 layout/a11y/perf 2026-12-15: injection only. B-class white-bg
+   images: pixels/size/position untouched, no enlargement, no crop; the
+   image area is white + contain so the white background blends in. */
+.card img,.model-card img,.other-card img,.fc-slide img,.fc-thumb img,
+.prod-img-box img,.p-photo-box img,.mbody img{
+object-fit:contain!important;background:#FFFFFF}
+.fc-thumb{background:#FFFFFF}
+/* Contrast: white on #EA580C was 3.56:1 -> #C2410C is 5.18:1 */
+.nav-cta,.mm-cta,.hb-cta-quote{background:#C2410C!important}
+.hb-svc-num{color:#C2410C!important}
+/* Footer titles: orange on navy 4.29:1 at 11px -> gold 5.85:1 */
+.mv-footrow h3{color:#C19A5B!important}
+/* Skip link: hidden until keyboard focus */
+#mv-skip-link{position:absolute;inset-inline-start:12px;top:-60px;z-index:999;
+background:#12263F;color:#FFFFFF;padding:10px 16px;border-radius:0 0 10px 10px;
+font-size:14px;font-weight:600;text-decoration:none;transition:top .15s}
+#mv-skip-link:focus{top:0;color:#FFFFFF}
+</style>
 </head>
-<body id="top">
+<body id="top"><a id="mv-skip-link" href="#mv-main">Aller au contenu</a>
 <div class="topbar">
   <div><b style="color:#fff">YAODENIGUAN</b> | <span data-i="top_contact_email_label">Email :</span> <span dir="ltr" style="unicode-bidi:isolate">dasleben@moduvilla.com</span> | <span data-i="top_contact_tel_label">Tél / WhatsApp :</span> <span dir="ltr" style="unicode-bidi:isolate">+86 185 6179 0765</span></div>
   <div data-i="top_addr">No.1, Beichang Industrial Park, Fucheng, Hengshui, Hebei</div>
@@ -746,7 +765,7 @@ outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
       <div class="fc-carousel" id="fcCarousel">
         <div class="fc-stage" id="fcStage" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Product gallery">
         <div class="fc-slide is-active" data-kind="img">
-          <img src="https://moduvilla.com/mach-mini-excavator.jpg" data-fallbacks='["/mach-mini-excavator.jpg","https://moduvilla.com/../mach-mini-excavator.jpg","https://moduvilla.com/mach-mini-excavator.jpg"]' onerror="fcImgError(this)" alt="Dumper Chenilles Porté / Tombereau à Benne Nervurée (LD-2T / LD-3T / LD-5T) — Image 1" fetchpriority="high" width="800" height="800">
+          <img src="https://moduvilla.com/mach-mini-excavator.jpg" data-fallbacks='["/mach-mini-excavator.jpg","https://moduvilla.com/../mach-mini-excavator.jpg","https://moduvilla.com/mach-mini-excavator.jpg"]' onerror="fcImgError(this)" alt="Dumper Chenilles Porté / Tombereau à Benne Nervurée (LD-2T / LD-3T / LD-5T) — Image 1" fetchpriority="high" width="800" height="800" decoding="async">
           <div class="fc-ph" hidden><span data-gal-label="gal_img_1">Image 1</span></div>
         </div>
         <div class="fc-slide" data-kind="video">
@@ -1277,12 +1296,10 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"){var p=docum
 })();
 </script>
 <!-- mv-fixed-btns -->
-<a id="mv-back-home" href="https://moduvilla.com/fr/" aria-label="Accueil"><img src="https://moduvilla.com/logo-moduvilla.png" alt="ModuVilla logo" decoding="async" width="353" height="88"></a>
 <button id="mv-back-top" type="button" aria-label="Retour en haut">↑</button>
-<script>/* mv-fixed-btns: back-to-home + back-to-top buttons (2026-11-30). */
+<script>/* mv-fixed-btns: back-to-top button (2026-11-30). */
 (function(){
   var topBtn=document.getElementById('mv-back-top');
-  var homeBtn=document.getElementById('mv-back-home');
   var rowTitle=document.querySelector('[data-i="explore_more"]');
   function dictFor(lang){
     var d=null;
@@ -1299,7 +1316,6 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"){var p=docum
     var D=dictFor(lang);
     if(!D)return;
     if(topBtn&&D.mv_back_top)topBtn.setAttribute('aria-label',D.mv_back_top);
-    if(homeBtn&&D.mv_back_home)homeBtn.setAttribute('aria-label',D.mv_back_home);
     if(rowTitle&&D.explore_more)rowTitle.textContent=D.explore_more;
   }
   function syncTop(){
@@ -1461,6 +1477,13 @@ els.forEach(function(el){check(el);
 el.addEventListener('scroll',function(){check(el);},{passive:true});});
 window.addEventListener('resize',function(){els.forEach(check);});
 window.addEventListener('load',function(){els.forEach(check);});})();
+</script>
+<script id="mv-batch8-skip-2026-12-15">
+/* mv-batch8: give the skip-link target a stable id. */
+(function(){var t=document.querySelector('main')||
+document.querySelector('section')||document.querySelector('h1');
+if(t&&!document.getElementById('mv-main')){t.id='mv-main';
+if(!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');}})();
 </script>
 </body>
 </html>

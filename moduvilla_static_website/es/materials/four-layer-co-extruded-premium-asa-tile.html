@@ -297,11 +297,11 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
 #mv-float.mv-float-off{opacity:0!important;visibility:hidden!important;pointer-events:none!important}
 </style>
 <style>/* mv-fixed-btns */
-#mv-back-home{position:fixed;right:22px;bottom:78px;z-index:98;width:64px;height:44px;border-radius:12px;background:#FFFFFF;border:1px solid #E5E7EB;box-shadow:0 4px 16px rgba(0,0,0,.14);display:grid;place-items:center;cursor:pointer;text-decoration:none}
-#mv-back-home img{max-width:52px;max-height:32px;display:block}
+
+
 #mv-back-top{position:fixed;right:22px;bottom:22px;z-index:98;width:44px;height:44px;border-radius:50%;background:#1D4ED8;color:#FFFFFF;border:0;box-shadow:0 4px 16px rgba(0,0,0,.18);font-size:20px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s ease,visibility .3s}
 #mv-back-top.mv-show{opacity:1;visibility:visible;pointer-events:auto}
-@media(max-width:640px){#mv-back-home{width:56px;height:40px;right:14px;bottom:70px}#mv-back-top{right:14px;bottom:16px}}
+@media(max-width:640px){#mv-back-top{right:14px;bottom:16px}}
 @media(prefers-reduced-motion:reduce){#mv-back-top{transition:none}}
 </style>
 <style id="mv-display-uniform-2026-12-13">
@@ -683,11 +683,30 @@ a:focus-visible,button:focus-visible,input:focus-visible,
 select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{
 outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
 </style>
-<link rel="icon" type="image/png" href="/logo-moduvilla.png">
-<link rel="apple-touch-icon" href="/logo-moduvilla.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+<link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
 <meta name="theme-color" content="#12263F">
+<style id="mv-batch8-layout-css-2026-12-15">
+/* mv-batch8 layout/a11y/perf 2026-12-15: injection only. B-class white-bg
+   images: pixels/size/position untouched, no enlargement, no crop; the
+   image area is white + contain so the white background blends in. */
+.card img,.model-card img,.other-card img,.fc-slide img,.fc-thumb img,
+.prod-img-box img,.p-photo-box img,.mbody img{
+object-fit:contain!important;background:#FFFFFF}
+.fc-thumb{background:#FFFFFF}
+/* Contrast: white on #EA580C was 3.56:1 -> #C2410C is 5.18:1 */
+.nav-cta,.mm-cta,.hb-cta-quote{background:#C2410C!important}
+.hb-svc-num{color:#C2410C!important}
+/* Footer titles: orange on navy 4.29:1 at 11px -> gold 5.85:1 */
+.mv-footrow h3{color:#C19A5B!important}
+/* Skip link: hidden until keyboard focus */
+#mv-skip-link{position:absolute;inset-inline-start:12px;top:-60px;z-index:999;
+background:#12263F;color:#FFFFFF;padding:10px 16px;border-radius:0 0 10px 10px;
+font-size:14px;font-weight:600;text-decoration:none;transition:top .15s}
+#mv-skip-link:focus{top:0;color:#FFFFFF}
+</style>
 </head>
-<body id="top">
+<body id="top"><a id="mv-skip-link" href="#mv-main">Saltar al contenido</a>
 <div class="topbar">
   <div><b style="color:#fff">YAODENIGUAN</b> | <span data-i="top_contact_email_label">Email:</span> <span dir="ltr" style="unicode-bidi:isolate">dasleben@moduvilla.com</span> | <span data-i="top_contact_tel_label">Tel / WhatsApp:</span> <span dir="ltr" style="unicode-bidi:isolate">+86 185 6179 0765</span></div>
   <div data-i="top_addr">No.1, Beichang Industrial Park, Fucheng, Hengshui, Hebei</div>
@@ -774,7 +793,7 @@ outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
     <p data-i="sec_spec_sub">Parámetros sincronizados en 6 idiomas desde las fichas técnicas de fábrica</p>
   </div>
   <div class="spec-wrap">
-    <table class="full-table" id="specTable"><tr><th>Modelo</th><td>RT-P05</td></tr><tr><th>Estilo (chino)</th><td>Teja ASA Premium Coextruida de 4 Capas</td></tr><tr><th>Estilo (inglés)</th><td>Teja ASA Premium Coextruida de 4 Capas</td></tr><tr><th>Material base</th><td>Coextrusión de 4 capas A/B/C/B: superficie ASA engrosada + capa estructural + base resistente al desgaste</td></tr><tr><th>Perfil / forma de onda</th><td>Onda S clásica / perfil de teja grande</td></tr><tr><th>Espesor</th><td>2.5 / 3.0 mm</td></tr><tr><th>Ancho total / cobertura efectiva</th><td>Total 1050 mm / Cobertura efectiva 960 mm</td></tr><tr><th>Paso × altura de onda</th><td>Paso 219 mm × Altura de onda 30 mm</td></tr><tr><th>Longitud</th><td>Corte según módulo, 600–4000 mm, hasta 11,8 m</td></tr><tr><th>Peso de referencia</th><td>Approx. 6.0–6.8 kg/㎡</td></tr><tr><th>Superficie / capa resistente</th><td>Capa resistente ASA ≥0,3 mm, protección UV reforzada</td></tr><tr><th>Colores disponibles</th><td>Muchos colores disponibles, incl. tonos oscuros y colores RAL personalizados</td></tr><tr><th>Clasificación al fuego</th><td>Ignífugo clase B1; UL 94 V-0 / ASTM E84 disponibles bajo pedido</td></tr><tr><th>Aislamiento térmico</th><td>Conductividad térmica aprox. 0,15–0,18 W/(m·K); aislamiento excelente</td></tr><tr><th>Resistencia a cargas y viento</th><td>Mayor resistencia al levantamiento por viento y a cargas; adecuado para zonas ventosas y costeras</td></tr><tr><th>Pendiente del tejado</th><td>15°–85°</td></tr><tr><th>Aplicaciones</th><td>Edificios costeros, regiones de alta radiación UV / cálidas y húmedas, viviendas premium, proyectos de exportación de alta gama</td></tr><tr><th>Características</th><td>Estructura coextruida multicapa de mayor estabilidad, resistencia a la intemperie, retención del color y resistencia al envejecimiento; la capa superficial gruesa resiste la decoloración y las fisuras con el uso prolongado.</td></tr><tr><th>Vida útil / garantía</th><td>Estructura aprox. 30–50 años; retención del color 12+ años; garantía 25–30 años</td></tr><tr><th>Certificaciones</th><td>SGS / BV / ISO 9001 / CE; ASTM E84, UL 94 según el mercado</td></tr></table>
+    <table class="full-table" id="specTable"><tr><th scope="row">Modelo</th><td>RT-P05</td></tr><tr><th scope="row">Estilo (chino)</th><td>Teja ASA Premium Coextruida de 4 Capas</td></tr><tr><th scope="row">Estilo (inglés)</th><td>Teja ASA Premium Coextruida de 4 Capas</td></tr><tr><th scope="row">Material base</th><td>Coextrusión de 4 capas A/B/C/B: superficie ASA engrosada + capa estructural + base resistente al desgaste</td></tr><tr><th scope="row">Perfil / forma de onda</th><td>Onda S clásica / perfil de teja grande</td></tr><tr><th scope="row">Espesor</th><td>2.5 / 3.0 mm</td></tr><tr><th scope="row">Ancho total / cobertura efectiva</th><td>Total 1050 mm / Cobertura efectiva 960 mm</td></tr><tr><th scope="row">Paso × altura de onda</th><td>Paso 219 mm × Altura de onda 30 mm</td></tr><tr><th scope="row">Longitud</th><td>Corte según módulo, 600–4000 mm, hasta 11,8 m</td></tr><tr><th scope="row">Peso de referencia</th><td>Approx. 6.0–6.8 kg/㎡</td></tr><tr><th scope="row">Superficie / capa resistente</th><td>Capa resistente ASA ≥0,3 mm, protección UV reforzada</td></tr><tr><th scope="row">Colores disponibles</th><td>Muchos colores disponibles, incl. tonos oscuros y colores RAL personalizados</td></tr><tr><th scope="row">Clasificación al fuego</th><td>Ignífugo clase B1; UL 94 V-0 / ASTM E84 disponibles bajo pedido</td></tr><tr><th scope="row">Aislamiento térmico</th><td>Conductividad térmica aprox. 0,15–0,18 W/(m·K); aislamiento excelente</td></tr><tr><th scope="row">Resistencia a cargas y viento</th><td>Mayor resistencia al levantamiento por viento y a cargas; adecuado para zonas ventosas y costeras</td></tr><tr><th scope="row">Pendiente del tejado</th><td>15°–85°</td></tr><tr><th scope="row">Aplicaciones</th><td>Edificios costeros, regiones de alta radiación UV / cálidas y húmedas, viviendas premium, proyectos de exportación de alta gama</td></tr><tr><th scope="row">Características</th><td>Estructura coextruida multicapa de mayor estabilidad, resistencia a la intemperie, retención del color y resistencia al envejecimiento; la capa superficial gruesa resiste la decoloración y las fisuras con el uso prolongado.</td></tr><tr><th scope="row">Vida útil / garantía</th><td>Estructura aprox. 30–50 años; retención del color 12+ años; garantía 25–30 años</td></tr><tr><th scope="row">Certificaciones</th><td>SGS / BV / ISO 9001 / CE; ASTM E84, UL 94 según el mercado</td></tr></table>
   </div>
   <p class="spec-note" data-i="spec_note" style="max-width:1100px;margin:14px auto 0;padding:0 6%;font-size:12px;color:#6b7280">Nota: Los valores de la tabla son intervalos de referencia típicos del sector; los datos finales dependen de la formulación real, el perfil, el espesor, el clima local y los informes de ensayo de terceros; la instalación debe verificarse según la separación de correas, la pendiente y la carga de viento.</p>
 <section class="sec" style="background:#fff">
@@ -1260,12 +1279,10 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"){var p=docum
 })();
 </script>
 <!-- mv-fixed-btns -->
-<a id="mv-back-home" href="https://moduvilla.com/es/" aria-label="Inicio"><img src="https://moduvilla.com/logo-moduvilla.png" alt="ModuVilla logo" decoding="async" width="353" height="88"></a>
 <button id="mv-back-top" type="button" aria-label="Volver arriba">↑</button>
-<script>/* mv-fixed-btns: back-to-home + back-to-top buttons (2026-11-30). */
+<script>/* mv-fixed-btns: back-to-top button (2026-11-30). */
 (function(){
   var topBtn=document.getElementById('mv-back-top');
-  var homeBtn=document.getElementById('mv-back-home');
   var rowTitle=document.querySelector('[data-i="explore_more"]');
   function dictFor(lang){
     var d=null;
@@ -1282,7 +1299,6 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"){var p=docum
     var D=dictFor(lang);
     if(!D)return;
     if(topBtn&&D.mv_back_top)topBtn.setAttribute('aria-label',D.mv_back_top);
-    if(homeBtn&&D.mv_back_home)homeBtn.setAttribute('aria-label',D.mv_back_home);
     if(rowTitle&&D.explore_more)rowTitle.textContent=D.explore_more;
   }
   function syncTop(){
@@ -1444,6 +1460,13 @@ els.forEach(function(el){check(el);
 el.addEventListener('scroll',function(){check(el);},{passive:true});});
 window.addEventListener('resize',function(){els.forEach(check);});
 window.addEventListener('load',function(){els.forEach(check);});})();
+</script>
+<script id="mv-batch8-skip-2026-12-15">
+/* mv-batch8: give the skip-link target a stable id. */
+(function(){var t=document.querySelector('main')||
+document.querySelector('section')||document.querySelector('h1');
+if(t&&!document.getElementById('mv-main')){t.id='mv-main';
+if(!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');}})();
 </script>
 </body>
 </html>

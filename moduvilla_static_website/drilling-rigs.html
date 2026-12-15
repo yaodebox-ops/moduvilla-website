@@ -315,11 +315,11 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
 #mv-float.mv-float-off{opacity:0!important;visibility:hidden!important;pointer-events:none!important}
 </style>
 <style>/* mv-fixed-btns */
-#mv-back-home{position:fixed;right:22px;bottom:78px;z-index:98;width:64px;height:44px;border-radius:12px;background:#FFFFFF;border:1px solid #E5E7EB;box-shadow:0 4px 16px rgba(0,0,0,.14);display:grid;place-items:center;cursor:pointer;text-decoration:none}
-#mv-back-home img{max-width:52px;max-height:32px;display:block}
+
+
 #mv-back-top{position:fixed;right:22px;bottom:22px;z-index:98;width:44px;height:44px;border-radius:50%;background:#1D4ED8;color:#FFFFFF;border:0;box-shadow:0 4px 16px rgba(0,0,0,.18);font-size:20px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s ease,visibility .3s}
 #mv-back-top.mv-show{opacity:1;visibility:visible;pointer-events:auto}
-@media(max-width:640px){#mv-back-home{width:56px;height:40px;right:14px;bottom:70px}#mv-back-top{right:14px;bottom:16px}}
+@media(max-width:640px){#mv-back-top{right:14px;bottom:16px}}
 @media(prefers-reduced-motion:reduce){#mv-back-top{transition:none}}
 </style>
 <style id="mv-display-uniform-2026-12-13">
@@ -758,11 +758,30 @@ a:focus-visible,button:focus-visible,input:focus-visible,
 select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{
 outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
 </style>
-<link rel="icon" type="image/png" href="/logo-moduvilla.png">
-<link rel="apple-touch-icon" href="/logo-moduvilla.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+<link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
 <meta name="theme-color" content="#12263F">
+<style id="mv-batch8-layout-css-2026-12-15">
+/* mv-batch8 layout/a11y/perf 2026-12-15: injection only. B-class white-bg
+   images: pixels/size/position untouched, no enlargement, no crop; the
+   image area is white + contain so the white background blends in. */
+.card img,.model-card img,.other-card img,.fc-slide img,.fc-thumb img,
+.prod-img-box img,.p-photo-box img,.mbody img{
+object-fit:contain!important;background:#FFFFFF}
+.fc-thumb{background:#FFFFFF}
+/* Contrast: white on #EA580C was 3.56:1 -> #C2410C is 5.18:1 */
+.nav-cta,.mm-cta,.hb-cta-quote{background:#C2410C!important}
+.hb-svc-num{color:#C2410C!important}
+/* Footer titles: orange on navy 4.29:1 at 11px -> gold 5.85:1 */
+.mv-footrow h3{color:#C19A5B!important}
+/* Skip link: hidden until keyboard focus */
+#mv-skip-link{position:absolute;inset-inline-start:12px;top:-60px;z-index:999;
+background:#12263F;color:#FFFFFF;padding:10px 16px;border-radius:0 0 10px 10px;
+font-size:14px;font-weight:600;text-decoration:none;transition:top .15s}
+#mv-skip-link:focus{top:0;color:#FFFFFF}
+</style>
 </head>
-<body id="top">
+<body id="top"><a id="mv-skip-link" href="#mv-main">Skip to content</a>
 <div class="topbar">
   <div><b style="color:#fff">YAODENIGUAN</b> | <span data-i="top_contact_email_label">Email:</span> <span dir="ltr" style="unicode-bidi:isolate">dasleben@moduvilla.com</span> | <span data-i="top_contact_tel_label">Tel / WhatsApp:</span> <span dir="ltr" style="unicode-bidi:isolate">+86 185 6179 0765</span></div>
   <div data-i="top_addr">No.1, Beichang Industrial Park, Fucheng, Hengshui, Hebei</div>
@@ -811,9 +830,9 @@ outline:3px solid rgba(193,154,91,.85);outline-offset:2px}
 <section class="hero lh-hero" data-lh-hero tabindex="0" aria-label="Drilling Rigs — 7 product images">
   <div class="lh-slides">
     <div class="lh-slide is-active"><img class="lh-bg" src="./drilling-rig-hero.jpg" alt="Drilling Rigs — 6 Crawler Models" loading="eager" decoding="async" fetchpriority="high" width="1600" height="900"><img src="./drilling-rig-hero.jpg" alt="Drilling Rigs — 6 Crawler Models" fetchpriority="high" decoding="async" width="1600" height="900" onerror="lhImgError(this)" loading="lazy"><span class="lh-ph" hidden>Image 1</span><div class="lh-shade" aria-hidden="true"></div><div class="lh-ov"><div class="hero-brand" data-i="slide1_brand">MODUVILLA — Drilling Rigs</div><h1 data-i="slide1_title">Drilling Rigs — 6 Crawler Models</h1><p class="hero-sub" data-i="slide1_sub">300–2000 m drilling depth · Water wells, rock & core drilling</p><div class="mv-hero-points">◆ OEM/ODM&ensp;◆ Factory Direct&ensp;◆ Global Shipping</div><div class="hero-cta"><a class="d" href="#products" data-i="slide1_cta">View 6 Drilling Rig Models →</a><a class="l" href="https://wa.me/8618561790765" data-i="whatsapp_us">WHATSAPP US</a></div></div></div>
-    <div class="lh-slide"><span class="lh-ph" hidden>Image 2</span><div class="lh-shade" aria-hidden="true"></div><div class="lh-ov"><div class="hero-brand" data-i="slide2_brand">MODUVILLA — Drilling Rigs</div><h2 data-i="slide2_title">Crawler Full-Hydraulic Water Well & Geological Drilling Rig (QY-500 / QY-800)</h2><p class="hero-sub" data-i="slide2_sub">Depth 310m–950m · Bore phi 100–350mm · Grade ≥25°</p><div class="mv-hero-points">◆ OEM/ODM&ensp;◆ Factory Direct&ensp;◆ Global Shipping</div><div class="hero-cta"><a class="d" href="./machinery/hydraulic-water-well-drilling-rig-qy500-qy800" data-i="slide2_cta">View Crawler Full-Hydraulic Water Well & Geological Drilling Rig (QY-500 / QY-800) →</a><a class="l" href="https://wa.me/8618561790765" data-i="whatsapp_us">WHATSAPP US</a></div></div></div>
-    <div class="lh-slide"><span class="lh-ph" hidden>Image 3</span><div class="lh-shade" aria-hidden="true"></div><div class="lh-ov"><div class="hero-brand" data-i="slide3_brand">MODUVILLA — Drilling Rigs</div><h2 data-i="slide3_title">Crawler Full-Hydraulic DTH Rock & Water Well Drilling Rig (FY-1200 / FY-1200D)</h2><p class="hero-sub" data-i="slide3_sub">Depth 500m–1200m · Air + Hydraulic DTH · 4 Outriggers</p><div class="mv-hero-points">◆ OEM/ODM&ensp;◆ Factory Direct&ensp;◆ Global Shipping</div><div class="hero-cta"><a class="d" href="./machinery/dth-rock-water-well-drilling-rig-fy1200" data-i="slide3_cta">View Crawler Full-Hydraulic DTH Rock & Water Well Drilling Rig (FY-1200 / FY-1200D) →</a><a class="l" href="https://wa.me/8618561790765" data-i="whatsapp_us">WHATSAPP US</a></div></div></div>
-    <div class="lh-slide"><span class="lh-ph" hidden>Image 4</span><div class="lh-shade" aria-hidden="true"></div><div class="lh-ov"><div class="hero-brand" data-i="slide4_brand">MODUVILLA — Drilling Rigs</div><h2 data-i="slide4_title">All-Hydraulic Integrated Smart Core Drilling Rig (YD-1800DS)</h2><p class="hero-sub" data-i="slide4_sub">Depth 650m–2000m · Air + Mud Dual Mode · Auto Leveling</p><div class="mv-hero-points">◆ OEM/ODM&ensp;◆ Factory Direct&ensp;◆ Global Shipping</div><div class="hero-cta"><a class="d" href="./machinery/smart-hydraulic-core-drilling-rig-yd1800ds" data-i="slide4_cta">View All-Hydraulic Integrated Smart Core Drilling Rig (YD-1800DS) →</a><a class="l" href="https://wa.me/8618561790765" data-i="whatsapp_us">WHATSAPP US</a></div></div></div>
+    <div class="lh-slide"><img class="lh-bg" src="./drilling-rig-qy500-qy800-hero.jpg" alt="Crawler Full-Hydraulic Water Well & Geological Drilling Rig (QY-500 / QY-800)" loading="lazy" decoding="async" width="1600" height="900"><img src="./drilling-rig-qy500-qy800-hero.jpg" alt="Crawler Full-Hydraulic Water Well & Geological Drilling Rig (QY-500 / QY-800)" loading="lazy" decoding="async" width="1600" height="900" onerror="lhImgError(this)"><span class="lh-ph" hidden>Image 2</span><div class="lh-shade" aria-hidden="true"></div><div class="lh-ov"><div class="hero-brand" data-i="slide2_brand">MODUVILLA — Drilling Rigs</div><h2 data-i="slide2_title">Crawler Full-Hydraulic Water Well & Geological Drilling Rig (QY-500 / QY-800)</h2><p class="hero-sub" data-i="slide2_sub">Depth 310m–950m · Bore phi 100–350mm · Grade ≥25°</p><div class="mv-hero-points">◆ OEM/ODM&ensp;◆ Factory Direct&ensp;◆ Global Shipping</div><div class="hero-cta"><a class="d" href="./machinery/hydraulic-water-well-drilling-rig-qy500-qy800" data-i="slide2_cta">View Crawler Full-Hydraulic Water Well & Geological Drilling Rig (QY-500 / QY-800) →</a><a class="l" href="https://wa.me/8618561790765" data-i="whatsapp_us">WHATSAPP US</a></div></div></div>
+    <div class="lh-slide"><img class="lh-bg" src="./drilling-rig-fy1200-hero.jpg" alt="Crawler Full-Hydraulic DTH Rock & Water Well Drilling Rig (FY-1200 / FY-1200D)" loading="lazy" decoding="async" width="1600" height="900"><img src="./drilling-rig-fy1200-hero.jpg" alt="Crawler Full-Hydraulic DTH Rock & Water Well Drilling Rig (FY-1200 / FY-1200D)" loading="lazy" decoding="async" width="1600" height="900" onerror="lhImgError(this)"><span class="lh-ph" hidden>Image 3</span><div class="lh-shade" aria-hidden="true"></div><div class="lh-ov"><div class="hero-brand" data-i="slide3_brand">MODUVILLA — Drilling Rigs</div><h2 data-i="slide3_title">Crawler Full-Hydraulic DTH Rock & Water Well Drilling Rig (FY-1200 / FY-1200D)</h2><p class="hero-sub" data-i="slide3_sub">Depth 500m–1200m · Air + Hydraulic DTH · 4 Outriggers</p><div class="mv-hero-points">◆ OEM/ODM&ensp;◆ Factory Direct&ensp;◆ Global Shipping</div><div class="hero-cta"><a class="d" href="./machinery/dth-rock-water-well-drilling-rig-fy1200" data-i="slide3_cta">View Crawler Full-Hydraulic DTH Rock & Water Well Drilling Rig (FY-1200 / FY-1200D) →</a><a class="l" href="https://wa.me/8618561790765" data-i="whatsapp_us">WHATSAPP US</a></div></div></div>
+    <div class="lh-slide"><img class="lh-bg" src="./drilling-rig-yd1800ds-hero.jpg" alt="All-Hydraulic Integrated Smart Core Drilling Rig (YD-1800DS)" loading="lazy" decoding="async" width="1600" height="900"><img src="./drilling-rig-yd1800ds-hero.jpg" alt="All-Hydraulic Integrated Smart Core Drilling Rig (YD-1800DS)" loading="lazy" decoding="async" width="1600" height="900" onerror="lhImgError(this)"><span class="lh-ph" hidden>Image 4</span><div class="lh-shade" aria-hidden="true"></div><div class="lh-ov"><div class="hero-brand" data-i="slide4_brand">MODUVILLA — Drilling Rigs</div><h2 data-i="slide4_title">All-Hydraulic Integrated Smart Core Drilling Rig (YD-1800DS)</h2><p class="hero-sub" data-i="slide4_sub">Depth 650m–2000m · Air + Mud Dual Mode · Auto Leveling</p><div class="mv-hero-points">◆ OEM/ODM&ensp;◆ Factory Direct&ensp;◆ Global Shipping</div><div class="hero-cta"><a class="d" href="./machinery/smart-hydraulic-core-drilling-rig-yd1800ds" data-i="slide4_cta">View All-Hydraulic Integrated Smart Core Drilling Rig (YD-1800DS) →</a><a class="l" href="https://wa.me/8618561790765" data-i="whatsapp_us">WHATSAPP US</a></div></div></div>
     <div class="lh-slide"><span class="lh-ph" hidden>Image 5</span><div class="lh-shade" aria-hidden="true"></div><div class="lh-ov"><div class="hero-brand" data-i="slide5_brand">MODUVILLA — Drilling Rigs</div><h2 data-i="slide5_title">Reverse Circulation Drilling Rig (T300)</h2><p class="hero-sub" data-i="slide5_sub">Depth 300m · Bore 95–165mm · 92 kW</p><div class="mv-hero-points">◆ OEM/ODM&ensp;◆ Factory Direct&ensp;◆ Global Shipping</div><div class="hero-cta"><a class="d" href="./machinery/reverse-circulation-drilling-rig-t300" data-i="slide5_cta">View Reverse Circulation Drilling Rig (T300) →</a><a class="l" href="https://wa.me/8618561790765" data-i="whatsapp_us">WHATSAPP US</a></div></div></div>
     <div class="lh-slide"><span class="lh-ph" hidden>Image 6</span><div class="lh-shade" aria-hidden="true"></div><div class="lh-ov"><div class="hero-brand" data-i="slide6_brand">MODUVILLA — Drilling Rigs</div><h2 data-i="slide6_title">Reverse Circulation Drilling Rig (T400)</h2><p class="hero-sub" data-i="slide6_sub">Depth 400m · Bore 95–165mm · 92 kW</p><div class="mv-hero-points">◆ OEM/ODM&ensp;◆ Factory Direct&ensp;◆ Global Shipping</div><div class="hero-cta"><a class="d" href="./machinery/reverse-circulation-drilling-rig-t400" data-i="slide6_cta">View Reverse Circulation Drilling Rig (T400) →</a><a class="l" href="https://wa.me/8618561790765" data-i="whatsapp_us">WHATSAPP US</a></div></div></div>
     <div class="lh-slide"><span class="lh-ph" hidden>Image 7</span><div class="lh-shade" aria-hidden="true"></div><div class="lh-ov"><div class="hero-brand" data-i="slide7_brand">MODUVILLA — Drilling Rigs</div><h2 data-i="slide7_title">Reverse Circulation Drilling Rig (T500)</h2><p class="hero-sub" data-i="slide7_sub">Depth 500m · Bore 95–165mm · 92 kW</p><div class="mv-hero-points">◆ OEM/ODM&ensp;◆ Factory Direct&ensp;◆ Global Shipping</div><div class="hero-cta"><a class="d" href="./machinery/reverse-circulation-drilling-rig-t500" data-i="slide7_cta">View Reverse Circulation Drilling Rig (T500) →</a><a class="l" href="https://wa.me/8618561790765" data-i="whatsapp_us">WHATSAPP US</a></div></div></div>
@@ -1449,12 +1468,10 @@ function lhImgError(img){
 })();
 </script>
 <!-- mv-fixed-btns -->
-<a id="mv-back-home" href="./" aria-label="Home"><img src="./logo-moduvilla.png" alt="ModuVilla logo" decoding="async" width="353" height="88"></a>
 <button id="mv-back-top" type="button" aria-label="Back to top">↑</button>
-<script>/* mv-fixed-btns: back-to-home + back-to-top buttons (2026-11-30). */
+<script>/* mv-fixed-btns: back-to-top button (2026-11-30). */
 (function(){
   var topBtn=document.getElementById('mv-back-top');
-  var homeBtn=document.getElementById('mv-back-home');
   var rowTitle=document.querySelector('[data-i="explore_more"]');
   function dictFor(lang){
     var d=null;
@@ -1471,7 +1488,6 @@ function lhImgError(img){
     var D=dictFor(lang);
     if(!D)return;
     if(topBtn&&D.mv_back_top)topBtn.setAttribute('aria-label',D.mv_back_top);
-    if(homeBtn&&D.mv_back_home)homeBtn.setAttribute('aria-label',D.mv_back_home);
     if(rowTitle&&D.explore_more)rowTitle.textContent=D.explore_more;
   }
   function syncTop(){
@@ -1643,6 +1659,13 @@ els.forEach(function(el){check(el);
 el.addEventListener('scroll',function(){check(el);},{passive:true});});
 window.addEventListener('resize',function(){els.forEach(check);});
 window.addEventListener('load',function(){els.forEach(check);});})();
+</script>
+<script id="mv-batch8-skip-2026-12-15">
+/* mv-batch8: give the skip-link target a stable id. */
+(function(){var t=document.querySelector('main')||
+document.querySelector('section')||document.querySelector('h1');
+if(t&&!document.getElementById('mv-main')){t.id='mv-main';
+if(!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');}})();
 </script>
 </body>
 </html>
