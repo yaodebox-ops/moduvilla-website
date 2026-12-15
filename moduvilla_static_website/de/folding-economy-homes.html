@@ -689,6 +689,15 @@ var l=(document.documentElement.lang||"en").toLowerCase().slice(0,2);if(T[l])ret
 var m=location.pathname.match(/^\/(ar|es|de|fr|ru)(\/|$)/);return m?m[1]:"en";}
 window.mvFT=function(k,p){var d=T[lang()]||T.en;var s=d[k]!==undefined?d[k]:T.en[k];if(s===undefined)s=k;if(p!==undefined)s=s.split("{p}").join(p);return s;};})();
 </script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ModuVilla">
+<meta property="og:title" content="Economy-Falthäuser | Folding Expandable Homes | YAODENIGUAN">
+<meta property="og:description" content="Faltbare erweiterbare Economy-Häuser in 4,5FT, 10FT, 13FT, 15FT und 20FT — verzinkter Stahlrohrrahmen, EPS-Dämmung 50 mm, Lieferzeit 20–30 Tage.">
+<meta property="og:image" content="https://moduvilla.com/factory-assembly-line-prefabricated-building-base.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Economy-Falthäuser | Folding Expandable Homes | YAODENIGUAN">
+<meta name="twitter:description" content="Faltbare erweiterbare Economy-Häuser in 4,5FT, 10FT, 13FT, 15FT und 20FT — verzinkter Stahlrohrrahmen, EPS-Dämmung 50 mm, Lieferzeit 20–30 Tage.">
+<meta name="twitter:image" content="https://moduvilla.com/factory-assembly-line-prefabricated-building-base.jpg">
 </head>
 <body id="top">
 <div class="topbar">
@@ -1465,6 +1474,16 @@ function run(){hidePlaceholders();markScrollEnds();}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
 window.addEventListener('load',markScrollEnds);
 })();
+</script>
+<script id="mv-batch6-mimg-alt-2026-12-15">
+/* mv-batch6: modal image alt follows the source image instead of "Product". */
+(function(){var m=document.getElementById('mImg');if(!m)return;
+function sync(){var src=(m.getAttribute('src')||'').split('/').pop();if(!src)return;
+var imgs=document.querySelectorAll('img[src]');for(var i=0;i<imgs.length;i++){var im=imgs[i];
+if(im===m)continue;var s=(im.getAttribute('src')||'').split('/').pop();
+if(s===src&&im.alt&&im.alt!=='Product'){m.alt=im.alt;return;}}}
+if(window.MutationObserver){new MutationObserver(sync).observe(m,{attributes:true,attributeFilter:['src']});}
+document.addEventListener('click',function(){setTimeout(sync,0);},true);sync();})();
 </script>
 </body>
 </html>
