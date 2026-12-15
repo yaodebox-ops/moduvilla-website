@@ -505,6 +505,19 @@ footer a{color:#E9E2D4!important}
 footer a:hover{color:#C19A5B!important}
 .btn-black,.cat-btn.active,.svc-page.is-active,.mv-float-card-head,.mv-float-card-hello,.mv-float-card-sub{color:#FFFFFF!important}
 </style>
+<style id="mv-grid4">
+/* mv-grid4 2026-12-15: 4-model landing, 4 cards in one row, no 3+1 split */
+#productGrid.grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px}
+#productGrid .card{min-width:0}
+@media(max-width:1000px){#productGrid.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px}}
+@media(max-width:640px){
+#productGrid.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px}
+#productGrid .card-body{padding:12px}
+#productGrid .card-body h3{font-size:14px}
+#productGrid .card.image-missing .card-media::before{height:150px}
+#productGrid .card-btn-primary,#productGrid .card-btn-ghost{padding:7px 10px;font-size:11px}
+}
+</style>
 </head>
 <body id="top">
 <div class="topbar">
