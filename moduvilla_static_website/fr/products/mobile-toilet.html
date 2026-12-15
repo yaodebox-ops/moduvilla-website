@@ -483,22 +483,6 @@ footer a:hover{color:#C19A5B!important}
         <img src="https://moduvilla.com/product-mobile-portable-sanitary-toilet-unit.jpg" data-fallbacks='["/product-mobile-portable-sanitary-toilet-unit.jpg","https://moduvilla.com/product-mobile-portable-sanitary-toilet-unit.jpg","https://moduvilla.com/../product-mobile-portable-sanitary-toilet-unit.jpg"]' onerror="fcImgError(this)" alt="Toilette Mobile (Mobile Toilet) - Prefabricated Manufacturer Supply" fetchpriority="high">
         <div class="fc-ph" hidden><span data-gal-label="gal_img_1">Image 1</span></div>
       </div>
-      <div class="fc-slide" data-kind="img">
-        
-        <div class="fc-ph" hidden><span data-gal-label="gal_img_2">Image 2</span></div>
-      </div>
-      <div class="fc-slide" data-kind="img">
-        
-        <div class="fc-ph" hidden><span data-gal-label="gal_img_3">Image 3</span></div>
-      </div>
-      <div class="fc-slide" data-kind="img">
-        
-        <div class="fc-ph" hidden><span data-gal-label="gal_img_4">Image 4</span></div>
-      </div>
-      <div class="fc-slide" data-kind="img">
-        
-        <div class="fc-ph" hidden><span data-gal-label="gal_img_5">Image 5</span></div>
-      </div>
       <div class="fc-slide" data-kind="video">
         <video controls preload="metadata" playsinline aria-label="ModuVilla-Toilette Mobile (Mobile Toilet) — Vidéo">
           <source src="https://moduvilla.com/mobile-toilet-video.mp4" type="video/mp4" onerror="fcVidéoError(this)">
@@ -507,15 +491,11 @@ footer a:hover{color:#C19A5B!important}
       </div>
         <button type="button" class="fc-arrow fc-prev" onclick="fcGo(-1)" aria-label="Previous">‹</button>
         <button type="button" class="fc-arrow fc-next" onclick="fcGo(1)" aria-label="Next">›</button>
-        <div class="fc-count" aria-hidden="true"><span id="fcCur">1</span> / 6</div>
+        <div class="fc-count" aria-hidden="true"><span id="fcCur">1</span> / 2</div>
       </div>
       <div class="fc-thumbs" id="fcThumbs">
       <button type="button" class="fc-thumb is-active" data-i="0" onclick="fcShow(0)" aria-label="Image 1" aria-current="true"><img src="https://moduvilla.com/product-mobile-portable-sanitary-toilet-unit.jpg" data-fallbacks='["/product-mobile-portable-sanitary-toilet-unit.jpg","https://moduvilla.com/product-mobile-portable-sanitary-toilet-unit.jpg","https://moduvilla.com/../product-mobile-portable-sanitary-toilet-unit.jpg"]' onerror="fcImgError(this)" alt="" loading="lazy"><span class="fc-ph" hidden><span data-gal-label="gal_img_1">Image 1</span></span></button>
-      <button type="button" class="fc-thumb" data-i="1" onclick="fcShow(1)" aria-label="Image 2"><span class="fc-ph" hidden><span data-gal-label="gal_img_2">Image 2</span></span></button>
-      <button type="button" class="fc-thumb" data-i="2" onclick="fcShow(2)" aria-label="Image 3"><span class="fc-ph" hidden><span data-gal-label="gal_img_3">Image 3</span></span></button>
-      <button type="button" class="fc-thumb" data-i="3" onclick="fcShow(3)" aria-label="Image 4"><span class="fc-ph" hidden><span data-gal-label="gal_img_4">Image 4</span></span></button>
-      <button type="button" class="fc-thumb" data-i="4" onclick="fcShow(4)" aria-label="Image 5"><span class="fc-ph" hidden><span data-gal-label="gal_img_5">Image 5</span></span></button>
-      <button type="button" class="fc-thumb fc-thumb-video" data-i="5" onclick="fcShow(5)" aria-label="Vidéo"><span class="fc-play" aria-hidden="true">▶</span><span data-gal-label="gal_video">Vidéo</span></button>
+      <button type="button" class="fc-thumb fc-thumb-video" data-i="1" onclick="fcShow(1)" aria-label="Vidéo"><span class="fc-play" aria-hidden="true">▶</span><span data-gal-label="gal_video">Vidéo</span></button>
       </div>
     </div>
     <div class="p-info">
@@ -1027,7 +1007,7 @@ function sendEmailQuote(){
 <script>
 /* family-11-carousel (2026-11-26): 6 slides (5 images + 1 video), no autoplay.
    Missing media shows a grey placeholder block instead of a broken image. */
-var FC_TOTAL = 6, fcIdx = 0;
+var FC_TOTAL = 2, fcIdx = 0;
 
 function fcImgError(img){
   try{
@@ -1313,6 +1293,82 @@ function closeMobile(){var m=document.getElementById("mobileMenu"),btn=document.
     });
     mo.observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   }
+})();
+</script>
+<style id="mv-img-guard-css">
+.fc-ph,.lh-ph{display:none!important}
+.mv-hero-noimg{background:#F6F4EF!important}
+.mv-hero-noimg .lh-slide{background:#F6F4EF!important}
+.mv-hero-noimg .lh-shade{display:none!important}
+.mv-hero-noimg .lh-ov h1,.mv-hero-noimg .lh-ov h2,.mv-hero-noimg h1,.mv-hero-noimg h2{color:#12263F!important}
+.mv-hero-noimg .hero-sub,.mv-hero-noimg .lh-ov p{color:#5A6B7C!important}
+.mv-hero-noimg .hero-brand{color:#C19A5B!important}
+.mv-hero-noimg .mv-hero-points{color:#5A6B7C!important}
+.mv-hero-noimg .lh-arrow,.mv-hero-noimg .lh-dots{display:none!important}
+img[src=""],img:not([src]){display:none!important}
+</style>
+<script id="mv-img-guard">
+(function(){
+function hasMedia(el){return !!el.querySelector('img[src]:not([src=""]),video source[src],video[src]');}
+function cleanCards(scope){
+  (scope||document).querySelectorAll('img').forEach(function(im){var s=im.getAttribute('src');if(!s||s==='#')im.remove();});
+  (scope||document).querySelectorAll('.card-media,.model-media,.other-media,.card-img,.model-img,.thumb,.media,.img-wrap,.card-thumb,.blog-thumb,.svc-media,.feat-media').forEach(function(m){
+    if(!hasMedia(m)&&!m.textContent.trim())m.remove();
+  });
+}
+function cleanGallery(){
+  document.querySelectorAll('.fc-carousel').forEach(function(car){
+    var slides=[].slice.call(car.querySelectorAll('.fc-slide'));
+    slides.forEach(function(s){if(!hasMedia(s))s.remove();});
+    var thumbs=[].slice.call(car.querySelectorAll('.fc-thumb'));
+    thumbs.forEach(function(t){if(!hasMedia(t)&&!t.classList.contains('fc-thumb-video'))t.remove();});
+    var left=[].slice.call(car.querySelectorAll('.fc-slide'));
+    var lt=[].slice.call(car.querySelectorAll('.fc-thumb'));
+    left.forEach(function(s,i){s.classList.toggle('is-active',i===0);});
+    lt.forEach(function(t,i){t.classList.toggle('is-active',i===0);t.setAttribute('data-i',i);t.setAttribute('onclick','fcShow('+i+')');});
+    if(typeof FC_TOTAL!=='undefined'){try{FC_TOTAL=left.length;}catch(e){}}
+    try{fcIdx=0;}catch(e){}
+    var cnt=car.querySelector('.fc-count');
+    if(cnt)cnt.innerHTML='<span id="fcCur">1</span> / '+left.length;
+    if(left.length<=1){car.querySelectorAll('.fc-arrow,.fc-count,.fc-thumbs').forEach(function(e){e.style.display='none';});}
+    if(!left.length)car.style.display='none';
+  });
+}
+function cleanHero(){
+  document.querySelectorAll('[data-lh-hero],.lh-hero').forEach(function(sec){
+    var slides=[].slice.call(sec.querySelectorAll('.lh-slide'));
+    if(!slides.length)return;
+    var withImg=slides.filter(hasMedia);
+    var changed=false;
+    if(withImg.length&&withImg.length<slides.length){slides.forEach(function(s){if(!hasMedia(s)){s.remove();changed=true;}});}
+    else if(!withImg.length){slides.slice(1).forEach(function(s){s.remove();});sec.classList.add('mv-hero-noimg');changed=true;}
+    var left=[].slice.call(sec.querySelectorAll('.lh-slide'));
+    left.forEach(function(s,i){s.classList.toggle('is-active',i===0);});
+    var dots=[].slice.call(sec.querySelectorAll('.lh-dot'));
+    dots.slice(left.length).forEach(function(d){d.remove();});
+    if(left.length<=1){sec.querySelectorAll('.lh-arrow,.lh-dots').forEach(function(e){e.style.display='none';});}
+    if(changed&&left.length>1){
+      var clone=sec.cloneNode(true);sec.replaceWith(clone);
+      var sl=[].slice.call(clone.querySelectorAll('.lh-slide')),dt=[].slice.call(clone.querySelectorAll('.lh-dot')),cur=0;
+      function show(i){cur=((i%sl.length)+sl.length)%sl.length;sl.forEach(function(s,k){s.classList.toggle('is-active',k===cur);});dt.forEach(function(d,k){d.classList.toggle('is-active',k===cur);});}
+      var prev=clone.querySelector('.lh-prev'),next=clone.querySelector('.lh-next');
+      if(prev)prev.addEventListener('click',function(){show(cur-1);});
+      if(next)next.addEventListener('click',function(){show(cur+1);});
+      dt.forEach(function(d,k){d.addEventListener('click',function(){show(k);});});
+      setInterval(function(){show(cur+1);},5000);
+    }
+  });
+  // single-image heroes with no img left: light background
+  document.querySelectorAll('.hero,.svc-hero,.p-hero').forEach(function(sec){
+    if(sec.querySelector('.lh-slide'))return;
+    if(!sec.querySelector('img[src]:not([src=""])'))sec.classList.add('mv-hero-noimg');
+  });
+}
+function run(){cleanCards(document);cleanGallery();cleanHero();}
+document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG'){t.remove();setTimeout(run,0);}},true);
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+var obs=new MutationObserver(function(muts){var need=false;muts.forEach(function(m){if(m.addedNodes.length)need=true;});if(need){clearTimeout(window.__mvGuardT);window.__mvGuardT=setTimeout(function(){cleanCards(document);},50);}});
+if(document.body)obs.observe(document.body,{childList:true,subtree:true});
 })();
 </script>
 </body>
