@@ -423,6 +423,105 @@ footer a{color:#E9E2D4!important}
 footer a:hover{color:#C19A5B!important}
 .btn-black,.cat-btn.active,.svc-page.is-active,.mv-float-card-head,.mv-float-card-hello,.mv-float-card-sub{color:#FFFFFF!important}
 </style>
+<style id="mv-layout-fix-2026-12-15">
+/* show-card is a horizontal grid card; site-align flex-column broke it (machinery categories) */
+.show-card{display:grid!important;grid-template-columns:1.15fr 1fr!important;flex-direction:initial!important;height:auto!important}
+.show-card.featured{grid-template-columns:1.35fr 1fr!important}
+.show-card.rev .show-img{order:2!important}
+.show-card .show-img{min-height:300px}
+@media(max-width:820px){.show-card,.show-card.featured{grid-template-columns:1fr!important}.show-card.rev .show-img{order:0!important}.show-card .show-img{min-height:200px}}
+/* no-image hero: do not keep a 650px tall blank banner */
+.lh-hero.mv-hero-noimg{height:clamp(380px,48vh,480px)!important;min-height:380px!important}
+.lh-hero.mv-hero-noimg .lh-ov>*{max-width:760px!important}
+.hero-slider:not(:has(img[src]:not([src=""]))),.svc-hero:not(:has(img[src]:not([src=""]))),.kh-hero:not(:has(img[src]:not([src=""]))) {height:clamp(380px,48vh,480px)!important;min-height:380px!important}
+@media(max-width:640px){.lh-hero.mv-hero-noimg{height:auto!important;min-height:420px!important}}
+/* gallery: never crop product */
+.fc-slide img{object-fit:contain!important}
+</style>
+<style id="mv-layout-fix2-2026-12-15">
+/* ===== 1. Mobile homepage hero: CTA no longer overlaps the OEM points line.
+   Root cause: .hero-cta is absolutely positioned (bottom:28px) while .hero-ov
+   content is vertically centred, so on a 390px screen the button column sits
+   on top of .mv-hero-points. Fix: flow the text from the top, reserve a
+   bottom band for buttons+dots, move arrows to the bottom corners. ===== */
+@media(max-width:820px){
+section.hero:has(.hero-slider){min-height:620px!important}
+section.hero:has(.hero-slider) .hero-ov{justify-content:flex-start!important;padding:36px 20px 168px!important}
+section.hero:has(.hero-slider) .hero-slide .hero-cta{bottom:52px!important;left:20px!important;right:auto!important;transform:none!important}
+[dir="rtl"] section.hero:has(.hero-slider) .hero-slide .hero-cta{left:auto!important;right:20px!important}
+section.hero:has(.hero-slider) .hero-dots{bottom:18px!important}
+section.hero:has(.hero-slider) .hero-prev,section.hero:has(.hero-slider) .hero-next{top:auto!important;bottom:8px!important;transform:none!important;width:38px!important;height:38px!important}
+section.hero:has(.hero-slider) .hero-prev{left:12px!important}
+section.hero:has(.hero-slider) .hero-next{right:12px!important}
+}
+/* ===== 2. Technology center: equal-height cards, buttons pinned to bottom;
+   certificates 8 = 4+4 (was 6+2), installation documents 4 in one row
+   (was 3+1). Installation videos (3) keep their 3-column row. ===== */
+.svc-af-card{display:flex!important;flex-direction:column!important;height:100%!important;box-sizing:border-box}
+.svc-af-body{flex:1 1 auto!important;display:flex!important;flex-direction:column!important}
+.svc-af-body .tc-req{margin-top:auto!important;align-self:flex-start}
+.svc-af-body p{margin-bottom:14px}
+@media(min-width:901px){#tc-cert .grid{grid-template-columns:repeat(4,1fr)!important}}
+@media(min-width:641px) and (max-width:900px){#tc-cert .grid{grid-template-columns:repeat(2,1fr)!important}}
+@media(min-width:1001px){#tc-install .grid:not(#tc-install-videos){grid-template-columns:repeat(4,1fr)!important}}
+@media(min-width:641px) and (max-width:1000px){#tc-install .grid:not(#tc-install-videos){grid-template-columns:repeat(2,1fr)!important}}
+/* ===== 3a. Homepage service philosophy: 5 cards in one row on desktop
+   (was 3+2); centred 3+2 on small laptops/tablets. ===== */
+@media(min-width:1280px){#hb-service .grid{grid-template-columns:repeat(5,1fr)!important}}
+@media(min-width:1001px) and (max-width:1279px){
+#hb-service .grid{display:flex!important;flex-wrap:wrap;justify-content:center}
+#hb-service .grid>.hb-doc-card{flex:0 1 calc((100% - 40px)/3)}
+}
+/* ===== 3b. Review grids (7 cards = 4+3) and blog grids: flex-wrap with
+   centred last row instead of a left-aligned orphan row. Card width stays
+   the same as the old grid columns. ===== */
+@media(min-width:1001px){
+.tst-grid{display:flex!important;flex-wrap:wrap;justify-content:center}
+.tst-grid>.tst-card{flex:0 1 calc((100% - 60px)/4)}
+}
+@media(min-width:641px) and (max-width:1000px){
+.tst-grid{display:flex!important;flex-wrap:wrap;justify-content:center}
+.tst-grid>.tst-card{flex:0 1 calc((100% - 20px)/2)}
+}
+@media(min-width:1360px){
+.blog-grid{display:flex!important;flex-wrap:wrap;justify-content:center}
+.blog-grid>.blog-card{flex:0 1 calc((100% - 72px)/4)}
+}
+@media(min-width:1001px) and (max-width:1359px){
+.blog-grid{display:flex!important;flex-wrap:wrap;justify-content:center}
+.blog-grid>.blog-card{flex:0 1 calc((100% - 48px)/3)}
+}
+/* ===== 5. Horizontal scrollers: fade the trailing edge so a half-cut card
+   reads as "swipe for more", not as broken layout. Mask only, clicks pass.
+   JS adds .mv-scroll-end (mask off) when scrolled to the end / no overflow. ===== */
+.models-scroll,.videos-scroll{
+-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 56px),transparent 100%);
+mask-image:linear-gradient(to right,#000 calc(100% - 56px),transparent 100%)}
+[dir="rtl"] .models-scroll,[dir="rtl"] .videos-scroll{
+-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 56px),transparent 100%);
+mask-image:linear-gradient(to left,#000 calc(100% - 56px),transparent 100%)}
+.models-scroll.mv-scroll-end,.videos-scroll.mv-scroll-end{-webkit-mask-image:none;mask-image:none}
+.hb-marquee{
+-webkit-mask-image:linear-gradient(to right,transparent 0,#000 40px,#000 calc(100% - 40px),transparent 100%);
+mask-image:linear-gradient(to right,transparent 0,#000 40px,#000 calc(100% - 40px),transparent 100%)}
+/* ===== 6. Brand comparison table on mobile: sticky first column +
+   ⇄ icon on the existing swipe hint (hint text itself is already
+   translated on the page; the icon needs no translation). ===== */
+.tbl-hint::before{content:"\21c4  "}
+@media(max-width:820px){
+.tbl-hint{display:block!important}
+.comp-tbl th:first-child,.comp-tbl td:first-child{position:sticky;inset-inline-start:0;z-index:2;background:#FFFFFF;min-width:118px;max-width:150px;box-shadow:6px 0 10px -6px rgba(18,38,63,.25)}
+.comp-tbl th:first-child{background:#F9FAFB;z-index:3}
+[dir="rtl"] .comp-tbl th:first-child,[dir="rtl"] .comp-tbl td:first-child{box-shadow:-6px 0 10px -6px rgba(18,38,63,.25)}
+}
+/* ===== 7. Detail pages, mobile/tablet: 5 small cards in 2 columns left a
+   lone card at bottom-left (2+2+1). Centre the orphan at the same size.
+   nth-child(odd):last-child only matches when the count is odd, so even
+   counts are untouched. ===== */
+@media(max-width:1000px){
+.other-grid>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}
+}
+</style>
 </head>
 <body id="top">
 
@@ -481,7 +580,7 @@ footer a:hover{color:#C19A5B!important}
     <div class="p-gallery fc-carousel" id="fcCarousel">
       <div class="fc-stage" id="fcStage" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Producto gallery">
             <div class="fc-slide is-active" data-kind="img">
-        <img src="https://moduvilla.com/20ft-folding-expandable-house-hero.jpg" onerror="fcImgError(this)" alt="20FT Folding Expandable House — Image 1" fetchpriority="high">
+        <img src="https://moduvilla.com/20ft-folding-expandable-house.jpg" onerror="fcImgError(this)" alt="20FT Folding Expandable House — Image 1" fetchpriority="high">
         <div class="fc-ph" hidden><span data-gal-label="gal_img_1">Image 1</span></div>
       </div>
       <div class="fc-slide" data-kind="img">
@@ -511,7 +610,7 @@ footer a:hover{color:#C19A5B!important}
         <div class="fc-count" aria-hidden="true"><span id="fcCur">1</span> / 6</div>
       </div>
       <div class="fc-thumbs" id="fcThumbs">
-            <button type="button" class="fc-thumb is-active" data-i="0" onclick="fcShow(0)" aria-label="Image 1"><img src="https://moduvilla.com/20ft-folding-expandable-house-hero.jpg" onerror="fcImgError(this)" alt="" loading="lazy"><span class="fc-ph" hidden><span data-gal-label="gal_img_1">Image 1</span></span></button>
+            <button type="button" class="fc-thumb is-active" data-i="0" onclick="fcShow(0)" aria-label="Image 1"><img src="https://moduvilla.com/20ft-folding-expandable-house.jpg" onerror="fcImgError(this)" alt="" loading="lazy"><span class="fc-ph" hidden><span data-gal-label="gal_img_1">Image 1</span></span></button>
       <button type="button" class="fc-thumb" data-i="1" onclick="fcShow(1)" aria-label="Image 2"><img src="https://moduvilla.com/20ft-folding-expandable-house-1.jpg" onerror="fcImgError(this)" alt="" loading="lazy"><span class="fc-ph" hidden><span data-gal-label="gal_img_2">Image 2</span></span></button>
       <button type="button" class="fc-thumb" data-i="2" onclick="fcShow(2)" aria-label="Image 3"><img src="https://moduvilla.com/20ft-folding-expandable-house-2.jpg" onerror="fcImgError(this)" alt="" loading="lazy"><span class="fc-ph" hidden><span data-gal-label="gal_img_3">Image 3</span></span></button>
       <button type="button" class="fc-thumb" data-i="3" onclick="fcShow(3)" aria-label="Image 4"><img src="https://moduvilla.com/20ft-folding-expandable-house-3.jpg" onerror="fcImgError(this)" alt="" loading="lazy"><span class="fc-ph" hidden><span data-gal-label="gal_img_4">Image 4</span></span></button>
@@ -2231,6 +2330,54 @@ document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
 var obs=new MutationObserver(function(muts){var need=false;muts.forEach(function(m){if(m.addedNodes.length)need=true;});if(need){clearTimeout(window.__mvGuardT);window.__mvGuardT=setTimeout(function(){cleanCards(document);},50);}});
 if(document.body)obs.observe(document.body,{childList:true,subtree:true});
+})();
+</script>
+<script id="mv-layout-fix2-js">
+(function(){
+/* 4. Hide pure placeholder video cards: visible "coming soon" overlay and
+   no real <video> source and no image. Cards with real media are untouched,
+   whatever language the overlay text is in (structure-based check).
+   If a whole video section ends up empty, hide the section too so no
+   heading is left above a blank strip (only when the section contains
+   nothing else: no links, forms, images or videos). */
+function hidePlaceholders(){
+  var containers=[];
+  document.querySelectorAll('.vid-card').forEach(function(card){
+    var soon=card.querySelector('.vid-soon');
+    var hasMedia=card.querySelector('video[src],video source[src],img[src]:not([src=""])');
+    if(soon&&!soon.hidden&&!hasMedia){
+      card.style.setProperty('display','none','important');
+      var box=card.closest('.videos-scroll,.ws-vid-grid');
+      if(box&&containers.indexOf(box)<0)containers.push(box);
+    }
+  });
+  containers.forEach(function(box){
+    var visible=[].slice.call(box.querySelectorAll('.vid-card')).filter(function(c){return c.style.display!=='none';});
+    if(visible.length)return;
+    var sec=box.closest('section');
+    if(sec&&!sec.querySelector('a,form,input,video,img[src]:not([src=""])')){
+      sec.style.setProperty('display','none','important');
+    }else{
+      box.style.setProperty('display','none','important');
+    }
+  });
+}
+/* 5. Turn the edge fade off once a scroller reaches its end (or never
+   overflows), so the last card is never left faded. */
+function markScrollEnds(){
+  document.querySelectorAll('.models-scroll,.videos-scroll').forEach(function(el){
+    function check(){
+      var max=el.scrollWidth-el.clientWidth;
+      var atEnd=max<=4||Math.abs(el.scrollLeft)>=max-4;
+      el.classList.toggle('mv-scroll-end',atEnd);
+    }
+    el.addEventListener('scroll',check,{passive:true});
+    check();
+  });
+}
+function run(){hidePlaceholders();markScrollEnds();}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+window.addEventListener('load',markScrollEnds);
 })();
 </script>
 </body>
