@@ -44,15 +44,15 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Roller Blind 4Pro Max Electric — 2.0 m × 2.5 m",
+          "name": "Außenrollo 4Pro Max elektrisch — 2.0 m × 2.5 m",
           "item": "https://moduvilla.com/de/products/roller-blind-4pro-max-electric-2x2-5"
         }
       ]
     },
     {
       "@type": "Product",
-      "name": "Roller Blind 4Pro Max Electric — 2.0 m × 2.5 m",
-      "description": "Roller Blind 4Pro Max Electric, 2.0 m × 2.5 m (5.0 m²): flagship electric windproof roller blind, 45 mm tubular motor, WiFi smart-home module and wind/rain/light sensors included as standard. MOQ 1 set.",
+      "name": "Außenrollo 4Pro Max elektrisch — 2.0 m × 2.5 m",
+      "description": "Flaggschiff-Elektro-Außenrollo, winddicht, 2.0 m × 2.5 m — Rohrmotor 45 mm, WLAN-Smart-Home-Modul und Wind-/Regen-/Lichtsensoren serienmäßig, mit verstärkten Re",
       "brand": {
         "@type": "Brand",
         "name": "AluVilla"
@@ -780,12 +780,20 @@ font-size:14px;font-weight:600;text-decoration:none;transition:top .15s}
 .other-card img{width:100%;aspect-ratio:1/1!important;object-fit:contain!important;background:#FFFFFF}
 @media(max-width:1100px){
 .other-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4)))>.other-card:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6)))>.other-card:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
 .other-grid:has(>:nth-child(4)):not(:has(>:nth-child(5))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .other-grid:has(>:nth-child(2)):not(:has(>:nth-child(3))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .other-grid:has(>:nth-child(1)):not(:has(>:nth-child(2))){grid-template-columns:repeat(1,minmax(0,1fr))!important}
 }
 @media(max-width:640px){
 .other-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4)))>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 5px)}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6)))>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}
 .other-grid:has(>:nth-child(1)):not(:has(>:nth-child(2))){grid-template-columns:repeat(1,minmax(0,1fr))!important}
 }
 </style>

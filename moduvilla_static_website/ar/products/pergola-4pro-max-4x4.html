@@ -45,14 +45,14 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "AluVilla-4 Pro Max Pergola 4×4 m",
+          "name": "AluVilla-4 Pro Max برجولا 4×4 m",
           "item": "https://moduvilla.com/ar/products/pergola-4pro-max-4x4"
         }
       ]
     },
     {
       "@type": "Product",
-      "name": "AluVilla-4 Pro Max Pergola 4×4 m",
+      "name": "AluVilla-4 Pro Max برجولا 4×4 m",
       "image": [
         "https://moduvilla.com/product-aluvilla-motorized-smart-aluminum-pergola.jpg",
         "https://moduvilla.com/pergola-4pro-max-1.jpg",
@@ -60,7 +60,7 @@
         "https://moduvilla.com/pergola-4pro-max-3.jpg",
         "https://moduvilla.com/pergola-4pro-max-4.jpg"
       ],
-      "description": "Premium full-featured motorized pergola (LunaCity series) with louver-integrated LED and remote / App / smart-home control. Choose from 7 sizes and 4 RAL colors, with optional screen curtains and glass walls.",
+      "description": "4×4 m — برجولا كهربائية فاخرة كاملة المزايا (سلسلة LunaCity) مع إضاءة LED مدمجة في الشرائح وتحكم عن بعد / تطبيق / منزل ذكي. اختر من 7 مقاسات و4 ألوان RAL، مع ستائر شاشة",
       "brand": {
         "@type": "Brand",
         "name": "AluVilla"
@@ -800,12 +800,20 @@ font-size:14px;font-weight:600;text-decoration:none;transition:top .15s}
 .other-card img{width:100%;aspect-ratio:1/1!important;object-fit:contain!important;background:#FFFFFF}
 @media(max-width:1100px){
 .other-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4)))>.other-card:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6)))>.other-card:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
 .other-grid:has(>:nth-child(4)):not(:has(>:nth-child(5))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .other-grid:has(>:nth-child(2)):not(:has(>:nth-child(3))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .other-grid:has(>:nth-child(1)):not(:has(>:nth-child(2))){grid-template-columns:repeat(1,minmax(0,1fr))!important}
 }
 @media(max-width:640px){
 .other-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4)))>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 5px)}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6)))>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}
 .other-grid:has(>:nth-child(1)):not(:has(>:nth-child(2))){grid-template-columns:repeat(1,minmax(0,1fr))!important}
 }
 </style>
@@ -958,7 +966,7 @@ table th,table td{overflow-wrap:anywhere}
       </div>
       <div class="fc-slide" data-kind="video">
         <video controls preload="metadata" playsinline aria-label="AluVilla-4 Pro Max Pergola 4×4 m — فيديو" poster="https://moduvilla.com/product-aluvilla-motorized-smart-aluminum-pergola.jpg">
-          <source src="https://moduvilla.com/pergola-4pro-max-video.mp4" type="video/mp4" onerror="fcفيديوError(this)">
+          <source src="https://moduvilla.com/pergola-4pro-max-video.mp4" type="video/mp4" onerror="fcVideoError(this)">
         </video>
         <div class="fc-ph" hidden><span data-gal-label="gal_video">فيديو</span><span class="fc-ph-hint" data-gal-label="gal_video_hint">الفيديو سيتوفر قريبًا</span></div>
       </div>

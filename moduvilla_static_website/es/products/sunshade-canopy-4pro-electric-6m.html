@@ -44,15 +44,15 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Sunshade Canopy 4Pro Electric — 6.0 m",
+          "name": "Toldo retráctil 4Pro eléctrico — 6.0 m",
           "item": "https://moduvilla.com/es/products/sunshade-canopy-4pro-electric-6m"
         }
       ]
     },
     {
       "@type": "Product",
-      "name": "Sunshade Canopy 4Pro Electric — 6.0 m",
-      "description": "Sunshade Canopy 4Pro Electric, 6.0 m wide: wall-mounted retractable arm awning, 6063-T5 aluminium frame, built-in tubular motor, 433.92 MHz remote, optional WiFi smart-home module and sensors. MOQ 1 set.",
+      "name": "Toldo retráctil 4Pro eléctrico — 6.0 m",
+      "description": "Toldo de brazos retráctiles para pared, de 6.0 m de ancho — estructura de aluminio 6063-T5 con motor tubular integrado, mando a distancia y mejoras opcionales d",
       "brand": {
         "@type": "Brand",
         "name": "AluVilla"
@@ -779,12 +779,20 @@ font-size:14px;font-weight:600;text-decoration:none;transition:top .15s}
 .other-card img{width:100%;aspect-ratio:1/1!important;object-fit:contain!important;background:#FFFFFF}
 @media(max-width:1100px){
 .other-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4)))>.other-card:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6)))>.other-card:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
 .other-grid:has(>:nth-child(4)):not(:has(>:nth-child(5))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .other-grid:has(>:nth-child(2)):not(:has(>:nth-child(3))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .other-grid:has(>:nth-child(1)):not(:has(>:nth-child(2))){grid-template-columns:repeat(1,minmax(0,1fr))!important}
 }
 @media(max-width:640px){
 .other-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4)))>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 5px)}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6)))>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}
 .other-grid:has(>:nth-child(1)):not(:has(>:nth-child(2))){grid-template-columns:repeat(1,minmax(0,1fr))!important}
 }
 </style>
@@ -937,7 +945,7 @@ table th,table td{overflow-wrap:anywhere}
       </div>
       <div class="fc-slide" data-kind="video">
         <video controls preload="metadata" playsinline aria-label="Sunshade Canopy 4Pro Electric — 6.0 m — Vídeo" poster="https://moduvilla.com/sunshade-canopy-4pro-electric-6m-hero.jpg">
-          <source src="https://moduvilla.com/sunshade-canopy-4pro-electric-6m-video.mp4" type="video/mp4" onerror="fcVídeoError(this)">
+          <source src="https://moduvilla.com/sunshade-canopy-4pro-electric-6m-video.mp4" type="video/mp4" onerror="fcVideoError(this)">
         </video>
         <div class="fc-ph" hidden><span data-gal-label="gal_video">Vídeo</span><span class="fc-ph-hint" data-gal-label="gal_video_hint">Vídeo próximamente</span></div>
       </div>

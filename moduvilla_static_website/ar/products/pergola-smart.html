@@ -45,14 +45,14 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "AluVilla-Smart Pergola",
+          "name": "برجولا AluVilla الذكية",
           "item": "https://moduvilla.com/ar/products/pergola-smart"
         }
       ]
     },
     {
       "@type": "Product",
-      "name": "AluVilla-Smart Pergola",
+      "name": "برجولا AluVilla الذكية",
       "image": [
         "https://moduvilla.com/product-aluvilla-custom-luxury-outdoor-pergola-system.jpg",
         "https://moduvilla.com/pergola-smart-1.jpg",
@@ -60,7 +60,7 @@
         "https://moduvilla.com/pergola-smart-3.jpg",
         "https://moduvilla.com/pergola-smart-4.jpg"
       ],
-      "description": "Smart aluminum pergola with motorized louvers, customizable sizing, optional accessories, and 20–35 days lead time.",
+      "description": "برجولا ألومنيوم ذكية بتشغيل كهربائي للشرائح ومقاسات قابلة للتخصيص لتوفير ظل وراحة سهلة في الهواء الطلق.",
       "brand": {
         "@type": "Brand",
         "name": "AluVilla"
@@ -784,12 +784,20 @@ font-size:14px;font-weight:600;text-decoration:none;transition:top .15s}
 .other-card img{width:100%;aspect-ratio:1/1!important;object-fit:contain!important;background:#FFFFFF}
 @media(max-width:1100px){
 .other-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4)))>.other-card:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6)))>.other-card:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
 .other-grid:has(>:nth-child(4)):not(:has(>:nth-child(5))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .other-grid:has(>:nth-child(2)):not(:has(>:nth-child(3))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .other-grid:has(>:nth-child(1)):not(:has(>:nth-child(2))){grid-template-columns:repeat(1,minmax(0,1fr))!important}
 }
 @media(max-width:640px){
 .other-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4)))>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 5px)}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6)))>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}
 .other-grid:has(>:nth-child(1)):not(:has(>:nth-child(2))){grid-template-columns:repeat(1,minmax(0,1fr))!important}
 }
 </style>
@@ -942,7 +950,7 @@ table th,table td{overflow-wrap:anywhere}
       </div>
       <div class="fc-slide" data-kind="video">
         <video controls preload="metadata" playsinline aria-label="AluVilla-Smart Pergola — فيديو" poster="https://moduvilla.com/product-aluvilla-custom-luxury-outdoor-pergola-system.jpg">
-          <source src="https://moduvilla.com/pergola-smart-video.mp4" type="video/mp4" onerror="fcفيديوError(this)">
+          <source src="https://moduvilla.com/pergola-smart-video.mp4" type="video/mp4" onerror="fcVideoError(this)">
         </video>
         <div class="fc-ph" hidden><span data-gal-label="gal_video">فيديو</span><span class="fc-ph-hint" data-gal-label="gal_video_hint">الفيديو سيتوفر قريبًا</span></div>
       </div>

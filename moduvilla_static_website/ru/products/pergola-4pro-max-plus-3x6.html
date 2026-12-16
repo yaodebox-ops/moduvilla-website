@@ -45,21 +45,21 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "AluVilla-4 Pro Max+ Pergola 3×6 m",
+          "name": "AluVilla-4 Pro Max+ Пергола 3×6 m",
           "item": "https://moduvilla.com/ru/products/pergola-4pro-max-plus-3x6"
         }
       ]
     },
     {
       "@type": "Product",
-      "name": "AluVilla-4 Pro Max+ Pergola 3×6 m",
+      "name": "AluVilla-4 Pro Max+ Пергола 3×6 m",
       "image": [
         "https://moduvilla.com/pergola-4pro-max-plus-1.jpg",
         "https://moduvilla.com/pergola-4pro-max-plus-2.jpg",
         "https://moduvilla.com/pergola-4pro-max-plus-3.jpg",
         "https://moduvilla.com/pergola-4pro-max-plus-4.jpg"
       ],
-      "description": "Starry Sky flagship of the 4 Pro Max line — premium motorized louvered roof with a starry-sky LED ceiling and louver-integrated lighting. Remote / App / smart-home control, 4 RAL colors, optional screen curtains and glass walls.",
+      "description": "3×6 m — Флагман «Звёздное небо» линейки 4 Pro Max — премиальная моторизованная ламельная крыша с LED-потолком «звёздное небо» и подсветкой в ламелях. Управление с пульт",
       "brand": {
         "@type": "Brand",
         "name": "AluVilla"
@@ -813,12 +813,20 @@ font-size:14px;font-weight:600;text-decoration:none;transition:top .15s}
 .other-card img{width:100%;aspect-ratio:1/1!important;object-fit:contain!important;background:#FFFFFF}
 @media(max-width:1100px){
 .other-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4)))>.other-card:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6)))>.other-card:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
 .other-grid:has(>:nth-child(4)):not(:has(>:nth-child(5))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .other-grid:has(>:nth-child(2)):not(:has(>:nth-child(3))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .other-grid:has(>:nth-child(1)):not(:has(>:nth-child(2))){grid-template-columns:repeat(1,minmax(0,1fr))!important}
 }
 @media(max-width:640px){
 .other-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4)))>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 5px)}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6)))>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}
 .other-grid:has(>:nth-child(1)):not(:has(>:nth-child(2))){grid-template-columns:repeat(1,minmax(0,1fr))!important}
 }
 </style>
@@ -971,7 +979,7 @@ table th,table td{overflow-wrap:anywhere}
       </div>
       <div class="fc-slide" data-kind="video">
         <video controls preload="metadata" playsinline aria-label="AluVilla-4 Pro Max+ Pergola 3×6 m — Видео" poster="https://moduvilla.com/pergola-4pro-max-plus-1.jpg">
-          <source src="https://moduvilla.com/pergola-4pro-max-plus-video.mp4" type="video/mp4" onerror="fcВидеоError(this)">
+          <source src="https://moduvilla.com/pergola-4pro-max-plus-video.mp4" type="video/mp4" onerror="fcVideoError(this)">
         </video>
         <div class="fc-ph" hidden><span data-gal-label="gal_video">Видео</span><span class="fc-ph-hint" data-gal-label="gal_video_hint">Видео скоро появится</span></div>
       </div>

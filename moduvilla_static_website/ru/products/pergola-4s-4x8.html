@@ -45,14 +45,14 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "AluVilla-4S Pergola 4×8 m",
+          "name": "AluVilla-4S Пергола 4×8 m",
           "item": "https://moduvilla.com/ru/products/pergola-4s-4x8"
         }
       ]
     },
     {
       "@type": "Product",
-      "name": "AluVilla-4S Pergola 4×8 m",
+      "name": "AluVilla-4S Пергола 4×8 m",
       "image": [
         "https://moduvilla.com/product-aluvilla-custom-luxury-outdoor-pergola-system.jpg",
         "https://moduvilla.com/pergola-4s-1.jpg",
@@ -60,7 +60,7 @@
         "https://moduvilla.com/pergola-4s-3.jpg",
         "https://moduvilla.com/pergola-4s-4.jpg"
       ],
-      "description": "Custom-design high-end smart aluminum pergola — custom height, depth and width, custom colors and custom screen / glass wall design. Remote / App / smart-home control with integrated dimmable LED.",
+      "description": "4×8 m — Высококлассная умная алюминиевая пергола по индивидуальному проекту — высота, глубина и ширина под заказ, цвета под заказ и индивидуальный дизайн штор и стеклян",
       "brand": {
         "@type": "Brand",
         "name": "AluVilla"
@@ -813,12 +813,20 @@ font-size:14px;font-weight:600;text-decoration:none;transition:top .15s}
 .other-card img{width:100%;aspect-ratio:1/1!important;object-fit:contain!important;background:#FFFFFF}
 @media(max-width:1100px){
 .other-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4)))>.other-card:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6)))>.other-card:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
 .other-grid:has(>:nth-child(4)):not(:has(>:nth-child(5))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .other-grid:has(>:nth-child(2)):not(:has(>:nth-child(3))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .other-grid:has(>:nth-child(1)):not(:has(>:nth-child(2))){grid-template-columns:repeat(1,minmax(0,1fr))!important}
 }
 @media(max-width:640px){
 .other-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4)))>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 5px)}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6)))>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}
 .other-grid:has(>:nth-child(1)):not(:has(>:nth-child(2))){grid-template-columns:repeat(1,minmax(0,1fr))!important}
 }
 </style>
@@ -971,7 +979,7 @@ table th,table td{overflow-wrap:anywhere}
       </div>
       <div class="fc-slide" data-kind="video">
         <video controls preload="metadata" playsinline aria-label="AluVilla-4S Pergola 4×8 m — Видео" poster="https://moduvilla.com/product-aluvilla-custom-luxury-outdoor-pergola-system.jpg">
-          <source src="https://moduvilla.com/pergola-4s-video.mp4" type="video/mp4" onerror="fcВидеоError(this)">
+          <source src="https://moduvilla.com/pergola-4s-video.mp4" type="video/mp4" onerror="fcVideoError(this)">
         </video>
         <div class="fc-ph" hidden><span data-gal-label="gal_video">Видео</span><span class="fc-ph-hint" data-gal-label="gal_video_hint">Видео скоро появится</span></div>
       </div>

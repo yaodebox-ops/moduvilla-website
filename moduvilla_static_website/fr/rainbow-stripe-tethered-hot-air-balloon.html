@@ -299,7 +299,7 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
 @media(prefers-reduced-motion:reduce){#mv-back-top{transition:none}}
 </style>
 <!-- VidéoObject: rainbow-stripe-tethered-hot-air-balloon-video.mp4 (video fix 2026-12-08) -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Rainbow Stripe Tethered Passenger Hot Air Balloon (AX-7T Scenic)", "description": "Video of the Rainbow Stripe Tethered Passenger Hot Air Balloon (AX-7T Scenic).", "contentUrl": "https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon-video.mp4", "uploadDate": "2026-12-07T15:06:18Z", "thumbnailUrl": "https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon-1.jpg", "duration": "PT33S"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Montgolfière Captive Rayures Arc-en-Ciel Passagers (AX-7T)", "description": "Montgolfière captive à rayures verticales arc-en-ciel (AX-7T, ~2 200 m³, ~18 m diam., ~21 m hauteur) charge 450 kg pour 4–6 passagers + 1 opérateur, enveloppe ripstop anti-UV, câbles et ancrages dédiés, altitude captive 30–50 m.", "contentUrl": "https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon-video.mp4", "uploadDate": "2026-12-07T15:06:18Z", "thumbnailUrl": "https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon-1.jpg", "duration": "PT33S"}</script>
 <style id="mv-display-uniform-2026-12-13">
 /* Uniform display slots: product always fully visible, never cropped/stretched. */
 .hero.lh-hero{height:clamp(400px,52vh,560px)}
@@ -715,12 +715,20 @@ font-size:14px;font-weight:600;text-decoration:none;transition:top .15s}
 .other-card img{width:100%;aspect-ratio:1/1!important;object-fit:contain!important;background:#FFFFFF}
 @media(max-width:1100px){
 .other-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4)))>.other-card:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6)))>.other-card:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
 .other-grid:has(>:nth-child(4)):not(:has(>:nth-child(5))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .other-grid:has(>:nth-child(2)):not(:has(>:nth-child(3))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .other-grid:has(>:nth-child(1)):not(:has(>:nth-child(2))){grid-template-columns:repeat(1,minmax(0,1fr))!important}
 }
 @media(max-width:640px){
 .other-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4)))>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 5px)}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6)))>.other-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}
 .other-grid:has(>:nth-child(1)):not(:has(>:nth-child(2))){grid-template-columns:repeat(1,minmax(0,1fr))!important}
 }
 </style>
@@ -878,7 +886,7 @@ table th,table td{overflow-wrap:anywhere}
       </div>
       <div class="fc-slide" data-kind="video">
         <video controls preload="metadata" playsinline aria-label="Montgolfière Captive Rayures Arc-en-Ciel Passagers (AX-7T) — Vidéo" poster="https://moduvilla.com/balloon-tethered-scenic.jpg">
-          <source src="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon-video.mp4" type="video/mp4" onerror="fcVidéoError(this)">
+          <source src="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon-video.mp4" type="video/mp4" onerror="fcVideoError(this)">
         </video>
         <div class="fc-ph" hidden><span data-gal-label="gal_video">Vidéo</span><span class="fc-ph-hint" data-gal-label="gal_video_hint">Vidéo bientôt disponible</span></div>
       </div>
