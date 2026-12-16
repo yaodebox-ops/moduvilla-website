@@ -940,8 +940,29 @@ background:#12263F;color:#FFFFFF;padding:10px 16px;border-radius:0 0 10px 10px;
 font-size:14px;font-weight:600;text-decoration:none;transition:top .15s}
 #mv-skip-link:focus{top:0;color:#FFFFFF}
 </style>
+<style id="mv-misc-overflow-a11y">
+@media (max-width:640px){
+table{max-width:100%}
+.cfg-scroll,.tbl-wrap{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
+table th,table td{overflow-wrap:anywhere}
+.spec-table td{padding:8px}
+.cfg-compare,.comp-tbl{min-width:0!important}
+.cfg-compare th,.cfg-compare td,.comp-tbl th,.comp-tbl td{white-space:normal}
+.cfg-compare th:first-child,.cfg-compare td:first-child{min-width:0}
+.form-box,.inq-box{max-width:100%;box-sizing:border-box;padding:20px 16px}
+.fg{grid-template-columns:minmax(0,1fr)!important}
+.f{min-width:0}
+.f input,.f select,.f textarea,form input:not([type=checkbox]):not([type=radio]):not([type=submit]):not([type=button]):not([type=hidden]),form select,form textarea{width:100%;max-width:100%;min-width:0;box-sizing:border-box}
+.mv-footbrand,.mv-footicons{max-width:100%;box-sizing:border-box;min-width:0}
+.mv-footbrand-logos{flex-wrap:wrap;max-width:100%}
+.mv-footbrand-logos a{flex:0 1 auto;min-width:0;max-width:100%;box-sizing:border-box}
+.mv-footlogo{max-width:100%}
+.mv-wechat-pop{left:auto;inset-inline-end:-8px;width:min(196px,calc(100vw - 32px));transform:translateY(4px)}
+.mv-wechat-wrap:hover .mv-wechat-pop,.mv-wechat-wrap:focus-within .mv-wechat-pop,.mv-wechat-wrap.open .mv-wechat-pop{transform:translateY(0)}
+}
+</style>
 </head>
-<body id="top"><a id="mv-skip-link" href="#mv-main">Zum Inhalt springen</a>
+<body id="top"><a id="mv-skip-link" href="#main-content">Zum Inhalt springen</a>
 <noscript><div style="padding:16px;background:#FFFFFF;color:#1F2937;text-align:center;font-size:14px"><strong>Modulare Häuser, Fertigteil-Villen &amp; Outdoor-Lösungen | ModuVilla</strong><br>Kontakt: dasleben@moduvilla.com | +86 185 6179 0765. <a href="https://moduvilla.com/" hreflang="en" onclick="try{localStorage.setItem('moduvilla_lang','en')}catch(e){}">English</a></div></noscript>
 
 <!-- 顶部通栏 -->
@@ -989,7 +1010,7 @@ font-size:14px;font-weight:600;text-decoration:none;transition:top .15s}
   <a href="#top" onclick="closeMobile()" style="font-size:16px;color:#D1D5DB" data-i="mobile_close">✕ Schließen</a>
 </nav>
 
-<main id="main-content">
+<main id="main-content" tabindex="-1">
   <!-- 首屏轮播图 -->
   <section class="hero" aria-label="Brand Featured Carousel">
     <div class="hero-slider" id="heroSlider">
@@ -2535,7 +2556,7 @@ function openBlogReader(blogKey) {
   m.textContent = langData.meta;
   
   var img = document.createElement("img");
-  img.src = langData.img;
+  if(langData.img)img.src = langData.img;
   img.alt = langData.title;
   img.loading = "lazy";
   img.decoding = "async";
@@ -2641,7 +2662,7 @@ function renderProducts(){
     d.setAttribute("aria-label",prodTitle(p)+" — view details");
     var meta=p.meta.map(pairText).join(" | ");
     var img=document.createElement("img");
-    img.src=p.img;
+    if(p.img)img.src=p.img;
     img.alt=prodTitle(p)+" - Prefabricated Manufacturer Supply";
     img.loading="lazy";
     img.decoding="async";
@@ -2713,7 +2734,7 @@ function setLang(l,opts){
   var m=G("modal");if(m&&m.classList.contains("open")&&m.dataset.currentId)updateModalContent(m.dataset.currentId);var ld=G("langDrop");if(ld)ld.classList.remove("open");try{localStorage.setItem("moduvilla_lang",l)}catch(e){}try{var u=new URL(location.href);if(l==="en"){u.searchParams.delete("lang")}else{u.searchParams.delete("lang")}history.replaceState(null,"",u.pathname+u.search+u.hash)}catch(e){}if(!opts.skip) requestAnimationFrame(function(){window.scrollTo(0,y)})
  /* wa-synclang 2026-11-26: hero height changed with the language; recompute the WA-button threshold now, no scroll needed */ if(window.syncWa)window.syncWa();}
 
-function updateModalContent(id){var p=PRODUCTS.find(function(x){return x.id===id});if(!p)return;var t=G("mTitle");if(t)t.textContent=prodTitle(p);var img=G("mImg");if(img){img.style.display="block";img.onerror=function(){this.onerror=null;this.style.display="none";this.setAttribute("aria-hidden","true")};img.src=p.img;img.alt=prodTitle(p)}renderSpecs(id);var msg=mvFT("hello_yaodeniguan")+"\n\nI am interested in:\n\nProduct: "+prodTitle(p)+"\n\nPlease send me: 1. Specifications 2. Sizes 3. Photos/Videos 4. FOB/CIF quotation 5. Shipping info\n\nSent from YAODENIGUAN website.";var wa=G("modalWhatsApp");if(wa)wa.href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);var em=G("modalEmail");if(em)em.href="mailto:"+EMAIL+"?subject="+encodeURIComponent(mvFT("subj_product")+prodTitle(p))+"&body="+encodeURIComponent(msg)}
+function updateModalContent(id){var p=PRODUCTS.find(function(x){return x.id===id});if(!p)return;var t=G("mTitle");if(t)t.textContent=prodTitle(p);var img=G("mImg");if(img){img.style.display="block";img.onerror=function(){this.onerror=null;this.style.display="none";this.setAttribute("aria-hidden","true")};if(p.img)img.src=p.img;img.alt=prodTitle(p)}renderSpecs(id);var msg=mvFT("hello_yaodeniguan")+"\n\nI am interested in:\n\nProduct: "+prodTitle(p)+"\n\nPlease send me: 1. Specifications 2. Sizes 3. Photos/Videos 4. FOB/CIF quotation 5. Shipping info\n\nSent from YAODENIGUAN website.";var wa=G("modalWhatsApp");if(wa)wa.href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);var em=G("modalEmail");if(em)em.href="mailto:"+EMAIL+"?subject="+encodeURIComponent(mvFT("subj_product")+prodTitle(p))+"&body="+encodeURIComponent(msg)}
 function openModal(id){var m=G("modal");if(!m)return;if(!m.classList.contains("open")){lastFocus=document.activeElement;curProd=id;m.dataset.currentId=id;m.classList.add("open");document.body.style.overflow="hidden";updateModalContent(id);var b=m.querySelector(".mhead button");if(b)b.focus()}else{curProd=id;m.dataset.currentId=id;updateModalContent(id)}}
 function closeModal(){var m=G("modal");if(!m||!m.classList.contains("open"))return;m.classList.remove("open");var mm=G("mobileMenu");if(!mm||!mm.classList.contains("open"))document.body.style.overflow="";if(lastFocus){try{lastFocus.focus()}catch(e){}lastFocus=null}curProd=""}
 
