@@ -1936,5 +1936,67 @@ var obs=new MutationObserver(function(muts){
 if(document.body)obs.observe(document.body,{childList:true,subtree:true});
 })();
 </script>
+<style id="mv-hero-rtl-mobile-fix-css">
+/* mv-hero-rtl-mobile-fix-2026-12-16
+   Banner images are composed product-right / light text-zone-left.
+   RTL pages mirrored the gradient+text to the right but not the image,
+   so the opaque cream mask sat on the product. Fix: mirror the banner
+   image in RTL (product moves left, text zone right), shorten the mask
+   so it is fully transparent before the product, cap text width.
+   Mobile: cover crop showed only ~33-39% of image width (RTL: the empty
+   text zone, product 0% visible). Fix: vertical mask (text top, product
+   bottom), object-position centred on the product, slightly shorter hero. */
+[dir="rtl"] .lh-slide img:not(.lh-bg),
+[dir="rtl"] .hero-slide .hero-bg-img,
+[dir="rtl"] .kh-bg{transform:scaleX(-1)!important;
+  /* object-position picks the source window before the flip, so it stays
+     "right" (product side) exactly like LTR; the flip mirrors it on screen */
+  object-position:right center!important}
+.lh-shade,.kh-shade,.hero-ov,section.hero:has(>.hero-slider) .hero-ov{
+  background:linear-gradient(90deg,rgba(251,249,244,.97) 0%,rgba(246,244,239,.95) 26%,rgba(246,244,239,.5) 40%,rgba(246,244,239,0) 52%)!important}
+[dir="rtl"] .lh-shade,[dir="rtl"] .kh-shade,[dir="rtl"] .hero-ov,
+[dir="rtl"] section.hero:has(>.hero-slider) .hero-ov{
+  background:linear-gradient(270deg,rgba(251,249,244,.97) 0%,rgba(246,244,239,.95) 26%,rgba(246,244,239,.5) 40%,rgba(246,244,239,0) 52%)!important}
+.svc-hero::before{
+  background:linear-gradient(90deg,rgba(251,249,244,.97) 0%,rgba(246,244,239,.95) 26%,rgba(246,244,239,.5) 40%,rgba(246,244,239,0) 52%)!important}
+[dir="rtl"] .svc-hero::before{
+  background:linear-gradient(270deg,rgba(251,249,244,.97) 0%,rgba(246,244,239,.95) 26%,rgba(246,244,239,.5) 40%,rgba(246,244,239,0) 52%)!important}
+.lh-ov>*,.hero-ov>*,
+section.hero>.hero-brand,section.hero>h1,section.hero>.hero-sub,
+section.hero>.hero-cta,section.hero>.mv-hero-points,
+.svc-hero>*{max-width:min(560px,42vw)!important}
+.lh-ov h1,.lh-ov h2,.hero-ov h1,.hero-ov h2,.lh-ov .hero-sub,.hero-ov .hero-sub,
+.svc-hero h1,.svc-hero .svc-sub{max-width:min(560px,42vw)!important}
+.lh-ov .hero-cta,.hero-ov .hero-cta{flex-wrap:wrap!important}
+.hero-prod .hero-media img{object-position:center center!important}
+@media(max-width:820px){
+  .hero.lh-hero,section.hero:has(>.hero-slider),.kh-hero{
+    height:clamp(500px,62vh,560px)!important;min-height:500px!important}
+  .lh-shade,.kh-shade,.hero-ov,.svc-hero::before,
+  section.hero:has(>.hero-slider) .hero-ov,
+  [dir="rtl"] .lh-shade,[dir="rtl"] .kh-shade,[dir="rtl"] .hero-ov,
+  [dir="rtl"] section.hero:has(>.hero-slider) .hero-ov,
+  [dir="rtl"] .svc-hero::before{
+    background:linear-gradient(180deg,rgba(251,249,244,.97) 0%,rgba(246,244,239,.94) 34%,rgba(246,244,239,.55) 52%,rgba(246,244,239,0) 68%)!important}
+  .lh-slide img:not(.lh-bg),.hero-slide .hero-bg-img,.kh-bg,
+  section.hero:has(>.hero-slider) .hero-bg-img{
+    object-position:84% center!important}
+  [dir="rtl"] .lh-slide img:not(.lh-bg),
+  [dir="rtl"] .hero-slide .hero-bg-img,[dir="rtl"] .kh-bg,
+  [dir="rtl"] section.hero:has(>.hero-slider) .hero-bg-img{
+    object-position:84% center!important}
+  .lh-ov>*,.hero-ov>*,
+  section.hero>.hero-brand,section.hero>h1,section.hero>.hero-sub,
+  section.hero>.hero-cta,section.hero>.mv-hero-points,
+  .svc-hero>*{max-width:100%!important}
+  .lh-ov h1,.lh-ov h2,.hero-ov h1,.hero-ov h2,.lh-ov .hero-sub,.hero-ov .hero-sub,
+  .svc-hero h1,.svc-hero .svc-sub{max-width:100%!important}
+  .lh-ov{justify-content:flex-start!important;padding:26px 20px 58px!important}
+  section.hero .hero-ov{justify-content:flex-start!important;padding-top:26px!important}
+  section.hero:has(>.hero-slider) .hero-ov{
+    justify-content:flex-start!important;padding:26px 20px 150px!important}
+  .svc-hero{background-position:center center!important}
+}
+</style>
 </body>
 </html>
