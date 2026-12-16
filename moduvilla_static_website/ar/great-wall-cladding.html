@@ -1543,7 +1543,7 @@ function cleanHero(){
     var dots=[].slice.call(sec.querySelectorAll('.lh-dot'));
     dots.slice(left.length).forEach(function(d){d.remove();});
     if(left.length<=1){sec.querySelectorAll('.lh-arrow,.lh-dots').forEach(function(e){e.style.display='none';});}
-    if(changed&&left.length>1){
+    if(changed){/*mv-hero-guard-timer-fix*/
       var clone=sec.cloneNode(true);sec.replaceWith(clone);
       var sl=[].slice.call(clone.querySelectorAll('.lh-slide')),dt=[].slice.call(clone.querySelectorAll('.lh-dot')),cur=0;
       function show(i){cur=((i%sl.length)+sl.length)%sl.length;sl.forEach(function(s,k){s.classList.toggle('is-active',k===cur);});dt.forEach(function(d,k){d.classList.toggle('is-active',k===cur);});}
@@ -1551,7 +1551,7 @@ function cleanHero(){
       if(prev)prev.addEventListener('click',function(){show(cur-1);});
       if(next)next.addEventListener('click',function(){show(cur+1);});
       dt.forEach(function(d,k){d.addEventListener('click',function(){show(k);});});
-      setInterval(function(){show(cur+1);},5000);
+      if(sl.length>1)setInterval(function(){show(cur+1);},5000);
     }
   });
   // single-image heroes with no img left: light background
