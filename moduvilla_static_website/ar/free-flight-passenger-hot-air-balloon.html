@@ -802,6 +802,20 @@ table th,table td{overflow-wrap:anywhere}
 .mv-wechat-wrap:hover .mv-wechat-pop,.mv-wechat-wrap:focus-within .mv-wechat-pop,.mv-wechat-wrap.open .mv-wechat-pop{transform:translateY(0)}
 }
 </style>
+<style id="mv-other-2x5-2026-12-16">
+/* Other: 2 rows x 5 cols (max 10 cards); Pairs: same card width, one row */
+.other-grid,.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))),.other-grid:has(>:nth-child(4)):not(:has(>:nth-child(5))),.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))),.other-grid:has(>:nth-child(2)):not(:has(>:nth-child(3))),.other-grid:has(>:nth-child(1)):not(:has(>:nth-child(2))){grid-template-columns:repeat(5,minmax(0,1fr))!important}
+#otherGrid:has(>:nth-child(6)):not(:has(>:nth-child(7))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.other-grid>.other-card:last-child:nth-child(odd){grid-column:auto!important;justify-self:stretch!important;width:auto!important}
+@media(max-width:1100px){
+.other-grid,.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))),.other-grid:has(>:nth-child(4)):not(:has(>:nth-child(5))),.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))),.other-grid:has(>:nth-child(2)):not(:has(>:nth-child(3))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+#otherGrid:has(>:nth-child(6)):not(:has(>:nth-child(7))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media(max-width:640px){
+.other-grid,.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))),.other-grid:has(>:nth-child(4)):not(:has(>:nth-child(5))),.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))),.other-grid:has(>:nth-child(2)):not(:has(>:nth-child(3))),#otherGrid:has(>:nth-child(6)):not(:has(>:nth-child(7))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4)))>.other-card:last-child:nth-child(odd),.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6)))>.other-card:last-child:nth-child(odd){grid-column:1/-1!important;justify-self:center!important;width:calc(50% - 5px)!important}
+}
+</style>
 </head>
 <body id="top"><a id="mv-skip-link" href="#mv-main">تخطَّ إلى المحتوى</a>
 <div class="topbar">
@@ -1165,7 +1179,7 @@ function renderProduct(){
   G("prodEmailBtn").href="mailto:"+EMAIL+"?subject="+encodeURIComponent(mvFT("subj_inquiry")+title)+"&body="+encodeURIComponent(msg);
 
   var og=G("otherGrid");og.replaceChildren();
-  OTHERS.forEach(function(o){
+  OTHERS.slice(0,10).forEach(function(o){
     var ot=o.name[curLang]||o.name.en;
     var a=document.createElement("a");a.className="other-card";a.href=getUrlWithLang("https://moduvilla.com/"+o.slug);
     a.onclick=function(ev){return goPage(ev,"https://moduvilla.com/"+o.slug)};
