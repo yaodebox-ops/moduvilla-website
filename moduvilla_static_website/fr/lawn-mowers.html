@@ -923,6 +923,16 @@ table th,table td{overflow-wrap:anywhere}
     <div class="lh-slide"><img class="lh-bg" src="https://moduvilla.com/lawn-mower-ml608-90-1c-hero.jpg" alt="Tondeuse à gazon sur chenilles télécommandée ML608-90-1C" loading="lazy" decoding="async" width="1600" height="900"><img src="https://moduvilla.com/lawn-mower-ml608-90-1c-hero.jpg" alt="Tondeuse à gazon sur chenilles télécommandée ML608-90-1C" decoding="async" width="1600" height="900" onerror="lhImgError(this)" loading="lazy"><span class="lh-ph" hidden>Image 5</span><div class="lh-shade" aria-hidden="true"></div><div class="lh-ov"><div class="hero-brand" data-i="slide5_brand">MODUVILLA — Tondeuses</div><h2 data-i="slide5_title">Tondeuse à gazon sur chenilles télécommandée ML608-90-1C</h2><p class="hero-sub" data-i="slide5_sub">90 cm · 608 cc · 22 Ps | Démarrage électrique | Sur chenilles | Rupture de stock</p><div class="mv-hero-points">◆ OEM/ODM&ensp;◆ Direct usine&ensp;◆ Expédition mondiale</div><div class="hero-cta"><a class="d" href="https://moduvilla.com/fr/machinery/lawn-mower-ml608-90-1c" data-i="slide5_cta">Voir Tondeuse à gazon sur chenilles télécommandée ML608-90-1C →</a><a class="l" href="https://wa.me/8618561790765" data-i="whatsapp_us">WHATSAPP</a></div></div></div>
     <div class="lh-slide"><img class="lh-bg" src="https://moduvilla.com/lawn-mower-snow-plow-hero.jpg" alt="Accessoire chasse-neige pour tondeuse à gazon télécommandée" loading="lazy" decoding="async" width="1600" height="900"><img src="https://moduvilla.com/lawn-mower-snow-plow-hero.jpg" alt="Accessoire chasse-neige pour tondeuse à gazon télécommandée" decoding="async" width="1600" height="900" onerror="lhImgError(this)" loading="lazy"><span class="lh-ph" hidden>Image 6</span><div class="lh-shade" aria-hidden="true"></div><div class="lh-ov"><div class="hero-brand" data-i="slide6_brand">MODUVILLA — Tondeuses</div><h2 data-i="slide6_title">Accessoire chasse-neige pour tondeuse à gazon télécommandée</h2><p class="hero-sub" data-i="slide6_sub">Accessoire chasse-neige · Pour tondeuses sur chenilles et à roues</p><div class="mv-hero-points">◆ OEM/ODM&ensp;◆ Direct usine&ensp;◆ Expédition mondiale</div><div class="hero-cta"><a class="d" href="https://moduvilla.com/fr/machinery/lawn-mower-snow-plow" data-i="slide6_cta">Voir Accessoire chasse-neige pour tondeuse à gazon télécommandée →</a><a class="l" href="https://wa.me/8618561790765" data-i="whatsapp_us">WHATSAPP</a></div></div></div>
   </div>
+    <button type="button" class="lh-arrow lh-prev" aria-label="Previous image">❮</button>
+  <button type="button" class="lh-arrow lh-next" aria-label="Next image">❯</button>
+  <div class="lh-dots" role="group" aria-label="Choose image">
+      <button type="button" class="lh-dot is-active" aria-label="Image 1" aria-current="true"></button>
+      <button type="button" class="lh-dot" aria-label="Image 2"></button>
+      <button type="button" class="lh-dot" aria-label="Image 3"></button>
+      <button type="button" class="lh-dot" aria-label="Image 4"></button>
+      <button type="button" class="lh-dot" aria-label="Image 5"></button>
+      <button type="button" class="lh-dot" aria-label="Image 6"></button>
+  </div>
 </section>
 <section id="products" class="sec gray">
   <div class="head">
@@ -1271,9 +1281,9 @@ function lhImgError(img){
     cur=((i%total)+total)%total;
     for(var k=0;k<total;k++){
       slides[k].classList.toggle('is-active',k===cur);
-      dots[k].classList.toggle('is-active',k===cur);
-      if(k===cur)dots[k].setAttribute('aria-current','true');
-      else dots[k].removeAttribute('aria-current');
+      if(dots[k])dots[k].classList.toggle('is-active',k===cur);
+      if(k===cur&&dots[k])dots[k].setAttribute('aria-current','true');
+      else if(dots[k])dots[k].removeAttribute('aria-current');
     }
   }
   function go(i){show(i);start();}
