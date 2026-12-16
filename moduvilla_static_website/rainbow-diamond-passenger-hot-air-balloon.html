@@ -822,6 +822,13 @@ table th,table td{overflow-wrap:anywhere}
 .other-sec .other-grid>.other-card:last-child:nth-child(odd){grid-column:1/-1!important;justify-self:center!important;width:calc(50% - 5px)!important}
 }
 </style>
+<style id="mv-other-pairs-width-2026-12-16">
+/* Other/Pairs one container width sitewide, independent of template
+   ancestor padding (prod-sec 1189px vs nested .sec 1104px at 1440). */
+.other-sec{width:min(1440px,88vw)!important;max-width:1440px!important;margin-left:calc(50% - min(720px,44vw))!important;margin-right:0!important;box-sizing:border-box}
+.other-sec>h3,.other-sec>.pairs-sub,.other-sec #otherGrid,.other-sec #pairsGrid{width:100%!important;max-width:none!important;margin-inline:0!important;box-sizing:border-box}
+[dir="rtl"] .other-sec,.other-sec:dir(rtl){margin-left:0!important;margin-right:calc(50% - min(720px,44vw))!important}
+</style>
 </head>
 <body id="top"><a id="mv-skip-link" href="#mv-main">Skip to content</a>
 <div class="topbar">
