@@ -817,18 +817,25 @@ table th,table td{overflow-wrap:anywhere}
 .mv-wechat-wrap:hover .mv-wechat-pop,.mv-wechat-wrap:focus-within .mv-wechat-pop,.mv-wechat-wrap.open .mv-wechat-pop{transform:translateY(0)}
 }
 </style>
-<style id="mv-other-2x5-2026-12-16">
-/* Other: 2 rows x 5 cols (max 10 cards); Pairs: same card width, one row */
-.other-grid,.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))),.other-grid:has(>:nth-child(4)):not(:has(>:nth-child(5))),.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))),.other-grid:has(>:nth-child(2)):not(:has(>:nth-child(3))),.other-grid:has(>:nth-child(1)):not(:has(>:nth-child(2))){grid-template-columns:repeat(5,minmax(0,1fr))!important}
-#otherGrid:has(>:nth-child(6)):not(:has(>:nth-child(7))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
-.other-grid>.other-card:last-child:nth-child(odd){grid-column:auto!important;justify-self:stretch!important;width:auto!important}
+<style id="mv-other-pairs-final-2026-12-16">
+/* Other 1x5 same-category + Pairs 1x5 recommendation = 2 rows x 5 cols.
+   Title and grids share one width; image area unified height, contain. */
+.other-sec{max-width:1440px!important;margin-inline:auto!important;width:100%;box-sizing:border-box}
+.other-sec>h3,.other-sec>.pairs-sub{max-width:1440px;margin-inline:auto}
+.other-sec #otherGrid,.other-sec #pairsGrid{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:16px!important;max-width:1440px!important;margin-inline:auto!important;width:100%}
+.other-sec .other-card{min-width:0}
+.other-sec .other-grid .other-card img,.other-sec .other-grid.mv-zone-mixed .other-card img{width:100%!important;height:140px!important;aspect-ratio:auto!important;object-fit:contain!important;background:#FFFFFF}
+.other-sec .other-grid .mv-ph,.other-sec .other-grid.mv-zone-mixed .mv-ph{height:140px!important}
 @media(max-width:1100px){
-.other-grid,.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))),.other-grid:has(>:nth-child(4)):not(:has(>:nth-child(5))),.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))),.other-grid:has(>:nth-child(2)):not(:has(>:nth-child(3))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
-#otherGrid:has(>:nth-child(6)):not(:has(>:nth-child(7))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.other-sec #otherGrid,.other-sec #pairsGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+.other-sec .other-grid .other-card img,.other-sec .other-grid.mv-zone-mixed .other-card img{height:120px!important}
+.other-sec .other-grid .mv-ph,.other-sec .other-grid.mv-zone-mixed .mv-ph{height:120px!important}
 }
 @media(max-width:640px){
-.other-grid,.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))),.other-grid:has(>:nth-child(4)):not(:has(>:nth-child(5))),.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))),.other-grid:has(>:nth-child(2)):not(:has(>:nth-child(3))),#otherGrid:has(>:nth-child(6)):not(:has(>:nth-child(7))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
-.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4)))>.other-card:last-child:nth-child(odd),.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6)))>.other-card:last-child:nth-child(odd){grid-column:1/-1!important;justify-self:center!important;width:calc(50% - 5px)!important}
+.other-sec #otherGrid,.other-sec #pairsGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.other-sec .other-grid .other-card img,.other-sec .other-grid.mv-zone-mixed .other-card img{height:96px!important}
+.other-sec .other-grid .mv-ph,.other-sec .other-grid.mv-zone-mixed .mv-ph{height:96px!important}
+.other-sec .other-grid>.other-card:last-child:nth-child(odd){grid-column:1/-1!important;justify-self:center!important;width:calc(50% - 5px)!important}
 }
 </style>
 </head>
@@ -1037,7 +1044,7 @@ table th,table td{overflow-wrap:anywhere}
         <a class="other-card" href="../products/outdoor-kitchen-4s-jet-black"><div>covecore 4S Jet Black Outdoor Kitchen · 2800 × 930 × 2350 mm · Electric Roller Shutter Door</div></a>
         <a class="other-card" href="../products/outdoor-kitchen-4s-plus-classic-white"><div>covecore 4S+ Classic White Outdoor Kitchen · 2800 × 930 × 2350 mm · Power Lift-Up Door</div></a>
         <a class="other-card" href="../products/outdoor-kitchen-4s-plus-jet-black"><div>covecore 4S+ Jet Black Outdoor Kitchen · 2800 × 930 × 2350 mm · Power Lift-Up Door</div></a>
-        <a class="other-card" href="../products/outdoor-kitchen-premium-custom"><div>Premium Custom Outdoor Kitchen · Made to order</div></a>
+        
       </div>
       <h4 class="pairs-sub" id="tPairsWell">Pairs Well With</h4>
       <div class="other-grid" id="pairsGrid">
@@ -1046,6 +1053,10 @@ table th,table td{overflow-wrap:anywhere}
         <a class="other-card" href="../products/pergola-smart"><img src="../product-aluvilla-custom-luxury-outdoor-pergola-system.jpg" alt="AluVilla-Smart Pergola" loading="lazy" decoding="async" width="800" height="800"><div>AluVilla-Smart Pergola</div></a>
         
         <a class="other-card" href="../materials/asa-synthetic-resin-tile-classic-s-wave"><img src="../pvc-corrugated-board.jpg" alt="ASA Synthetic Resin Roof Tile (880 / 1050)" loading="lazy" decoding="async" width="800" height="800"><div>ASA Synthetic Resin Roof Tile (880 / 1050)</div></a>
+        <a class="other-card" href="../products/container-pool">
+<img src="../product-covecore-modular-container-pool-leisure.jpg" alt="CoveCore-Container Pool" loading="lazy" decoding="async" width="400" height="400">
+<div>CoveCore-Container Pool</div>
+</a>
             </div>
     </div>
   </section>

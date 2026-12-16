@@ -762,18 +762,25 @@ table th,table td{overflow-wrap:anywhere}
 .mv-wechat-wrap:hover .mv-wechat-pop,.mv-wechat-wrap:focus-within .mv-wechat-pop,.mv-wechat-wrap.open .mv-wechat-pop{transform:translateY(0)}
 }
 </style>
-<style id="mv-other-2x5-2026-12-16">
-/* Other: 2 rows x 5 cols (max 10 cards); Pairs: same card width, one row */
-.other-grid,.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))),.other-grid:has(>:nth-child(4)):not(:has(>:nth-child(5))),.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))),.other-grid:has(>:nth-child(2)):not(:has(>:nth-child(3))),.other-grid:has(>:nth-child(1)):not(:has(>:nth-child(2))){grid-template-columns:repeat(5,minmax(0,1fr))!important}
-#otherGrid:has(>:nth-child(6)):not(:has(>:nth-child(7))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
-.other-grid>.other-card:last-child:nth-child(odd){grid-column:auto!important;justify-self:stretch!important;width:auto!important}
+<style id="mv-other-pairs-final-2026-12-16">
+/* Other 1x5 same-category + Pairs 1x5 recommendation = 2 rows x 5 cols.
+   Title and grids share one width; image area unified height, contain. */
+.other-sec{max-width:1440px!important;margin-inline:auto!important;width:100%;box-sizing:border-box}
+.other-sec>h3,.other-sec>.pairs-sub{max-width:1440px;margin-inline:auto}
+.other-sec #otherGrid,.other-sec #pairsGrid{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:16px!important;max-width:1440px!important;margin-inline:auto!important;width:100%}
+.other-sec .other-card{min-width:0}
+.other-sec .other-grid .other-card img,.other-sec .other-grid.mv-zone-mixed .other-card img{width:100%!important;height:140px!important;aspect-ratio:auto!important;object-fit:contain!important;background:#FFFFFF}
+.other-sec .other-grid .mv-ph,.other-sec .other-grid.mv-zone-mixed .mv-ph{height:140px!important}
 @media(max-width:1100px){
-.other-grid,.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))),.other-grid:has(>:nth-child(4)):not(:has(>:nth-child(5))),.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))),.other-grid:has(>:nth-child(2)):not(:has(>:nth-child(3))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
-#otherGrid:has(>:nth-child(6)):not(:has(>:nth-child(7))){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.other-sec #otherGrid,.other-sec #pairsGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+.other-sec .other-grid .other-card img,.other-sec .other-grid.mv-zone-mixed .other-card img{height:120px!important}
+.other-sec .other-grid .mv-ph,.other-sec .other-grid.mv-zone-mixed .mv-ph{height:120px!important}
 }
 @media(max-width:640px){
-.other-grid,.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6))),.other-grid:has(>:nth-child(4)):not(:has(>:nth-child(5))),.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4))),.other-grid:has(>:nth-child(2)):not(:has(>:nth-child(3))),#otherGrid:has(>:nth-child(6)):not(:has(>:nth-child(7))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
-.other-grid:has(>:nth-child(3)):not(:has(>:nth-child(4)))>.other-card:last-child:nth-child(odd),.other-grid:has(>:nth-child(5)):not(:has(>:nth-child(6)))>.other-card:last-child:nth-child(odd){grid-column:1/-1!important;justify-self:center!important;width:calc(50% - 5px)!important}
+.other-sec #otherGrid,.other-sec #pairsGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.other-sec .other-grid .other-card img,.other-sec .other-grid.mv-zone-mixed .other-card img{height:96px!important}
+.other-sec .other-grid .mv-ph,.other-sec .other-grid.mv-zone-mixed .mv-ph{height:96px!important}
+.other-sec .other-grid>.other-card:last-child:nth-child(odd){grid-column:1/-1!important;justify-self:center!important;width:calc(50% - 5px)!important}
 }
 </style>
 </head>
@@ -914,11 +921,11 @@ table th,table td{overflow-wrap:anywhere}
         <a class="other-card" href="../products/pergola-4pro-max-plus-3x6"><div>AluVilla-4 Pro Max+ Pergola 3×6 m</div></a>
         <a class="other-card" href="../products/pergola-4pro-max-plus-4x4"><div>AluVilla-4 Pro Max+ Pergola 4×4 m</div></a>
         <a class="other-card" href="../products/pergola-4pro-max-plus-4x8"><div>AluVilla-4 Pro Max+ Pergola 4×8 m</div></a>
-        <a class="other-card" href="../pergola-4-series"><img src="../pergola-4-1.jpg" alt="AluVilla-4th Gen Pergola" loading="lazy" decoding="async" width="400" height="400"><div>AluVilla-4th Gen Pergola</div></a>
-        <a class="other-card" href="../pergola-4pro-series"><img src="../pergola-4pro-1.jpg" alt="AluVilla-4 Pro Pergola" loading="lazy" decoding="async" width="400" height="400"><div>AluVilla-4 Pro Pergola</div></a>
-        <a class="other-card" href="../pergola-4pro-max-series"><img src="../pergola-4pro-max-1.jpg" alt="AluVilla-4 Pro Max Pergola" loading="lazy" decoding="async" width="400" height="400"><div>AluVilla-4 Pro Max Pergola</div></a>
-        <a class="other-card" href="../pergola-4s-series"><img src="../pergola-4s-1.jpg" alt="AluVilla-4S Pergola (Custom Design)" loading="lazy" decoding="async" width="400" height="400"><div>AluVilla-4S Pergola (Custom Design)</div></a>
-        <a class="other-card" href="../pergola-4s-pro-series"><img src="../pergola-4s-pro-1.jpg" alt="AluVilla-4S Pro Pergola (Flagship)" loading="lazy" decoding="async" width="400" height="400"><div>AluVilla-4S Pro Pergola (Flagship)</div></a>
+        
+        
+        
+        
+        
       
       </div>
       <h4 class="pairs-sub" id="tPairsWell">Pairs Well With</h4>
@@ -928,6 +935,10 @@ table th,table td{overflow-wrap:anywhere}
         
         <a class="other-card" href="../materials/metal-carved-panel-standard-red-brick"><img src="../mat-sandwich-panel.jpg" alt="Brick-Grain Carved Insulated Wall Panel (JDH-ZW01)" loading="lazy" decoding="async" width="800" height="800"><div>Brick-Grain Carved Insulated Wall Panel (JDH-ZW01)</div></a>
         <a class="other-card" href="../free-flight-passenger-hot-air-balloon"><img src="../balloon-commercial-passenger.jpg" alt="Free-Flight Passenger Sightseeing Hot Air Balloon (AX-7 Orange Classic)" loading="lazy" decoding="async" width="400" height="400"><div>Free-Flight Passenger Sightseeing Hot Air Balloon (AX-7 Orange Classic)</div></a>
+        <a class="other-card" href="../products/container-pool">
+<img src="../product-covecore-modular-container-pool-leisure.jpg" alt="CoveCore-Container Pool" loading="lazy" decoding="async" width="400" height="400">
+<div>CoveCore-Container Pool</div>
+</a>
       </div>
     </div>
   </section>
