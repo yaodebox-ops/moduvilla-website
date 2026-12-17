@@ -1,11 +1,11 @@
 # ModuVilla
 
-> ModuVilla is a global B2B manufacturer and wholesaler of modular homes, prefab villas, container houses, aluminum pergolas, outdoor kitchens, container pools, mobile toilets and trailers, under the ModuVilla, AluVilla and CoveCore brands. OEM/ODM. Factories in Hengshui (Hebei, China), Kuala Lumpur (Malaysia) and Foshan (Guangdong, China). Founded June 2024. Minimum order 1 set. Lead time 20-35 days. 1-year warranty standard.
+> ModuVilla is a global B2B manufacturer and wholesaler of modular homes, prefab villas, container houses, folding expandable houses, mobile toilets, house trailers, aluminum pergolas, outdoor kitchens, container pools, building materials, construction machinery, large tents and hot air balloons, under the ModuVilla, AluVilla and CoveCore brands. OEM/ODM. Factories in Hengshui (Hebei, China), Kuala Lumpur (Malaysia) and Foshan (Guangdong, China). Founded June 2024. Minimum order 1 set. Lead time 20-35 days. 1-year warranty standard. The website is published in English, Arabic, Spanish, German, French and Russian, each language with its own URLs.
 
 ## Brands
-- ModuVilla — modular homes, prefab villas, container houses, folding expandable houses, mobile toilets, trailers: https://moduvilla.com/moduvilla-houses
+- ModuVilla — modular homes, prefab villas, container houses, folding expandable houses, mobile toilets, house trailers, garden storage houses, building materials, construction machinery, large tents, hot air balloons: https://moduvilla.com/moduvilla-houses
 - AluVilla — aluminum louvered pergolas, sunshades, roller blinds: https://moduvilla.com/outdoor-pergolas
-- CoveCore — outdoor kitchens and container pools: https://moduvilla.com/covecore-outdoor
+- CoveCore — outdoor kitchens, container pools, mobile toilets and showers: https://moduvilla.com/covecore-outdoor
 
 ## Key pages
 - Home: https://moduvilla.com/
@@ -13,11 +13,14 @@
 - Shipping Container Homes: https://moduvilla.com/shipping-container-homes
 - Folding Expandable Homes: https://moduvilla.com/folding-expandable-homes
 - Portable Mobile Toilets: https://moduvilla.com/portable-mobile-toilets
+- Garden Storage Houses: https://moduvilla.com/garden-storage-houses
+- Building Materials: https://moduvilla.com/building-materials
+- Construction Machinery: https://moduvilla.com/construction-machinery
+- Large Tents: https://moduvilla.com/large-tents
+- Hot Air Balloons: https://moduvilla.com/hot-air-balloons
 - AluVilla Pergolas: https://moduvilla.com/outdoor-pergolas
 - CoveCore Outdoor: https://moduvilla.com/covecore-outdoor
-- Blog: https://moduvilla.com/blog-articles
-- Container Homes buyer's guide (5-part series):
-  - Part 1 — What Is a Container Home?: https://moduvilla.com/blog-container-homes-part-1
+- Container Swimming Pools: https://moduvilla.com/container-swimming-pools
 - FAQ: https://moduvilla.com/faq
 - Request a Quote: https://moduvilla.com/request-a-quote
 - Company Profile: https://moduvilla.com/company-profile
@@ -26,9 +29,24 @@
 - Service Center: https://moduvilla.com/service-center
 - Privacy Notice: https://moduvilla.com/privacy-notice
 
+## Blog
+- Blog: https://moduvilla.com/blog-articles
+- Container Homes buyer's guide (5-part series):
+  - Part 1 — What Is a Container Home?: https://moduvilla.com/blog-container-homes-part-1
+  - Part 2 — How to Choose Size & Layout: https://moduvilla.com/blog-container-homes-part-2
+  - Part 3 — How Much Does a Container Home Cost?: https://moduvilla.com/blog-container-homes-part-3
+  - Part 4 — Customization to Installation: https://moduvilla.com/blog-container-homes-part-4
+  - Part 5 — Best Uses, Resorts & More: https://moduvilla.com/blog-container-homes-part-5
+- Modular House Steel-Frame Structure Explained: https://moduvilla.com/blog-modular-house-steel-frame-structure
+- Triangle A-Frame Houses in Global Markets: https://moduvilla.com/blog-triangle-a-frame-prefab-house
+- Backyard Pergola with Roof: Louvered Pergola Guide: https://moduvilla.com/blog-backyard-pergola-with-roof
+- Outdoor Kitchen Module Buying Guide: https://moduvilla.com/blog-outdoor-kitchen-module-buying-guide
+- Container Pool Outdoor Leisure Solutions: https://moduvilla.com/blog-container-pool-backyard-leisure
+
 ## Contact
 - WhatsApp: +86 185 6179 0765
 - Email: dasleben@moduvilla.com
+- Instagram: https://www.instagram.com/modularhome.ms.jing/reels/
 - Legal entity: Qingdao Yaodeniguan Integrated Housing Technology Co., Ltd.
 - Address: No.1, Beichang Industrial Park, Fucheng, Hengshui, Hebei, China
 
