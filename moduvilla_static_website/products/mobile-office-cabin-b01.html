@@ -879,13 +879,13 @@ table th,table td{overflow-wrap:anywhere}
       <div class="fc-slide" data-kind="video">
         <div class="fc-ph"><span data-gal-label="gal_video">Video</span><span class="fc-ph-hint" data-gal-label="gal_video_hint">Video coming soon</span></div>
       </div>
-        <button type="button" class="fc-arrow fc-prev" onclick="fcGo(-1)" aria-label="Previous">‹</button>
+        <div class="fc-slide" data-kind="video"><video controls preload="metadata" playsinline style="object-fit:contain" poster="https://moduvilla.com/z-folding-house-b01.jpg" aria-label="Mobile Office Cabin B01 video" onerror="fcVideoError(this)"><source src="https://moduvilla.com/z-folding-house-b01-video.mp4" type="video/mp4"></video><div class="fc-ph" hidden><span data-gal-label="gal_video">Video</span></div></div><button type="button" class="fc-arrow fc-prev" onclick="fcGo(-1)" aria-label="Previous">‹</button>
         <button type="button" class="fc-arrow fc-next" onclick="fcGo(1)" aria-label="Next">›</button>
-        <div class="fc-count" aria-hidden="true"><span id="fcCur">1</span> / 2</div>
+        <div class="fc-count" aria-hidden="true"><span id="fcCur">1</span> / 3</div>
       </div>
       <div class="fc-thumbs" id="fcThumbs">
       <button type="button" class="fc-thumb is-active" data-i="0" onclick="fcShow(0)" aria-label="Image 1"><img src="https://moduvilla.com/mobile-office-cabin-b01.jpg" onerror="fcImgError(this)" alt="Mobile Office Cabin — Model B01" loading="lazy" decoding="async" width="400" height="400"><span class="fc-ph" hidden><span data-gal-label="gal_img_1">Image 1</span></span></button>
-      <button type="button" class="fc-thumb fc-thumb-video" data-i="1" onclick="fcShow(1)" aria-label="Video"><span class="fc-play" aria-hidden="true">▶</span><span data-gal-label="gal_video">Video</span></button>
+      <button type="button" class="fc-thumb fc-thumb-video" data-i="1" onclick="fcShow(1)" aria-label="Video"><span class="fc-play" aria-hidden="true">▶</span><span data-gal-label="gal_video">Video</span></button><button type="button" class="fc-thumb fc-thumb-video" data-i="2" onclick="fcShow(2)" aria-label="Video" style="background-image:url('https://moduvilla.com/z-folding-house-b01.jpg');background-size:cover;background-position:center"><span class="fc-play" aria-hidden="true">▶</span><span data-gal-label="gal_video">Video</span></button>
       </div>
     </div>
     <div class="p-info">
