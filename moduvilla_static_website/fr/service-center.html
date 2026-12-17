@@ -1002,7 +1002,7 @@ function mvLangUrl(u,l){/*mv-lang-v2*/try{if(!u||u.charAt(0)==="#")return u;var 
   </div>
   <div class="svc-aud">
     <div class="svc-aud-media">
-      <img id="svcAudImg" src="https://moduvilla.com/audience-brand.jpg" alt="Service pour les acheteurs de marque : étiquetage privé à l&#x27;usine" loading="eager" fetchpriority="high" decoding="async" width="800" height="600" onerror="modelImgError(this)">
+      <img id="svcAudImg" src="/audience-brand.jpg" alt="Service pour les acheteurs de marque : étiquetage privé à l&#x27;usine" loading="eager" fetchpriority="high" decoding="async" width="800" height="600" onerror="modelImgError(this)">
       <span class="model-ph" data-i="ph_soon" hidden>Photo bientôt disponible</span>
     </div>
     <div class="svc-aud-body">
@@ -1022,9 +1022,6 @@ function mvLangUrl(u,l){/*mv-lang-v2*/try{if(!u||u.charAt(0)==="#")return u;var 
       </div>
     </div>
   </div>
-</section>
-<section id="svc-graphics" class="sec">
-  <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px"><figure style="margin:0"><img src="/why-choose-us.jpg" alt="Pourquoi nous choisir : qualité premium, prix compétitif, livraison rapide et garantie 1 an" width="600" height="600" loading="eager" decoding="async" style="width:100%;height:auto;display:block;border-radius:18px;border:1px solid #E7E0D2"></figure><figure style="margin:0"><img src="/our-services.jpg" alt="Nos services : conception sur mesure, direct usine, expédition mondiale et service après-vente" width="600" height="600" loading="eager" decoding="async" style="width:100%;height:auto;display:block;border-radius:18px;border:1px solid #E7E0D2"></figure></div>
 </section>
 <section id="svc-process" class="sec">
   <div class="head">
@@ -1679,7 +1676,7 @@ function lhImgError(img){
 <script>
 /* svc-2026-11-30: Service Center audience tabs (1 brand / 2 distributor / 3 project) */
 var svcCur=1;
-var SVC_AUD_IMG=["/audience-brand.jpg","/audience-wholesale.jpg","/audience-developer.jpg"];
+var SVC_AUD_IMG=["/audience-brand.jpg","/why-choose-us.jpg","/our-services.jpg"];
 function svcTab(n){
   svcCur=n;
   var D=(typeof UI!=="undefined")?(UI[curLang]||UI.en):{};
@@ -1689,7 +1686,7 @@ function svcTab(n){
     if(ph)ph.hidden=true;
     img.style.display="";
     var _u=SVC_AUD_IMG[n-1]||SVC_AUD_IMG[0];if(img.getAttribute("src")!==_u){delete img.dataset.mvRetry;img.src=_u;}
-    var av=D["svc_aud"+n+"_img_alt"]; if(av)img.alt=av;
+    var SVC_AUD_ALT=[null,"Pourquoi nous choisir : qualité premium, prix compétitif, livraison rapide et garantie 1 an","Nos services : conception sur mesure, direct usine, expédition mondiale et service après-vente"];var av=SVC_AUD_ALT[n-1]||D["svc_aud"+n+"_img_alt"]; if(av)img.alt=av;
   }
   var t=document.getElementById("svcAudTitle"); if(t){var v=D["svc_aud"+n+"_t"]; if(v)t.textContent=v;}
   var p=document.getElementById("svcAudIntro"); if(p){var v2=D["svc_aud"+n+"_p"]; if(v2)p.textContent=v2;}
