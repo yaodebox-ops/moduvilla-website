@@ -1419,7 +1419,7 @@ setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
   <!-- v3 content: define modelImgError early: showcase images above use it in
        onerror, and the main definition sits at the end of the body. Without this,
        the extra v3 markup delays that definition past the missing-image errors. -->
-  <script>function modelImgError(img){img.style.display="none";var ph=img.parentElement?img.parentElement.querySelector(".model-ph"):null;if(ph)ph.hidden=false;}</script>
+  <script>function modelImgError(img){var s=img.getAttribute("src")||"";if(s&&!img.dataset.mvRetry){img.dataset.mvRetry="1";setTimeout(function(){img.src=s+(s.indexOf("?")<0?"?":"&")+"mvretry=1";},700);return;}img.style.display="none";var ph=img.parentElement?img.parentElement.querySelector(".model-ph"):null;if(ph)ph.hidden=false;}/*mv-img-retry-fix*/</script>
   <style id="v3-content-css">
   .dream-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:20px}
   .dream-card{background:#F1F5F9;border:1px solid #E5E7EB;border-radius:16px;padding:28px 24px}
@@ -4573,7 +4573,7 @@ function cleanHero(){
   });
 }
 function run(){cleanCards(document);cleanGallery();cleanHero();}
-document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG'){t.remove();setTimeout(run,0);}},true);
+document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG'){var s=t.getAttribute('src')||'';if(s&&s!=='#'&&!t.dataset.mvRetry){t.dataset.mvRetry='1';setTimeout(function(){if(t.isConnected)t.src=s+(s.indexOf('?')<0?'?':'&')+'mvretry=1';},700);return;}t.remove();setTimeout(run,0);}},true);/*mv-img-retry-fix*/
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
 var obs=new MutationObserver(function(muts){var need=false;muts.forEach(function(m){if(m.addedNodes.length)need=true;});if(need){clearTimeout(window.__mvGuardT);window.__mvGuardT=setTimeout(function(){cleanCards(document);},50);}});
 if(document.body)obs.observe(document.body,{childList:true,subtree:true});

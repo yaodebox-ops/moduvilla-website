@@ -956,7 +956,7 @@ table th,table td{overflow-wrap:anywhere}
 <script>
 var MV_DELETED={"/blog-flatbed-car-hauler-buying-guide":1,"/car-hauler-trailers":1,"/fence-utility-trailers":1,"/flatbed-trailers":1,"/moduvilla-trailers":1,"/products/20ft-flatbed-trailer":1,"/products/30ft-flatbed-trailer":1,"/products/car-hauler-trailer":1,"/products/fence-dual-purpose-trailer":1,"/products/fence-utility-trailer":1,"/products/fenced-flatbed-trailer":1,"/products/flatbed-trailer":1,"/products/flatbed-trailer-4pro":1,"/products/flatbed-trailer-4pro-plus":1,"/products/flatbed-trailer-basic":1,"/products/professional-race-car-trailer":1,"/products/race-car-trailer-2pro":1,"/products/race-car-trailer-das":1,"/products/race-car-trailer-moduvilla":1,"/products/retractable-flatbed-trailer":1,"/products/trailer-mounted-mobile-toilet":1};
 function mvLangUrl(u,l){/*mv-lang-v2*/try{if(!u||u.charAt(0)==="#")return u;var x=new URL(u,location.href);if(x.hostname!=="moduvilla.com")return u;var p=x.pathname;if(/\.(jpg|jpeg|png|webp|gif|svg|ico|mp4|webm|pdf|zip|css|js|txt|xml|json|mp3|wav|avif)$/i.test(p))return x.href;p=p.replace(/^\/(ar|es|de|fr|ru)(?=\/|$)/,"");if(p===""||p==="/index.html"||p==="/index")p="/";else p=p.replace(/\.html$/,"").replace(/\/index$/,"/");if(typeof MV_DELETED!=="undefined"&&MV_DELETED[p])p="/";x.searchParams.delete("lang");var q=x.searchParams.toString();if(l&&l!=="en")p="/"+l+(p==="/"?"/":p);return "https://moduvilla.com"+p+(q?"?"+q:"")+x.hash}catch(e){return u}}
-/* svc-2026-11-30: grey-placeholder fallback (same as index home blocks) */function modelImgError(img){img.style.display="none";var ph=img.parentElement?img.parentElement.querySelector(".model-ph"):null;if(ph)ph.hidden=false;}</script>
+/* svc-2026-11-30: grey-placeholder fallback (same as index home blocks) */function modelImgError(img){var s=img.getAttribute("src")||"";if(s&&!img.dataset.mvRetry){img.dataset.mvRetry="1";setTimeout(function(){img.src=s+(s.indexOf("?")<0?"?":"&")+"mvretry=1";},700);return;}img.style.display="none";var ph=img.parentElement?img.parentElement.querySelector(".model-ph"):null;if(ph)ph.hidden=false;}/*mv-img-retry-fix*/</script>
 <div class="topbar">
   <div><b style="color:#fff">YAODENIGUAN</b> | <span data-i="top_contact_email_label">Email :</span> <span dir="ltr" style="unicode-bidi:isolate">dasleben@moduvilla.com</span> | <span data-i="top_contact_tel_label">Tél / WhatsApp :</span> <span dir="ltr" style="unicode-bidi:isolate">+86 185 6179 0765</span></div>
   <div data-i="top_addr">N°1, Parc Industriel Beichang, Fucheng, Hengshui, Hebei</div>
@@ -1817,7 +1817,7 @@ function lhImgError(img){
 <script>
 /* svc-2026-11-30: Service Center audience tabs (1 brand / 2 distributor / 3 project) */
 var svcCur=1;
-var SVC_AUD_IMG=["/audience-brand.jpg"];
+var SVC_AUD_IMG=["/audience-brand.jpg","/audience-wholesale.jpg","/audience-developer.jpg"];
 function svcTab(n){
   svcCur=n;
   var D=(typeof UI!=="undefined")?(UI[curLang]||UI.en):{};
@@ -1826,7 +1826,7 @@ function svcTab(n){
     var ph=img.parentElement?img.parentElement.querySelector(".model-ph"):null;
     if(ph)ph.hidden=true;
     img.style.display="";
-    img.src="https://moduvilla.com/fr/"+SVC_AUD_IMG[n-1];
+    var _u=SVC_AUD_IMG[n-1]||SVC_AUD_IMG[0];if(img.getAttribute("src")!==_u){delete img.dataset.mvRetry;img.src=_u;}
     var av=D["svc_aud"+n+"_img_alt"]; if(av)img.alt=av;
   }
   var t=document.getElementById("svcAudTitle"); if(t){var v=D["svc_aud"+n+"_t"]; if(v)t.textContent=v;}
@@ -1983,7 +1983,7 @@ function cleanHero(){
   });
 }
 function run(){cleanCards(document);cleanGallery();cleanHero();}
-document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG'){t.remove();setTimeout(run,0);}},true);
+document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG'){var s=t.getAttribute('src')||'';if(s&&s!=='#'&&!t.dataset.mvRetry){t.dataset.mvRetry='1';setTimeout(function(){if(t.isConnected)t.src=s+(s.indexOf('?')<0?'?':'&')+'mvretry=1';},700);return;}t.remove();setTimeout(run,0);}},true);/*mv-img-retry-fix*/
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
 var obs=new MutationObserver(function(muts){var need=false;muts.forEach(function(m){if(m.addedNodes.length)need=true;});if(need){clearTimeout(window.__mvGuardT);window.__mvGuardT=setTimeout(function(){cleanCards(document);},50);}});
 if(document.body)obs.observe(document.body,{childList:true,subtree:true});
