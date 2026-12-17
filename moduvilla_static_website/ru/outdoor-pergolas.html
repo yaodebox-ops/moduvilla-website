@@ -3810,15 +3810,23 @@ function cleanHero(){
     var dots=[].slice.call(sec.querySelectorAll('.lh-dot'));
     dots.slice(left.length).forEach(function(d){d.remove();});
     if(left.length<=1){sec.querySelectorAll('.lh-arrow,.lh-dots').forEach(function(e){e.style.display='none';});}
-    if(changed&&left.length>1){
+    if(changed&&left.length>1){/*mv-carousel-jump-fix*/
       var clone=sec.cloneNode(true);sec.replaceWith(clone);
-      var sl=[].slice.call(clone.querySelectorAll('.lh-slide')),dt=[].slice.call(clone.querySelectorAll('.lh-dot')),cur=0;
-      function show(i){cur=((i%sl.length)+sl.length)%sl.length;sl.forEach(function(s,k){s.classList.toggle('is-active',k===cur);});dt.forEach(function(d,k){d.classList.toggle('is-active',k===cur);});}
+      var sl=[].slice.call(clone.querySelectorAll('.lh-slide')),dt=[].slice.call(clone.querySelectorAll('.lh-dot')),cur=0,timer=null;
+      function show(i){cur=((i%sl.length)+sl.length)%sl.length;sl.forEach(function(s,k){s.classList.toggle('is-active',k===cur);});dt.forEach(function(d,k){d.classList.toggle('is-active',k===cur);if(k===cur)d.setAttribute('aria-current','true');else d.removeAttribute('aria-current');});}
+      function stop(){if(timer){clearInterval(timer);timer=null;}}
+      function start(){stop();if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;timer=setInterval(function(){show(cur+1);},5000);}
+      function go(i){show(i);start();}
       var prev=clone.querySelector('.lh-prev'),next=clone.querySelector('.lh-next');
-      if(prev)prev.addEventListener('click',function(){show(cur-1);});
-      if(next)next.addEventListener('click',function(){show(cur+1);});
-      dt.forEach(function(d,k){d.addEventListener('click',function(){show(k);});});
-      setInterval(function(){show(cur+1);},5000);
+      if(prev)prev.addEventListener('click',function(){go(cur-1);});
+      if(next)next.addEventListener('click',function(){go(cur+1);});
+      dt.forEach(function(d,k){d.addEventListener('click',function(){go(k);});});
+      clone.addEventListener('mouseenter',stop);
+      clone.addEventListener('mouseleave',start);
+      clone.addEventListener('focusin',stop);
+      clone.addEventListener('focusout',start);
+      document.addEventListener('visibilitychange',function(){if(document.hidden)stop();else start();});
+      start();
     }
   });
   // single-image heroes with no img left: light background
