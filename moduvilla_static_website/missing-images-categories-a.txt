@@ -2,11 +2,6 @@
 # slide 1 为各页现有横幅图(已在站根);以下 20 张为新增 slide 2-6,逐条核对磁盘均不存在。
 # 格式: <页 slug> <站根相对路径> [new]
 
-hot-air-balloons ./hot-air-balloons-hero-2.jpg [new]
-hot-air-balloons ./hot-air-balloons-hero-3.jpg [new]
-hot-air-balloons ./hot-air-balloons-hero-4.jpg [new]
-hot-air-balloons ./hot-air-balloons-hero-5.jpg [new]
-hot-air-balloons ./hot-air-balloons-hero-6.jpg [new]
 construction-machinery ./construction-machinery-hero-2.jpg [new]
 construction-machinery ./construction-machinery-hero-3.jpg [new]
 construction-machinery ./construction-machinery-hero-4.jpg [new]
