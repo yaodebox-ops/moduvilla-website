@@ -1,39 +1,3 @@
-# moduvilla.com 301 redirects (Cloudflare Workers Static Assets _redirects).
-# The two general pergola detail pages were removed on 2026-11-30 (brand-pages
-# build, per user instruction: every product links to its series landing page).
-# Both URLs are in the live site's sitemap (2026-11-24), so redirect them to
-# the series landing pages instead of letting them 404 after launch.
-/products/pergola-4generation /pergola-4-series 301
-/products/pergola-4generation.html /pergola-4-series 301
-/products/pergola-4pro /pergola-4pro-series 301
-/products/pergola-4pro.html /pergola-4pro-series 301
-
-# 2026-12-04: 4 old materials detail pages replaced by new spec-sheet models
-# (user decision: new models replace old ones, old pages removed entirely).
-# Redirects are a fallback for Google-indexed old URLs and external bookmarks.
-/materials/aluminum-great-wall-cladding /materials/aluminum-great-wall-panel-metal-fluted 301
-/materials/aluminum-great-wall-cladding.html /materials/aluminum-great-wall-panel-metal-fluted 301
-/materials/wpc-great-wall-fluted-panel /materials/wpc-fluted-wall-panel-indoor 301
-/materials/wpc-great-wall-fluted-panel.html /materials/wpc-fluted-wall-panel-indoor 301
-/materials/asa-synthetic-resin-roof-tile /materials/asa-synthetic-resin-tile-classic-s-wave 301
-/materials/asa-synthetic-resin-roof-tile.html /materials/asa-synthetic-resin-tile-classic-s-wave 301
-/materials/brick-grain-insulated-wall-panel /materials/metal-carved-panel-standard-red-brick 301
-/materials/brick-grain-insulated-wall-panel.html /materials/metal-carved-panel-standard-red-brick 301
-
-# 2026-12-08: GSC 404 / crawled-not-indexed cleanup (checked 2026-12-08, user approved).
-# /trailers is the old category URL (footer now links to /moduvilla-trailers);
-# /tracked-dump-carrier-ld3t-ld8t moved under /machinery/ (old root URL 404s);
-# the two doubled-slug URLs came from a breadcrumb JSON-LD bug (fixed in the
-# 36 outdoor-kitchen 3pro / container-pool 1pro pages the same day);
-# the two .html URLs duplicate the clean canonical URLs.
-/trailers /moduvilla-trailers 301
-/trailers.html /moduvilla-trailers 301
-/tracked-dump-carrier-ld3t-ld8t /machinery/tracked-dump-carrier-ld3t-ld8t 301
-/tracked-dump-carrier-ld3t-ld8t.html /machinery/tracked-dump-carrier-ld3t-ld8t 301
-/products/container-pool-1pro-40ft-1pro-40ft /products/container-pool-1pro-40ft 301
-/products/outdoor-kitchen-3pro-s-island-3pro-s-island /products/outdoor-kitchen-3pro-s-island 301
-/products/container-pool-1pro-s-with-steps-filtration.html /products/container-pool-1pro-s-with-steps-filtration 301
-/products/standard-20ft-folding-expandable-house.html /products/standard-20ft-folding-expandable-house 301
 /hot-air-balloons* / 301
 /trailers* / 301
 /doors-windows* / 301
